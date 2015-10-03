@@ -1,4 +1,4 @@
-* `Material` glsl modifiers (geometry, fragment).
+* Loaders: https://github.com/mrdoob/three.js/issues/5524
 * WebGLRenderer interface for gl.readPixels. [resource](http://stackoverflow.com/questions/18167797/three-js-retrieve-data-from-webglrendertarget-water-sim)
 * Support edge cases and UVs for [Loop subdivision](http://en.wikipedia.org/wiki/Loop_subdivision_surface). (https://github.com/mrdoob/three.js/blob/master/examples/js/modifiers/SubdivisionModifier.js)
 
@@ -24,5 +24,3 @@
 * `PLYLoader`'s `BufferGeometry` port
 * `STLLoader`'s `BufferGeometry` port
 * `VRMLLoader`'s `BufferGeometry` port
-
-* `Projector`: Implement world space line clipping.
