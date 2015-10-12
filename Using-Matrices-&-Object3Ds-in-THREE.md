@@ -16,11 +16,7 @@ and contains within itself:
 
 **this.scale**
 
-When updateMatrix is called the Object3D's matrix is set according to those variables, and the following boolean:
-
-**this.useQuaternion**
-
-If this is **true** it will use **this.quaternion** instead of **this.rotation**  to set the objects orientation - **this.rotation** will do nothing.
+When updateMatrix is called the Object3D's matrix is set according to those variables.
 
 Now if you want to manually configure **this.matrix** using **Matrix4** methods, then you need to make sure **this.matrixAutoUpdate** is **false** and that you _don't_ call **this.updateMatrix**. Otherwise all your settings will be over-ridden and your object will _do nothing_.
 
@@ -37,7 +33,6 @@ Now most of the object types inherit from **Object3D**, so if your object isn't 
 Here is an example of two different ways of setting the orientation and position of an object:
 ### Method 1: Using the Object3D members
 		your_object.position = start_position;
-		your_object.useQuaternion  = true;
 		your_object.quaternion = quaternion;
 		your_object.updateMatrix();
 
