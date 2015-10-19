@@ -1,9 +1,20 @@
+##r72 → r73
+- Removed `morphColors` from `Geometry`.
+- Removed `clampBottom` from `Math`.
+- `FontUtils` and `TextGeometry` moved out of core.
+ 
 ##r71 → r72
 - Renamed `PointCloud` to `Point`.
 - Removed `computeTangents()` from `Geometry` and `BufferGeometry`.
 - Moved all `shadowMap*` properties in `WebGLRenderer` to `shadowMap.*`.
 
+##r70 → r71
+- Removed `ambient` from `Material`.
+- Removed `recursive` parameter from `getObjectBy*()`.
+
 ##r69 → r70
+- Removed `sortParticles` from `PointCloud`.
+- Removed `renderDepth` from `Object3D`.
 
 ##r68 → r69
 
