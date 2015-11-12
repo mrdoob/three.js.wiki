@@ -1,1 +1,0 @@
-[See version 3.1.](https://github.com/mrdoob/three.js/wiki/JSON-Model-format-3.1)
