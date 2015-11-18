@@ -2,6 +2,7 @@
 - Removed `morphColors` from `Geometry`.
 - Removed `clampBottom` from `Math`.
 - `FontUtils` and `TextGeometry` moved out of core.
+- `shadowDarkness` default value is now `1`.
  
 ##r71 → r72
 - Renamed `PointCloud` to `Point`.
