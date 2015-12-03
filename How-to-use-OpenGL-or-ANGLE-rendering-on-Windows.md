@@ -30,4 +30,6 @@ For using OpenGL in Firefox you need to change the runtime option. Type into add
 about:config
 ```
 
-Find `webgl.prefer-native-gl` option and set its value to `true`. The effect is immediate, Firefox doesn't need to be restarted.
+~~Find `webgl.prefer-native-gl` option and set its value to `true`. The effect is immediate, Firefox doesn't need to be restarted.~~
+
+Find `webgl.disable-angle` option and set its value to `true`. The effect is immediate, Firefox doesn't need to be restarted. ([source](http://www.geeks3d.com/20130611/webgl-how-to-enable-native-opengl-in-your-browser-windows/))
