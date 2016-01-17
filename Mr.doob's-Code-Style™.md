@@ -131,7 +131,7 @@ good:
 
 ### Semicolon
 
-Semicolon are always placed.
+Semicolons are always placed.
 
 ## Blocks
 
