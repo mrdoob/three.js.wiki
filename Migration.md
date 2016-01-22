@@ -8,6 +8,7 @@
 - Renamed `PointCloud` to `Point`.
 - Removed `computeTangents()` from `Geometry` and `BufferGeometry`.
 - Moved all `shadowMap*` properties in `WebGLRenderer` to `shadowMap.*`.
+- Removed `BufferGeometry`'s `drawcall.index`.
 
 ##r70 → r71
 - Removed `ambient` from `Material`.
