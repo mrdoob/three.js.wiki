@@ -37,6 +37,11 @@ chrome --allow-file-access-from-files
 
 On Windows, probably the easiest is probably to create a special shortcut icon which has added the flag given above (right-click on shortcut -> properties -> target).
 
+On Mac OSX, you can do this with
+```
+open /Applications/Google\ Chrome.app --args --allow-file-access-from-files
+```
+
 #### Firefox
 
 1. Go to `about:config`
