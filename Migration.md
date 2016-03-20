@@ -13,6 +13,8 @@
 - Removed `shadowDarkness`. Add a `THREE.AmbientLight` to you scene instead.
 - Removed `ClosedSplineCurve3`. Use `CatmullRomCurve3` with `closed` set to `true`.
 - Removed `MeshPhongMaterial`'s `metal`.
+- Renamed `Box2`'s `empty()` to `isEmpty()`.
+- Renamed `Box3`'s `empty()` to `isEmpty()`.
 
 ##r72 → r73
 
