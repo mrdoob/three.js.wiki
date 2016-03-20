@@ -1,20 +1,39 @@
+##r74 → r75
+- 
+
+##r73 → r74
+
+- Renamed `enableScissorTest` to `setScissorTest`.
+- Renamed `shadowBias` to `shadow.bias`.
+- Renamed `shadowMapWidth` to `shadow.mapSize.width`.
+- Renamed `shadowMapHeight` to `shadow.mapSize.height`.
+- Renamed `shadowCameraNear` to `shadow.camera.near`.
+- Renamed `shadowCameraFar` to `shadow.camera.far`.
+- Renamed `shadowCameraFov` to `shadow.camera.fov`.
+- Removed `shadowDarkness`. Add a `THREE.AmbientLight` to you scene instead.
+- Removed `ClosedSplineCurve3`. Use `CatmullRomCurve3` with `closed` set to `true`.
+
 ##r72 → r73
+
 - Removed `morphColors` from `Geometry`.
 - Removed `clampBottom` from `Math`.
 - `FontUtils` and `TextGeometry` moved out of core.
 - `shadowDarkness` default value is now `1`.
  
 ##r71 → r72
+
 - Renamed `PointCloud` to `Point`.
 - Removed `computeTangents()` from `Geometry` and `BufferGeometry`.
 - Moved all `shadowMap*` properties in `WebGLRenderer` to `shadowMap.*`.
 - Removed `BufferGeometry`'s `drawcall.index`.
 
 ##r70 → r71
+
 - Removed `ambient` from `Material`.
 - Removed `recursive` parameter from `getObjectBy*()`.
 
 ##r69 → r70
+
 - Removed `sortParticles` from `PointCloud`.
 - Removed `renderDepth` from `Object3D`.
 
