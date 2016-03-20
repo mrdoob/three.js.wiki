@@ -12,6 +12,7 @@
 - Renamed `shadowCameraFov` to `shadow.camera.fov`.
 - Removed `shadowDarkness`. Add a `THREE.AmbientLight` to you scene instead.
 - Removed `ClosedSplineCurve3`. Use `CatmullRomCurve3` with `closed` set to `true`.
+- Removed `MeshPhongMaterial`'s `metal`.
 
 ##r72 → r73
 
