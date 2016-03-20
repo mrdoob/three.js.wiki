@@ -1,5 +1,6 @@
 ##r74 → r75
-- Changed `Vector3`'s `setFromMatrixColumn( index, m )` to `setFromMatrixColumn( m, index )`.
+- Changed `Vector3`'s `setFromMatrixColumn(index, m)` to `setFromMatrixColumn(m, index)`.
+- Removed `WebGLRenderTarget`'s `shareDepthFrom`.
 
 ##r73 → r74
 
