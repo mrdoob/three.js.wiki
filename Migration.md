@@ -1,5 +1,5 @@
 ##r74 → r75
-- 
+- Changed `Vector3`'s `setFromMatrixColumn( index, m )` to `setFromMatrixColumn( m, index )`.
 
 ##r73 → r74
 
