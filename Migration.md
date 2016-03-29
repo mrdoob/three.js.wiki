@@ -42,6 +42,8 @@
 
 - Removed `sortParticles` from `PointCloud`.
 - Removed `renderDepth` from `Object3D`.
+- `UVMapping`, `CubeReflectionMapping`, `CubeRefractionMapping`, `SphericalReflectionMapping` and `SphericalRefractionMapping` are no longer functions.
+- 
 
 ##r68 → r69
 
