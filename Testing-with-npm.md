@@ -28,7 +28,7 @@ If you're not familiar with these tools, here's a quick guide.
 We're going to use [mocha](http://visionmedia.github.io/mocha/).
 
 1. Install mocha with `$ npm install mocha --save-dev`. Notice that `node_modules/` is created and your dependencies appear in there. Also notice that your `package.json` has been updated: the property `devDependencies` is added and updated by the use of `--save-dev`.
-1. Edit `package.json` to use mocha for testing. When *test* is invoked, we just want to run mocha and specify a verbose [reporter](http://visionmedia.github.io/mocha/#reporters). By default this will run anything in `test/`.
+1. Edit `package.json` to use mocha for testing. When *test* is invoked, we just want to run mocha and specify a verbose [reporter](http://visionmedia.github.io/mocha/#reporters). By default this will run anything in `test/`. (not having directory `test/` can run into npm ERR!, create it by `mkdir test`)
 
     ```
     "test": "mocha --reporter list"
