@@ -64,6 +64,7 @@ We're going to use [mocha](http://visionmedia.github.io/mocha/).
       ․ The THREE object should have a defined BasicShadowMap constant: 0ms
       ․ The THREE object should be able to construct a Vector3 with default of x=0: 0ms
       2 passing (8ms)
+    ```
 
 
 ## Add your own code
