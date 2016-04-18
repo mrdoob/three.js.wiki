@@ -32,6 +32,7 @@
 - Removed `computeTangents()` from `Geometry` and `BufferGeometry`.
 - Moved all `shadowMap*` properties in `WebGLRenderer` to `shadowMap.*`.
 - Removed `BufferGeometry`'s `drawcall.index`.
+- `LineSegments( geometry, material )` should now be used instead of `Line( geometry, material, THREE.LinePieces )`.
 
 ##r70 → r71
 
