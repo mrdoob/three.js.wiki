@@ -237,7 +237,7 @@ $ git add --interactive <file(s)>
 and then use the **p**atched add option - to add these changes to different
 commits.
 
-Finnaly
+Finally
 ```shell
 $ git push --force origin MyFeature
 ```
