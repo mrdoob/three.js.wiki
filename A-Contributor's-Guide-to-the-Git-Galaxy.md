@@ -171,6 +171,12 @@ $ git reset --hard <ID of base commit>
 
 and copy `build/three.js` and `build/three.min.js`.
 
+Then switch back to the old HEAD:
+
+```shell
+$ git reset --hard <ID of last commit>
+```
+
 Next, start an in-place rewrite of your history:
 
 ```shell
