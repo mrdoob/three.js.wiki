@@ -195,7 +195,7 @@ $ git commit --amend
 $ git rebase --continue
 ```
 
-and on to the next.
+and on to the next. Use
 
 ```shell
 $ git push --force origin MyFeature
