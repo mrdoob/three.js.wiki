@@ -55,10 +55,10 @@ when your PR is merged and therefore Git won't recognize whether your branch
 was merged or not. This is why you have to use `-D` (forced delete) rather
 than `-d` (normal delete).
 
-In order to remove a remote branch there's the somewhat strange notation
+In order to remove a remote branch 
 
 ```shell
-$ git push origin :MyFeature # deletes remote branch MyFeature
+$ git push origin --delete MyFeature
 ```
 
 (you can also press a button on Github's web interface).
