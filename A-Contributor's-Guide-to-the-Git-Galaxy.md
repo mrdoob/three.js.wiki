@@ -38,7 +38,7 @@ $ git push origin MyFeature
 
 ```
 
-visiting the Three.js project, it will offer you to create a pull request.
+Visiting the Three.js project, it will offer you to create a pull request.
 Make sure to select the `dev` branch for its base - **not** `master`.
 
 
