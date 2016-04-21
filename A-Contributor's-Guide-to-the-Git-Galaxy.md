@@ -12,7 +12,7 @@ $ git checkout MyFeature # switch your feature branch
 Now you can edit.
 
 **Don't use your `dev` branch for PRs, even if it only contains minor changes.
-It is possible, but complicating, so don't!** I did this a couple of times and
+It is possible, but complicated, so don't!** I did this a couple of times and
 I always ended up regretting it.
 
 ```shell
