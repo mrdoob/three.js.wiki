@@ -1,5 +1,4 @@
 * Loaders: https://github.com/mrdoob/three.js/issues/5524
-* WebGLRenderer interface for gl.readPixels. [resource](http://stackoverflow.com/questions/18167797/three-js-retrieve-data-from-webglrendertarget-water-sim)
 * Support edge cases and UVs for [Loop subdivision](http://en.wikipedia.org/wiki/Loop_subdivision_surface). (https://github.com/mrdoob/three.js/blob/master/examples/js/modifiers/SubdivisionModifier.js)
 * `ExtrudeGeometry`'s `BufferGeometry` port
 * `IcosahedronGeometry`'s `BufferGeometry` port
