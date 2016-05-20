@@ -1,8 +1,12 @@
+##r76 → r77
+
+- `THREE.GridHelper`: `setColors()` removed, pass them in the constructor instead: `new THREE.GridHelper( size, step, color1, color2 )`.
+
 ##r75 → r76
 
-- `THREE.Audio` `.load` deprecated, use new `THREE.AudioLoader` instead
-- Uniforms no longer need a `.type` property
-- The uniform `boneGlobalMatrices` has been renamed to `boneMatrices`
+- `THREE.Audio` `.load` deprecated, use new `THREE.AudioLoader` instead.
+- Uniforms no longer need a `.type` property.
+- The uniform `boneGlobalMatrices` has been renamed to `boneMatrices`.
 
 ##r74 → r75
 
