@@ -89,6 +89,7 @@ h3. On the nets...
 "modulite-threejs":https://github.com/zfedoran/modulite-three.js - allows use of Three.js without having to compile all of its files into a single mega file
 "physgl.org":http://www.physgl.org - Javascript front-end with wrappers to Three.js, to bring WebGL
 graphics to students learning physics and math.
+"Whitestorm.js":http://whitestormjs.xyz/ - A wrapper around Three.js and custom physi.js.
 
 *Tutorials & Courses*
 "Interactive 3D Graphics":https://www.udacity.com/course/cs291 - Free course on Udacity that teaches the fundamentals of 3D Graphics, and uses Three.js as it coding tool.
