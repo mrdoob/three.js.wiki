@@ -43,7 +43,7 @@ geometry.__dirtyTangents = true;
 geometry.__dirtyColors = true;
 ```
 
-Meshes additionally need also `dynamic` flag enabled (to keep internal typed arrays).
+In versions prior to [r66](https://github.com/mrdoob/three.js/releases/tag/r66) meshes additionally need the `dynamic` flag enabled (to keep internal typed arrays).
 
 ```javascript
 geometry.dynamic = true;
