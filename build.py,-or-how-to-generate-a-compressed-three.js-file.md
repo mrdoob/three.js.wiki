@@ -19,11 +19,14 @@ npm install
 
 * Run the build.js script.
 ```node
-node build.js --include common --include extras
+#node build.js --include common --include extras
+# current readme in utils/build says
+npm run build-closure
 ```
 You should see output saying that Three.js was compiled in the three.js/build directory.  For more build options, type this:
 ```node
-node build.js -h
+#node build.js -h
+# new way?  No build.js script...
 ```
 
 # Quickstart (Mac/Linux):
