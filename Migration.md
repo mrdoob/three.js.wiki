@@ -1,3 +1,12 @@
+##r80 → r81
+
+- Renamed `Box2`'s `center()` to `getCenter()`.
+- Renamed `Box2`'s `size()` to `getSize()`.
+- Renamed `Box3`'s `center()` to `getCenter()`.
+- Renamed `Box3`'s `size()` to `getSize()`.
+- Renamed `Line3`'s `center()` to `getCenter()`.
+
+
 ##r76 → r77
 
 - `THREE.GridHelper`: `setColors()` removed, pass them in the constructor instead: `new THREE.GridHelper( size, step, color1, color2 )`.
