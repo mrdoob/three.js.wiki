@@ -8,7 +8,7 @@ Three.js includes the following features:
 * Materials: Lambert, Phong and more - all with textures, smooth-shading and more
 * Shaders: access to full WebGL capabilities; lens flare, depth pass and extensive post-processing library
 * Objects: meshes, particles, sprites, lines, ribbons, bones and more - all with level of detail
-* Geometry: plane, cube, sphere, torus, [3d](http://www.affordablehomeinnovations.com/3d-wall-panels/) text and more; modifiers: lathe, extrude and tube
+* Geometry: plane, cube, sphere, torus, 3d text and more; modifiers: lathe, extrude and tube
 * Loaders: binary, image, JSON and scene
 * Utilities: full set of time and 3D math functions including frustum, quaternion, matrix, UVs and more
 * Export/Import: utilities to create Three.js-compatible JSON files from within: Blender, CTM, FBX, 3D Max, and OBJ
