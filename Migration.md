@@ -1,3 +1,8 @@
+##r81 → r82
+
+- `PLYLoader` now returns a `BufferGeometry`.
+- The `taper` parameter in `TubeGeometry` has been removed.
+
 ##r80 → r81
 
 - Renamed `Box2`'s `center()` to `getCenter()`.
