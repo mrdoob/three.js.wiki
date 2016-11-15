@@ -3,5 +3,4 @@
 * `ExtrudeGeometry`'s `BufferGeometry` port
 * `TextGeometry`'s `BufferGeometry` port
 * `JSONLoader`'s `BufferGeometry` port
-* `STLLoader`'s `BufferGeometry` port
 * `VRMLLoader`'s `BufferGeometry` port
