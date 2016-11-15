@@ -1,6 +1,6 @@
 ##r81 → r82
 
-- `PLYLoader` now returns a `BufferGeometry`.
+- `PLYLoader` now produces a `BufferGeometry`.
 - The `taper` parameter in `TubeGeometry` has been removed.
 
 ##r80 → r81
