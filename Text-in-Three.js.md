@@ -1,7 +1,7 @@
 There are often times when you might need to use text in your Three.js application. Here's are some options you may consider when you wish to add Text.
 
 ## 1. DOM + CSS
-Using HTML could simply be the easiest and fastest manner manner to add text. This is commonly used for descriptive overlays in three.js examples.
+Using HTML could simply be the easiest and fastest manner to add text. This is commonly used for descriptive overlays in three.js examples.
 
 You can add content to a 
 ```<div id="info">Description</div>```
