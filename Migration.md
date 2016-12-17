@@ -1,4 +1,4 @@
-##r81 → r83
+##r82 → r83
 
 - `STLLoader` now produces a `BufferGeometry`.
 - `PDBLoader ` now produces a `BufferGeometry`.
