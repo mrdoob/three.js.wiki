@@ -1,3 +1,11 @@
+##r81 → r83
+
+- `STLLoader` now produces a `BufferGeometry`.
+- `PDBLoader ` now produces a `BufferGeometry`.
+- `AssimpJSONLoader` now produces a `BufferGeometry`.
+- Renamed `Matrix3`'s `applyToBuffer()` to `applyToBufferAttribute()`.
+- Renamed `Matrix4`'s `applyToBuffer()` to `applyToBufferAttribute()`.
+
 ##r81 → r82
 
 - `PLYLoader` now produces a `BufferGeometry`.
