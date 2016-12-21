@@ -1,18 +1,23 @@
-[[Developer's TODO list]]
+*Introduction*
+[[Purpose of Wiki]]
+"API Documentation and Manual":https://threejs.org/docs/
 [[Migration Guide]]
-"Documentation":https://threejs.org/docs/
+
+*Developer Guide*
+[[Developer's TODO list]]
+[[Mr.doob's-Code-Style™]]
+[[A Contributor's Guide to the Git Galaxy]]
+
+*Three.js JSON format schema*
 [[JSON Model format 3]] (Soon to be deprecated)
 [[JSON Geometry format 4]]
 [[JSON Texture format 4]]
 [[JSON Material format 4]]
 [[JSON Object/Scene format 4]]
-[[Mr.doob's-Code-Style™]]
 
 *F.A.Q.*
 "What are the major features in Three.js?":https://github.com/mrdoob/three.js/wiki/Features
 "How to contribute to Three.js?":https://github.com/mrdoob/three.js/wiki/How-to-contribute-to-three.js
-[[A Contributor's Guide to the Git Galaxy]]
-
 "Which import format / exporter should I use?":https://github.com/mrdoob/three.js/issues/580
 "How to use Blender export script?":https://github.com/mrdoob/three.js/issues/143
 "How to use OBJ converter script?":https://github.com/mrdoob/three.js/blob/master/utils/converters/obj/convert_obj_three.py#L4
