@@ -1,4 +1,4 @@
-[[TODO]]
+[[Developer's TODO list]]
 "Migrating":https://github.com/mrdoob/three.js/wiki/Migration
 "Documentation":https://threejs.org/docs/
 [[JSON Model format 3]] (Soon to be deprecated)
