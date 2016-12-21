@@ -1,6 +1,6 @@
 [[TODO]]
 "Migrating":https://github.com/mrdoob/three.js/wiki/Migration
-"Documentation":http://mrdoob.github.com/three.js/docs/
+"Documentation":https://threejs.org/docs/
 [[JSON Model format 3]] (Soon to be deprecated)
 [[JSON Geometry format 4]]
 [[JSON Texture format 4]]
@@ -64,7 +64,6 @@ h3. On the nets...
 *More Documentation*
 "Walking Map":http://ushiroad.com/3j/
 "Three.js doc":http://threejsdoc.appspot.com/doc/index.html  - extensive links to source code & where used in examples
-"THREE.JS API Reference":http://threejs.org/  - with realtime search
 
 *News & Updates*
 "Learning WebGL Blog":http://learningwebgl.com/blog/ - The authoritaive and elegant news source for WebGL
