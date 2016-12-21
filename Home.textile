@@ -52,7 +52,6 @@ h3. On the nets...
 "Trigger Rally":http://www.youtube.com/watch?v=VdQnOaolrPA by "jareiko":https://github.com/jareiko
 
 *Articles*
-"threejs-typescript-gulp-jspm-seed":http://dscode.cf/?p=33 by "digital synapse":https://github.com/digital-synapse
 "Animated selective glow in Three.js":http://bkcore.com/blog/3d/webgl-three-js-animated-selective-glow.html by "BKcore":https://github.com/BKcore
 "Max to Three.js workflow tips and tricks":http://bkcore.com/blog/3d/webgl-three-js-workflow-tips.html by "BKcore":https://github.com/BKcore
 "On the twelfth day of Xmas, take a whirlwind look at Three.js":http://www.12devsofxmas.co.uk/2012/01/webgl-and-three-js/ by "Paul King":http://github.com/nrocy
