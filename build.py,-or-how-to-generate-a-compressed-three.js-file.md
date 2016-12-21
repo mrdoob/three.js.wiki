@@ -1,1 +1,0 @@
-(Page moved to **[Build instructions](https://github.com/mrdoob/three.js/wiki/Build-instructions)**.)
