@@ -6,7 +6,7 @@
 *Developer Guide*
 [[Developer's TODO list]]
 [[Mr.doob's-Code-Style™]]
-[[A Contributor's Guide to the Git Galaxy]]
+[[How-to-contribute-to-three.js-(an-introduction-to-using-Git)]]
 
 *Three.js JSON format schema*
 [[JSON Model format 3]] (Soon to be deprecated)
