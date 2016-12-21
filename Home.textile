@@ -10,6 +10,7 @@
 [[How to contribute to three.js]]
 [[An introduction to using Git]]
 [[Dev Branch Examples]]
+[[How to use OpenGL or ANGLE rendering on Windows]]
 
 *Three.js JSON format schema*
 [[JSON Model format 3]] (Soon to be deprecated)
