@@ -34,7 +34,6 @@
 *Articles*
 [[Drawing lines]]
 [[Using SketchUp Models]]
-"build.py, or how to generate a compressed Three.js file":https://github.com/mrdoob/three.js/wiki/build.py,-or-how-to-generate-a-compressed-Three.js-file
 [[Text in Three.js]]
 [[Using three.js in C# with SharpKit]]
 [[Testing with npm]]
