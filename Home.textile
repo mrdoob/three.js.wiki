@@ -32,9 +32,7 @@
 "Why is part of my object invisible?":https://github.com/mrdoob/three.js/wiki/Why-is-part-of-my-object-invisible%3F
 
 *Articles*
-[[Getting Started]]
 [[Drawing lines]]
-"Using Matrices and Object3D":https://github.com/mrdoob/three.js/wiki/Using-Matrices-&-Object3Ds-in-THREE
 [[Using SketchUp Models]]
 "build.py, or how to generate a compressed Three.js file":https://github.com/mrdoob/three.js/wiki/build.py,-or-how-to-generate-a-compressed-Three.js-file
 [[Text in Three.js]]
