@@ -6,6 +6,7 @@
 - Renamed `Matrix3`'s `applyToBuffer()` to `applyToBufferAttribute()`.
 - Renamed `Matrix4`'s `applyToBuffer()` to `applyToBufferAttribute()`.
 - `BoundingBoxHelper` has been removed. Use `BoxHelper` instead.
+- Renamed `XHRLoader` to `FileLoader`.
 
 ##r81 → r82
 
