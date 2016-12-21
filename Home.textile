@@ -19,6 +19,9 @@
 [[JSON Material format 4]]
 [[JSON Object/Scene format 4]]
 
+*Developer Reference*
+[[Uniforms types]]
+
 *F.A.Q.*
 "What are the major features in Three.js?":https://github.com/mrdoob/three.js/wiki/Features
 "Which import format / exporter should I use?":https://github.com/mrdoob/three.js/issues/580
@@ -40,6 +43,3 @@
 
 *Articles*
 [[Using SketchUp Models]]
-
-*Components*
-[[Uniforms types]]
