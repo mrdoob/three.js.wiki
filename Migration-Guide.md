@@ -5,6 +5,7 @@
 - `AssimpJSONLoader` now produces a `BufferGeometry`.
 - Renamed `Matrix3`'s `applyToBuffer()` to `applyToBufferAttribute()`.
 - Renamed `Matrix4`'s `applyToBuffer()` to `applyToBufferAttribute()`.
+- `BoundingBoxHelper` has been removed. Use `BoxHelper` instead.
 
 ##r81 → r82
 
