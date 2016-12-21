@@ -82,7 +82,6 @@ h3. On the nets...
 "Three.js Inspector":http://zz85.github.com/zz85-bookmarklets/threelabs.html
 "ThreeFab":http://blackjk3.github.com/threefab/
 "ThreeNodes.js":http://idflood.github.io/ThreeNodes.js/
-"ThreeBuilds":http://www.chandlerprall.com/threebuilds/ - provides debug and historical versions of Three.js
 "modulite-threejs":https://github.com/zfedoran/modulite-three.js - allows use of Three.js without having to compile all of its files into a single mega file
 "physgl.org":http://www.physgl.org - Javascript front-end with wrappers to Three.js, to bring WebGL
 graphics to students learning physics and math.
