@@ -1,0 +1,1 @@
+This page has been moved to the manual [here](https://threejs.org/docs/#Manual/Introduction/How_to_run_things_locally).
