@@ -1,0 +1,1 @@
+This page has been moved to the manual [here](http://threejs.dev/docs/#Manual/Introduction/How_to_update_things).
