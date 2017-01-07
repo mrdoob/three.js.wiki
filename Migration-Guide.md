@@ -1,7 +1,3 @@
----
-redirect_from: "/Migration"
----
-
 ##r82 → r83
 
 - `STLLoader` now produces a `BufferGeometry`.
