@@ -9,7 +9,7 @@
 - Renamed `Vector3`'s `fromAttribute()` to `fromBufferAttribute()`.
 - Renamed `Vector4`'s `fromAttribute()` to `fromBufferAttribute()`.
 - Renamed `BinaryTextureLoader` to `DataTextureLoader`.
-- Changed `Matrix4 `'s `makeFrustum()` to `makePerspective ()`.
+- Changed `Matrix4 `'s `makeFrustum()` to `makePerspective()`.
 
 ##r82 → r83
 
