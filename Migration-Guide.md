@@ -1,3 +1,16 @@
+##r83 → r84
+
+- Removed `applyToVector3Array()` from `Matrix3`.
+- Removed `applyToVector3Array()` from `Matrix4`.
+- Removed `Spline`. Use `CatmullRomCurve3` instead.
+- Removed `SplineCurve3 `. Use `CatmullRomCurve3` instead.
+- Removed `applyProjection()` from `Vector3`. Use `applyMatrix4()` instead.
+- Renamed `Vector2`'s `fromAttribute()` to `fromBufferAttribute()`.
+- Renamed `Vector3`'s `fromAttribute()` to `fromBufferAttribute()`.
+- Renamed `Vector4`'s `fromAttribute()` to `fromBufferAttribute()`.
+- Renamed `BinaryTextureLoader` to `DataTextureLoader`.
+- Changed `Matrix4 `'s `makeFrustum()` to `makePerspective ()`.
+
 ##r82 → r83
 
 - `STLLoader` now produces a `BufferGeometry`.
