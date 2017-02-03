@@ -286,8 +286,7 @@ good:
 
 ### for
 
-- Don't use foreach loops. (JavaScript compilers aren't able to optimise these yet)
-- Don't use for in loops on arrays.
+- Be aware that `foreach` and `for in` are much slower than `for`.
 - The for keyword should always be followed with a space, an opening parenthesis and another space.
 - The assignment part should start with a space.
 - The assignment part should end with a semicolon and a space.
