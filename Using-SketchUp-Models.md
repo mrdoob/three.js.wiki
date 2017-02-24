@@ -27,4 +27,4 @@ loader.load('path/to/your-model.dae', function (result) {
 });
 ```
 
-Note that this won't work locally, because it loads the Collada file and the textures using AJAX. Therefore you have to serve the files with HTTP or change your browser's security settings as explained in [How to run things locally](https://github.com/mrdoob/three.js/wiki/How-to-run-things-locally).
+Note that this won't work locally, because it loads the Collada file and the textures using AJAX. Therefore you have to serve the files with HTTP or change your browser's security settings as explained in [How to run things locally](https://threejs.org/docs/#Manual/Getting_Started/How_to_run_things_locally).
