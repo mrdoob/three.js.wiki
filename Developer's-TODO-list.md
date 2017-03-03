@@ -9,4 +9,4 @@ The following is a list of tasks that need to be completed. If you are looking f
 * `JSONLoader`'s `BufferGeometry` port
 * `VRMLLoader`'s `BufferGeometry` port
 * Optimize scene
-  * Combine groups 
+  * Combine groups in buffer geometry
