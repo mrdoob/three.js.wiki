@@ -1,4 +1,4 @@
-##r83 → r84
+## r83 → r84
 
 - Removed `applyToVector3Array()` from `Matrix3`.
 - Removed `applyToVector3Array()` from `Matrix4`.
@@ -11,7 +11,7 @@
 - Renamed `BinaryTextureLoader` to `DataTextureLoader`.
 - Changed `Matrix4 `'s `makeFrustum()` to `makePerspective()`.
 
-##r82 → r83
+## r82 → r83
 
 - `STLLoader` now produces a `BufferGeometry`.
 - `PDBLoader ` now produces a `BufferGeometry`.
@@ -21,12 +21,12 @@
 - `BoundingBoxHelper` has been removed. Use `BoxHelper` instead.
 - Renamed `XHRLoader` to `FileLoader`.
 
-##r81 → r82
+## r81 → r82
 
 - `PLYLoader` now produces a `BufferGeometry`.
 - The `taper` parameter in `TubeGeometry` has been removed.
 
-##r80 → r81
+## r80 → r81
 
 - Renamed `Box2`'s `center()` to `getCenter()`.
 - Renamed `Box2`'s `size()` to `getSize()`.
@@ -35,22 +35,22 @@
 - Renamed `Line3`'s `center()` to `getCenter()`.
 
 
-##r76 → r77
+## r76 → r77
 
 - `THREE.GridHelper`: `setColors()` removed, pass them in the constructor instead: `new THREE.GridHelper( size, step, color1, color2 )`.
 
-##r75 → r76
+## r75 → r76
 
 - `THREE.Audio` `.load` deprecated, use new `THREE.AudioLoader` instead.
 - Uniforms no longer need a `.type` property.
 - The uniform `boneGlobalMatrices` has been renamed to `boneMatrices`.
 
-##r74 → r75
+## r74 → r75
 
 - Changed `Vector3`'s `setFromMatrixColumn(index, m)` to `setFromMatrixColumn(m, index)`.
 - Removed `WebGLRenderTarget`'s `shareDepthFrom`.
 
-##r73 → r74
+## r73 → r74
 
 - Renamed `enableScissorTest` to `setScissorTest`.
 - Renamed `shadowBias` to `shadow.bias`.
@@ -65,14 +65,14 @@
 - Renamed `Box2`'s `empty()` to `isEmpty()`.
 - Renamed `Box3`'s `empty()` to `isEmpty()`.
 
-##r72 → r73
+## r72 → r73
 
 - Removed `morphColors` from `Geometry`.
 - Removed `clampBottom` from `Math`.
 - `FontUtils` and `TextGeometry` moved out of core.
 - `shadowDarkness` default value is now `1`.
  
-##r71 → r72
+## r71 → r72
 
 - Renamed `PointCloud` to `Points`.
 - Renamed `PointCloudMaterial` to `PointsMaterial`.
@@ -81,57 +81,57 @@
 - Removed `BufferGeometry`'s `drawcall.index`.
 - `LineSegments( geometry, material )` should now be used instead of `Line( geometry, material, THREE.LinePieces )`.
 
-##r70 → r71
+## r70 → r71
 
 - Removed `ambient` from `Material`.
 - Removed `recursive` parameter from `getObjectBy*()`.
 
-##r69 → r70
+## r69 → r70
 
 - Removed `sortParticles` from `PointCloud`.
 - Removed `renderDepth` from `Object3D`.
 - `UVMapping`, `CubeReflectionMapping`, `CubeRefractionMapping`, `SphericalReflectionMapping` and `SphericalRefractionMapping` are no longer functions.
 
-##r68 → r69
+## r68 → r69
 
 - `WebGLRenderer`'s `initMaterial` was made private.
 - `ColladaLoader` now returns a `Scene` instead of an `Object3D`.
 
-##r67 → r68
+## r67 → r68
 
 - `Object3D`'s `position`, `rotation`, `quaternion` and `scale` properties are now immutable.
 - `BufferGeometry`'s `addAttribute` method now takes a `BufferAttribute` instead of the various attribute types (e.g., `Int16Attribute`, `Float32Attribute`).
 
-##r66 → r67
+## r66 → r67
 
 - Removed `Face3`'s `centroid`.
 - Removed `Geometry`'s `computeCentroids()`.
 - Moved `GeometryUtils`'s `merge` to `Geometry`.
 
-##r65 → r66
+## r65 → r66
 
 - Renamed `CubeGeometry` to `BoxGeometry`.
 - Removed `dynamic` property from `BufferGeometry`.
 
-##r64 → r65
+## r64 → r65
 
 - Removed `physicallyBasedShading` property from `WebGLRenderer`.
 
-##r62 → r63
+## r62 → r63
 
 - `WebGLRenderer` background to opaque (black) by default. Pass `{alpha=true}` when creating WebGLRenderer for previous default behaviour.
 
-##r61 → r62
+## r61 → r62
 
 - `Particle` removed. Use `Sprite` instead.
 - `ParticleMaterial` removed. Use `ParticleSystemMaterial` or `SpriteMaterial`.
 
-##r59 → r60
+## r59 → r60
 
 - `Face4` removed. Use 2 `Face3` to emulate it.
 - `OrbitControls`'s `zoomIn()` and `zoomOut()` renamed to `dollyIn()` and `dollyOut()`.
 
-##r58 → r59
+## r58 → r59
 
 - `Object3D.rotation` is now of type `THREE.Euler`.
 - Removed `Object3D.useQuaternion`. The library now uses quaternions by default. However, there is some magic in place to keep `Object3D`'s `rotation` (`Euler`) working.
@@ -141,7 +141,7 @@
 - Removed `Vector3.setEulerFromRotationMatrix()`, use `Euler.setFromRotationMatrix()` instead.
 - Removed `Vector3.setEulerFromQuaternion()`, use `Euler.setFromQuaternion()` instead.
 
-##r57 → r58
+## r57 → r58
 
 - Removed `Matrix4`'s `translate()`, `rotateX()`, `rotateY()`, `rotateZ()`, `rotateByAxis()` and `crossVector()`.
 - Removed `setClearColorHex()` from `CanvasRenderer` and `WebGLRenderer`. Use `setClearColor()` instead.
@@ -151,7 +151,7 @@
 - Renamed `Object3D`'s `getChildByName()` to `getObjectByName()`.
 - Removed `Object3D`'s `matrixRotationWorld` property.
 
-##r56 → r57
+## r56 → r57
 - For `BufferGeometry`
   - `geometry.verticesNeedUpdate` to `geometry.attributes.position.needsUpdate`
   - `geometry.elementsNeedUpdate` to `geometry.attributes.index.needsUpdate`
@@ -165,14 +165,14 @@
 - Removed `Color`'s `setHSV`. Use `ColorConverter.setHSV( color, h, s, v )` instead.
 - Renamed `JSONLoader`'s `createModel()` to `parse()`.
 
-##r55 → r56
+## r55 → r56
 
 - Removed `getPosition()` and `getColumn*()` from `Matrix4`
 - `Color.setHSV()` and `Color.getHSV()` replaced by `.setHSL()` and `.getHSL()`
 - Replaced `ColorUtils.adjustHSV()` with Color's `.offsetHSL()`
 - Renamed `Box3/Line3/Plane/Ray/Sphere`'s `.transform()` to `applyMatrix4()`
 
-##r54 → r55
+## r54 → r55
 
 - `Matrix3.multiplyVector3()` changed to `Vector3.applyMatrix3()`
 - `Matrix4.multiplyVector3()` changed to `Vector3.applyMatrix4()` and `Vector3.applyProjection()`
@@ -206,7 +206,7 @@
 
 
 
-##r53 → r54
+## r53 → r54
 
 - `Sprite` material properties are now in `SpriteMaterial`, used like this `new THREE.Sprite( new THREE.SpriteMaterial( { color: 0xff0000, map: texture, alphaTest: 0.5 } ) )`.
 - Renamed migrated sprite material properies: `Sprite.affectedByDistance` => `SpriteMaterial.sizeAttenuation` and `Sprite.mergeWith3D` => `SpriteMaterial.depthTest`
@@ -220,7 +220,7 @@
 - Renamed and moved `Renderer.deallocateObject()` => `Geometry.dispose()` and `BufferGeometry.dispose()`.
 - Renamed and moved `Renderer.deallocateRenderTarget()` => `WebGLRenderTarget.dispose()`.
 
-##r52 → r53
+## r52 → r53
 
 - `Sprite`'s size is no longer automatically based on the image size, use `sprite.scale.set( imageWidth, imageHeight, 1.0 )` to achieve the old behavior
 - `SceneLoader` and scene format now use `widthSegments`, `heightSegments`, `depthSegments` instead of `segmentsWidth`, `segmentsHeight`, `segmentsDepth` for definitions of plane, cube and sphere geometries
@@ -232,7 +232,7 @@
 - Loader callbacks which previously only had `geometry` parameter, are now also passed a second one: `materials`: `loader.load( 'file.js', function ( geometry, materials ) {} )`.
 - `GeometryUtils.clone()` is now a method in `Geometry`.
 
-##r51 → r52
+## r51 → r52
 
 - `ShaderExtras` have been split in a different files. `CopyShader`, `FXAAShader`, `NormalShader`, etc
 - Replaced `SceneUtils.traverseHierarchy` with `object.traverse`.
@@ -240,7 +240,7 @@
 - Moved `*Controls` to `examples/js/controls`.
 - Split `SceneUtils.cloneObject` into `*.clone()`
 
-##r50 → r51
+## r50 → r51
 
 - `CameraHelper` API changes: helper is not anymore child of camera, instead it uses reference to camera world matrix
 - texture uniform changes: texture units are now assigned automatically, texture object goes to `value` property instead of `texture` one `{ type: "t", value: 0, texture: map }` => `{ type: "t", value: map }`
@@ -250,7 +250,7 @@
 - type for non-procedural geometries changed in the scene format: `ascii_mesh` => `ascii`, `bin_mesh` => `binary`, `embedded_mesh` => `embedded`
 - `UTF8Loader` (and compressor) were changed to a newer version, supporting more recent version of UTF8 format (`r100+`); loader doesn't create anymore geometries but instead it returns hierarchy with potentially multiple meshes created per each material (or by splitting large model)
 
-##r49 → r50 
+## r49 → r50 
 
 - `Vector3`'s `.getRotationFromMatrix( matrix, scale )` to `Vector3`'s `.setEulerFromRotationMatrix( matrix, order )`.
 - `Vector3`'s `.getEulerXYZFromQuaternion( quaternion )` and `.getEulerYZXFromQuaternion( quaternion )` to `.setEulerFromQuaternion( quaternion, order )`.
@@ -265,16 +265,16 @@ workaround: ```mesh.rotation.x = - Math.PI / 2;``` or ```geometry.applyMatrix( n
 - `geometry.dynamic` is now `true` by default.
 - `Three.js` build renamed to `three.min.js`.
 
-##r48 → r49
+## r48 → r49
 
 - changed `PlaneGeometry` from vertical to horizontal orientation.
 - renamed `__dirtyXXX` attribute properties to `xxxNeedUpdate`.
 - removed `Vertex` class, use `Vector3` instead.
 
-##r47 → r48
+## r47 → r48
 
 - Removed `intersectScene` from `Ray`. Use `intersectObjects( array )` instead.
 
-##r45 → r46
+## r45 → r46
 
 - `loader.load( { model: url, callback: callback } )` to `loader.load( url, callback )`.
