@@ -1,1 +1,1 @@
-This page has been moved to the manual [here](https://threejs.org/docs/#Manual/Next_Steps/How_to_update_things).
+This page has been moved to the manual [here](https://threejs.org/docs/#manual/introduction/How-to-update-things).
