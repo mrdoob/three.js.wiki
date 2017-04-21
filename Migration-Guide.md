@@ -1,3 +1,12 @@
+## r84 → r85
+
+- `MultiMaterial` has been removed. Use an Array instead.
+- Removed `multiplyToArray()` from `Matrix4`.
+- Removed deprecated `SceneLoader`.
+- `BoxHelper update()` has no longer arguments. Use `.setFromObject()` to setup the helper from a different object.
+- `BoxHelper` supports no longer objects of type `Box3`.
+- `DecalGeometry` now produces a `BufferGeometry`.
+
 ## r83 → r84
 
 - Removed `applyToVector3Array()` from `Matrix3`.
