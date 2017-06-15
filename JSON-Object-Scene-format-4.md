@@ -82,18 +82,18 @@ Work in progress.
 ### Example of scene with a simple indexed BufferGeometry plane
 ```javascript
 {
-    "metadata": {
-        "version": 4.3,
-        "type": "Object",
-        "generator": "ObjectExporter"
-    },
-    "textures": [],
-    "images": [],
-    "geometries": [
-        {
-            "uuid": "0A8F2988-626F-411C-BD6A-AC656C4E6878",
-            "type": "BufferGeometry",
-            "data": {
+	"metadata": {
+		"version": 4.3,
+		"type": "Object",
+		"generator": "ObjectExporter"
+	},
+	"textures": [],
+	"images": [],
+	"geometries": [
+		{
+			"uuid": "0A8F2988-626F-411C-BD6A-AC656C4E6878",
+			"type": "BufferGeometry",
+			"data": {
 				"attributes": {
 					"position": {
 						"itemSize": 3,
@@ -128,23 +128,23 @@ Work in progress.
 					"radius": 1
 				}
 			}
-        }
-    ],
-    "materials": [],
-    "object": {
-        "uuid": "378FAA8D-0888-4249-8701-92D1C1F37C51",
-        "type": "Scene",
-        "matrix": [ 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1 ],
-        "children": [
-            {
-                "uuid": "E7B44C44-DD75-4C29-B571-21AD6AEF0CA9",
-                "name": "SharedVertexTest",
-                "type": "Mesh",
-                "geometry": "0A8F2988-626F-411C-BD6A-AC656C4E6878",
-                "matrix": [ 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1 ]
-            }
-        ]
-    }
+		}
+	],
+	"materials": [],
+	"object": {
+		"uuid": "378FAA8D-0888-4249-8701-92D1C1F37C51",
+		"type": "Scene",
+		"matrix": [ 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1 ],
+		"children": [
+			{
+				"uuid": "E7B44C44-DD75-4C29-B571-21AD6AEF0CA9",
+				"name": "SharedVertexTest",
+				"type": "Mesh",
+				"geometry": "0A8F2988-626F-411C-BD6A-AC656C4E6878",
+				"matrix": [ 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1 ]
+			}
+		]
+	}
 }
 ```
 
