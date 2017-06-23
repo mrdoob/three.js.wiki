@@ -1,3 +1,7 @@
+## r85 → r86
+
+- Removed deprecated `Animation`, `AnimationHandler` and `KeyFrameAnimation`
+
 ## r84 → r85
 
 - `MultiMaterial` has been removed. Use an Array instead.
