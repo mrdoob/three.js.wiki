@@ -2,6 +2,7 @@
 
 - The result of the `onLoad` callback of `PDBLoader` has changed. Please have a look at the corresponding [example](https://threejs.org/examples/#webgl_loader_pdb).
 - `AssimpLoader` now uses `LoadingManager`.
+- `GLTF2Loader` has replaced `GLTFLoader`
 
 ## r85 → r86
 
