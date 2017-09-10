@@ -8,5 +8,5 @@
 * If you modify existing code (refactoring / optimization / bug fix), run relevant examples to check they didn't break or that there wasn't some performance regress.
 * Watch out for Closure compiler warnings when building the libs, there should not be any.
 * If some [GitHub issue](https://github.com/mrdoob/three.js/issues) is relevant to patch / feature, it's good to mention issue number with hash (e.g. `#2774`) in a commit message to get cross-reference in GitHub web interface.
-* Format whitespace consistently with the rest of code base. See the Wiki article [Mr.doob's-Code-Style™](http://github.com/mrdoob/three.js/wiki/Mr.doob%27s-Code-Style™), and the online [mrdoobapproves](http://zz85.github.io/mrdoobapproves/) code beautifier. It is highly recommended to use an editor such as [Atom](https://atom.io/) in conjunction with a [ESLint plugin](https://atom.io/packages/linter-eslint).
+* Format whitespace consistently with the rest of code base. See the Wiki article [Mr.doob's-Code-Style™](http://github.com/mrdoob/three.js/wiki/Mr.doob%27s-Code-Style™), and the online [mrdoobapproves](http://zz85.github.io/mrdoobapproves/) code beautifier. It is highly recommended to use an editor such as [Atom](https://atom.io/) in conjunction with an [ESLint plugin](https://atom.io/packages/linter-eslint).
 * Don't include build files in Pull Requests.
