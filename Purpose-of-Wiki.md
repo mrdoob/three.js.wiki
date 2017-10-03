@@ -1,3 +1,3 @@
-This Wiki is intended to be used by developers of three.js - if you want to know how you can contribute to the project then read on! Or if you are already a seasoned developer and have some knowledge that will help other people do so then please add it here.
+This Wiki is intended to be used by developers of three.js - if you want to know how you can contribute to the project then read on. Or if you are already a seasoned developer and have some knowledge that will help other people do so then please add it here.
 
 On the other hand if you are looking for instructions on how to use three.js in your projects, or a complete API reference, check out the [docs](https://threejs.org/docs/), and also the extensive collection of [examples](https://threejs.org/examples/) on the main [threejs.org](https://threejs.org) site. 
