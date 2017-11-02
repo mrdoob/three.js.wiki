@@ -1,9 +1,25 @@
+## r87 → r88
+
+- `CombinedCamera` has been removed.
+- `ColladaLoader2` has replaced `ColladaLoader`.
+- `VRMLLoader` now produces `BufferGeometry`.
+- `WebVR.js` was rewritten. Check out the corresponding [examples](https://threejs.org/examples/?q=webvr) to see the new API.
+- Renamed `type` of `CatmullRomCurve3` to `curveType`.
+- Removed `createPointsGeometry()` from `CurvePath`.
+- Removed `createSpacedPointsGeometry()` from `CurvePath`.
+- Removed `createGeometry()` from `CurvePath`.
+- Renamed `fromPoints()` of `Path` to `setFromPoints()`.
+- Removed `extractAllPoints()` from `Shape`.
+- Renamed `Mirror` to `Reflector`.
+- Renamed `lengthManhattan()` of `Vector2`, `Vector3` and `Vector4` to `manhattanLength()`.
+- Renamed `distanceToManhattan()` of `Vector2` and `Vector3` to `manhattanDistanceTo()`.
+
 ## r86 → r87
 
 - `GLTF2Loader` has replaced `GLTFLoader`.
 - The result of the `onLoad` callback of `PDBLoader` has changed. Please have a look at the corresponding [example](https://threejs.org/examples/#webgl_loader_pdb).
 - `AssimpLoader` now uses `LoadingManager`.
-- Removed `setPreferredShading()` from `ColladaLoader`
+- Removed `setPreferredShading()` from `ColladaLoader`.
 
 ## r85 → r86
 
