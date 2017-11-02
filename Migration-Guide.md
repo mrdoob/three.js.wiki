@@ -4,11 +4,11 @@
 - `ColladaLoader2` has replaced `ColladaLoader`.
 - `VRMLLoader` now produces `BufferGeometry`.
 - `WebVR.js` was rewritten. Check out the corresponding [examples](https://threejs.org/examples/?q=webvr) to see the new API.
-- Renamed `type` of `CatmullRomCurve3` to `curveType`.
+- Renamed `CatmullRomCurve3`'s `type` to `curveType`.
 - Removed `createPointsGeometry()` from `CurvePath`.
 - Removed `createSpacedPointsGeometry()` from `CurvePath`.
 - Removed `createGeometry()` from `CurvePath`.
-- Renamed `fromPoints()` of `Path` to `setFromPoints()`.
+- Renamed `Path`'s `fromPoints()` to `setFromPoints()`.
 - Removed `extractAllPoints()` from `Shape`.
 - Renamed `Mirror` to `Reflector`.
 - Renamed `lengthManhattan()` of `Vector2`, `Vector3` and `Vector4` to `manhattanLength()`.
