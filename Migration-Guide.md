@@ -3,6 +3,7 @@
 - `CombinedCamera` has been removed.
 - `ColladaLoader2` has replaced `ColladaLoader`.
 - `VRMLLoader` now produces `BufferGeometry`.
+- `OBJLoader2` has a new dependency `LoaderSupport` (see [example](https://threejs.org/examples/webgl_loader_obj2.html)
 - `WebVR.js` was rewritten. Check out the corresponding [examples](https://threejs.org/examples/?q=webvr) to see the new API.
 - Renamed `CatmullRomCurve3`'s `type` to `curveType`.
 - Removed `createPointsGeometry()` from `CurvePath`.
