@@ -14,7 +14,7 @@
 - Renamed `Mirror` to `Reflector`.
 - Renamed `lengthManhattan()` of `Vector2`, `Vector3` and `Vector4` to `manhattanLength()`.
 - Renamed `distanceToManhattan()` of `Vector2` and `Vector3` to `manhattanDistanceTo()`.
-- Renamed `AxisHelper` to `AxesHelper`
+- Renamed `AxisHelper` to `AxesHelper`.
 
 ## r86 → r87
 
