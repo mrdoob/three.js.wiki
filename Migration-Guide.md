@@ -6,7 +6,7 @@
 - `OBJLoader2` has a new dependency `LoaderSupport` (see [example](https://threejs.org/examples/webgl_loader_obj2.html)).
 - `WebVR.js` was rewritten. Check out the corresponding [examples](https://threejs.org/examples/?q=webvr) to see the new API.
 - Renamed `CatmullRomCurve3`'s `type` to `curveType`.
-- Removed `createPointsGeometry()` from `CurvePath`. Check out this [example](https://threejs.org/docs/index.html#api/extras/curves/CatmullRomCurve3) to see how to create a geometry object from a series of points.
+- Removed `createPointsGeometry()` from `CurvePath`. Check out this [example](https://threejs.org/docs/index.html#api/extras/curves/CatmullRomCurve3) to see how to create a geometry from a series of points.
 - Removed `createSpacedPointsGeometry()` from `CurvePath`. 
 - Removed `createGeometry()` from `CurvePath`.
 - Renamed `Path`'s `fromPoints()` to `setFromPoints()`.
