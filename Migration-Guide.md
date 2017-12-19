@@ -3,7 +3,7 @@
 - `ImageUtils` has been removed.
 - Removed `extractUrlBase()` from `Loader`. Use `LoaderUtils.extractUrlBase()` instead.
 - `ShapeUtils.triangulateShape()` uses a new and more robust polygon triangulation algorithm now.
-- `Reflector`, `Refractor`, `Water` and `Water2` now accept any planar geometry and not only rectangular ones. The respective constructors have a new signature.
+- `Reflector`, `Refractor`, `Water` and `Water2` accept now any planar geometry and not only rectangular ones. The respective constructors have a new signature.
 
 ## r87 → r88
 
