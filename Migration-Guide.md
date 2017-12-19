@@ -1,3 +1,10 @@
+## r88 → r89
+
+- `ImageUtils` has been removed.
+- Removed `extractUrlBase()` from `Loader`. Use `LoaderUtils.extractUrlBase()` instead.
+- `ShapeUtils.triangulateShape()` uses a new and more robust polygon triangulation algorithm now.
+- `Reflector`, `Refractor`, `Water` and `Water2` now accept any planar geometry and not only rectangular ones. The respective constructors have a new signature.
+
 ## r87 → r88
 
 - `CombinedCamera` has been removed.
@@ -97,7 +104,7 @@
 - Renamed `shadowCameraNear` to `shadow.camera.near`.
 - Renamed `shadowCameraFar` to `shadow.camera.far`.
 - Renamed `shadowCameraFov` to `shadow.camera.fov`.
-- Removed `shadowDarkness`. Add a `THREE.AmbientLight` to you scene instead.
+- Removed `shadowDarkness`. Add a `THREE.AmbientLight` to your scene instead.
 - Removed `ClosedSplineCurve3`. Use `CatmullRomCurve3` with `closed` set to `true`.
 - Removed `MeshPhongMaterial`'s `metal`.
 - Renamed `Box2`'s `empty()` to `isEmpty()`.
