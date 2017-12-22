@@ -1,5 +1,3 @@
-# How to use OpenGL or ANGLE rendering on Windows?
-
 On Windows by default both Chrome and Firefox use ANGLE based rendering backend.
 
 ANGLE is a translation layer between OpenGL ES 2.0 API calls and DirectX 9 API calls:
