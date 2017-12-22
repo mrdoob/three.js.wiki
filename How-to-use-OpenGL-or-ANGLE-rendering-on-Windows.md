@@ -1,4 +1,4 @@
-#How to use OpenGL or ANGLE rendering on Windows?
+# How to use OpenGL or ANGLE rendering on Windows?
 
 On Windows by default both Chrome and Firefox use ANGLE based rendering backend.
 
