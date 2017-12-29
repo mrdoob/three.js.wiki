@@ -31,7 +31,7 @@ The compiled file is at `three.js/build/three.min.js`, with `three.js` being the
 Other builds:
 * `npm run build`: Concatenation only, no compression.
 * `npm run build-closure`: Compile using the [Google Closure Compiler](https://developers.google.com/closure/compiler/).  This is the primary method, but requires [Java](https://www.java.com/en/download/) 7 or higher.
-* `npm run dev`: Automatically concatenate (`npm run build`) when source files are changed?
+* `npm run dev`: Watches the files in 'src' folder and automatically concatenate (`npm run build`) when source files are changed
 
 ##  Why compression?
 
