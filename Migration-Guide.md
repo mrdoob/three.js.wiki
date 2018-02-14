@@ -4,7 +4,7 @@
 - Removed `.shadowMap.renderReverseSided` from `WebGLRenderer`. Set `Material.shadowSide` instead.
 - Removed `.shadowMap.renderSingleSided` from `WebGLRenderer`. Set `Material.shadowSide` instead.
 - Removed `.setFaceCulling()` from `WebGLRenderer`.
-- Removed the JSON exporters for Maya and 3ds Max
+- Removed the JSON exporters for Maya and 3ds Max.
 - Removed `.computeLineDistances()` from `Geometry`. Use  `Line.computeLineDistances()` instead.
 
 ## r88 → r89
