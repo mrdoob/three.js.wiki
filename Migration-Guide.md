@@ -48,6 +48,7 @@
 ## r85 → r86
 
 - Removed deprecated `Animation`, `AnimationHandler` and `KeyFrameAnimation`
+- Swapped y in setViewport() and setScissor()
 
 ## r84 → r85
 
