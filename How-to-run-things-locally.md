@@ -1,1 +1,1 @@
-This page has been moved to the manual [here](https://threejs.org/docs/#manual/introduction/How-to-run-thing-locally).
+This page has been moved to the manual [here](https://threejs.org/docs/#manual/introduction/How-to-run-things-locally).
