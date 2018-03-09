@@ -3,7 +3,8 @@
 - Split `ShaderChunk.lights_template` into `ShaderChunks.lights_fragment_begin`, `ShaderChunnks.lights_fragment_maps` and `ShaderChunks.lights_fragment_end`.
 - Split `ShaderChunk.normal_fragment` into `ShaderChunks.normal_fragment_begin` and `ShaderChunks.normal_fragment_maps`.
 - The semantics of `AnimationAction.repetition` has changed. The first run of the animation is now taken into account.
-- Removed `copyIndicesArray()` from `BufferAttribute`. 
+- Removed `copyIndicesArray()` from `BufferAttribute`.
+- `Geometry.center()` and `BufferGeometry.center()` have new semantics. The return type is now `this`.
 
 ## r89 → r90
 - `Lensflare` has been moved out of the core. Please use [examples/js/objects/Lensflare.js](https://github.com/mrdoob/three.js/blob/master/examples/js/objects/Lensflare.js) if you need lens flares in your scene. Also have a look at the official [example](https://threejs.org/examples/webgl_lensflares.html) to see the new usage of `Lensflare`.
