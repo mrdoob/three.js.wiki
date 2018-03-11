@@ -5,6 +5,7 @@
 - The semantics of `AnimationAction.repetition` has changed. The first run of the animation is now taken into account.
 - Removed `copyIndicesArray()` from `BufferAttribute`.
 - `Geometry.center()` and `BufferGeometry.center()` now return `this` instead of `offset`.
+- Removed `.getWorldRotation()` from `Object3D`
 - Renamed `Triangle.area()` to `Triangle.getArea()`
 - Renamed `Triangle.barycoordFromPoint()` to `Triangle.getBarycoord()`
 - Renamed `Triangle.midpoint()` to `Triangle.getMidpoint()`
