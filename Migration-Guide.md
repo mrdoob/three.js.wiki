@@ -1,5 +1,5 @@
 ## r90 → r91
-- Optional targets are now mandatory method parameters.
+- Optional targets are now mandatory method parameters (with exception of curve classes)
 - Split `ShaderChunk.lights_pars` into `ShaderChunks.lights_pars_begin` and `ShaderChunks.lights_pars_maps`.
 - Split `ShaderChunk.lights_template` into `ShaderChunks.lights_fragment_begin`, `ShaderChunnks.lights_fragment_maps` and `ShaderChunks.lights_fragment_end`.
 - Split `ShaderChunk.normal_fragment` into `ShaderChunks.normal_fragment_begin` and `ShaderChunks.normal_fragment_maps`.
