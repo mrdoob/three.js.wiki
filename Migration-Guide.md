@@ -1,4 +1,5 @@
 ## r90 → r91
+- Optional targets are now mandatory method parameters.
 - Split `ShaderChunk.lights_pars` into `ShaderChunks.lights_pars_begin` and `ShaderChunks.lights_pars_maps`.
 - Split `ShaderChunk.lights_template` into `ShaderChunks.lights_fragment_begin`, `ShaderChunnks.lights_fragment_maps` and `ShaderChunks.lights_fragment_end`.
 - Split `ShaderChunk.normal_fragment` into `ShaderChunks.normal_fragment_begin` and `ShaderChunks.normal_fragment_maps`.
@@ -11,6 +12,7 @@
 - Renamed `Triangle.midpoint()` to `Triangle.getMidpoint()`
 - Renamed `Triangle.normal()` to `Triangle.getNormal()`
 - Renamed `Triangle.plane()` to `Triangle.getPlane()`
+- Remove options `material` and `extrudeMaterial` from `ExtrudeGeometry`
 
 ## r89 → r90
 - `Lensflare` has been moved out of the core. Please use [examples/js/objects/Lensflare.js](https://github.com/mrdoob/three.js/blob/master/examples/js/objects/Lensflare.js) if you need lens flares in your scene. Also have a look at the official [example](https://threejs.org/examples/webgl_lensflares.html) to see the new usage of `Lensflare`.
