@@ -13,6 +13,7 @@
 - Renamed `Triangle.normal()` to `Triangle.getNormal()`
 - Renamed `Triangle.plane()` to `Triangle.getPlane()`
 - Removed options `material` and `extrudeMaterial` from `ExtrudeGeometry`
+- Removed `vertices` from `renderer.info.render`.
 
 ## r89 → r90
 - `Lensflare` has been moved out of the core. Please use [examples/js/objects/Lensflare.js](https://github.com/mrdoob/three.js/blob/master/examples/js/objects/Lensflare.js) if you need lens flares in your scene. Also have a look at the official [example](https://threejs.org/examples/webgl_lensflares.html) to see the new usage of `Lensflare`.
