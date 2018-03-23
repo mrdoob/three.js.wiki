@@ -11,7 +11,7 @@ If your computer has decent OpenGL drivers, you should be able to run WebGL also
 For using OpenGL in Chrome, you need to start it with a command line option:
 
 ```
-chrome.exe --use-gl=desktop
+chrome.exe --use-angle=gl
 ```
 
 For example you could create a separate shortcut and add this flag in `properties -> target`.
