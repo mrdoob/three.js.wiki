@@ -5,6 +5,7 @@
 [[Migration Guide]]
 
 *Developer Guide*
+[[Component Owners]]
 [[Developer's TODO list]]
 [[Mr.doob's Code Style™]]
 [[How to contribute to three.js]]
