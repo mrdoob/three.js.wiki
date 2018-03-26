@@ -10,6 +10,9 @@ List of contributors which have taken ownership of parts of the library:
 [@kaisalmen](https://github.com/kaisalmen)
  * OBJLoader2
 
+[@looeee](https://github.com/looeee)
+ * FBXLoader
+
 [@mugen87](https://github.com/mugen87)
  * ColladaLoader
 
