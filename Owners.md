@@ -1,21 +1,21 @@
 List of contributors which have taken ownership of parts of the library:
 
-@donmccurdy
+[@donmccurdy](https://github.com/donmccurdy)
  * DRACOLoader
  * GLTFLoader
 
-@fernandojsg
+[@fernandojsg](https://github.com/fernandojsg)
  * GLTFExporter
 
-@kaisalmen
+[@kaisalmen](https://github.com/kaisalmen)
  * OBJLoader2
 
-@mugen87
+[@mugen87](https://github.com/mugen87)
  * ColladaLoader
 
-@sunag
+[@sunag](https://github.com/sunag)
  * NodeMaterial
  * SEA3DLoader
 
-@takahirox
+[@takahirox](https://github.com/takahirox)
  * MMDLoader
