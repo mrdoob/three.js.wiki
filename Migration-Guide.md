@@ -1,3 +1,6 @@
+## r91 → r92
+- Removed options `frames` from `ExtrudeGeometry`
+
 ## r90 → r91
 - `Geometry.center()` and `BufferGeometry.center()` now return `this` instead of `offset`.
 - `optionalTarget`s are now mandatory method parameters (with exception of curve classes).
