@@ -1,9 +1,9 @@
 ## r91 → r92
-- Removed option `frames` from `ExtrudeGeometry`.
-- Removed `.getArrays()` from `ExtrudeGeometry`.
-- Removed `.addShapeList()` from `ExtrudeGeometry`.
-- Removed `.addShape()` from `ExtrudeGeometry`.
-- `ExtrudeGeometry.WorldUVGenerator` is now private.
+- Removed option `frames` from `ExtrudeBufferGeometry`.
+- Removed `.getArrays()` from `ExtrudeBufferGeometry`.
+- Removed `.addShapeList()` from `ExtrudeBufferGeometry`.
+- Removed `.addShape()` from `ExtrudeBufferGeometry`.
+- `ExtrudeBufferGeometry.WorldUVGenerator` is now private.
 
 ## r90 → r91
 - `Geometry.center()` and `BufferGeometry.center()` now return `this` instead of `offset`.
