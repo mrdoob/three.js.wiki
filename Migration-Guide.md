@@ -1,5 +1,9 @@
 ## r91 → r92
-- Removed options `frames` from `ExtrudeGeometry`
+- Removed option `frames` from `ExtrudeGeometry`.
+- Removed `.getArrays()` from `ExtrudeGeometry`.
+- Removed `.addShapeList()` from `ExtrudeGeometry`.
+- Removed `.addShape()` from `ExtrudeGeometry`.
+- `ExtrudeGeometry.WorldUVGenerator` is now private.
 
 ## r90 → r91
 - `Geometry.center()` and `BufferGeometry.center()` now return `this` instead of `offset`.
@@ -9,13 +13,13 @@
 - Split `ShaderChunk.normal_fragment` into `ShaderChunks.normal_fragment_begin` and `ShaderChunks.normal_fragment_maps`.
 - The semantics of `AnimationAction.repetition` has changed. The first run of the animation is now taken into account.
 - Removed `copyIndicesArray()` from `BufferAttribute`.
-- Removed `getWorldRotation()` from `Object3D`
-- Renamed `Triangle.area()` to `Triangle.getArea()`
-- Renamed `Triangle.barycoordFromPoint()` to `Triangle.getBarycoord()`
-- Renamed `Triangle.midpoint()` to `Triangle.getMidpoint()`
-- Renamed `Triangle.normal()` to `Triangle.getNormal()`
-- Renamed `Triangle.plane()` to `Triangle.getPlane()`
-- Removed options `material` and `extrudeMaterial` from `ExtrudeGeometry`
+- Removed `getWorldRotation()` from `Object3D`.
+- Renamed `Triangle.area()` to `Triangle.getArea()`.
+- Renamed `Triangle.barycoordFromPoint()` to `Triangle.getBarycoord()`.
+- Renamed `Triangle.midpoint()` to `Triangle.getMidpoint()`.
+- Renamed `Triangle.normal()` to `Triangle.getNormal()`.
+- Renamed `Triangle.plane()` to `Triangle.getPlane()`.
+- Removed options `material` and `extrudeMaterial` from `ExtrudeGeometry`.
 - Removed `vertices` from `renderer.info.render`.
 
 ## r89 → r90
