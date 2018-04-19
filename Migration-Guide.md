@@ -4,6 +4,7 @@
 - Removed `.addShapeList()` from `ExtrudeBufferGeometry`.
 - Removed `.addShape()` from `ExtrudeBufferGeometry`.
 - `ExtrudeGeometry.WorldUVGenerator` is now private.
+- `SVGLoader` now parses SVG input and returns an array of `ShapePath` objects.
 
 ## r90 → r91
 - `Geometry.center()` and `BufferGeometry.center()` now return `this` instead of `offset`.
