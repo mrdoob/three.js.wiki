@@ -1,3 +1,7 @@
+## r92 → r93
+
+- Renamed option `amount` to `depth` in `ExtrudeBufferGeometry`.
+
 ## r91 → r92
 - Removed option `frames` from `ExtrudeBufferGeometry`.
 - Removed `.getArrays()` from `ExtrudeBufferGeometry`.
