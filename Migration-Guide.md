@@ -2,6 +2,7 @@
 
 - Renamed option `amount` to `depth` in `ExtrudeBufferGeometry`.
 - The Blender exporter has been removed. See [#12903](https://github.com/mrdoob/three.js/issues/12903) and [#14117](https://github.com/mrdoob/three.js/pull/14117) for more information. Also have a look at the new guide [Loading 3D models](https://rawgit.com/mrdoob/three.js/dev/docs/#manual/introduction/Loading-3D-models).
+- `STLBinaryExporter` has been removed. It's now part of `STLExporter`.
 
 ## r91 → r92
 - Removed option `frames` from `ExtrudeBufferGeometry`.
