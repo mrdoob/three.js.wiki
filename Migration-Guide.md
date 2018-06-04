@@ -1,3 +1,7 @@
+## r93 → r94
+
+- `MD2Loader` now produces a `BufferGeometry`.
+
 ## r92 → r93
 
 - Renamed option `amount` to `depth` in `ExtrudeBufferGeometry`.
