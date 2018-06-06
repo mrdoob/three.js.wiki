@@ -6,7 +6,6 @@
 
 *Developer Guide*
 [[Owners]]
-[[Developer's TODO list]]
 [[Mr.doob's Code Style™]]
 [[How to contribute to three.js]]
 [[An introduction to using Git]]
