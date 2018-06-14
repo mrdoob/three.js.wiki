@@ -1,7 +1,7 @@
 ## r93 → r94
 
-- `MD2Loader` now produces a `BufferGeometry`.
-- `XLoader` now produces a `BufferGeometry`.
+- `MD2Loader` now produces `BufferGeometry`.
+- `XLoader` now produces `BufferGeometry`.
 - Removed deprecated `VRControls` and `VREffect`.
 
 ## r92 → r93
