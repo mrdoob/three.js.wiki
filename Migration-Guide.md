@@ -3,7 +3,7 @@
 - `MD2Loader` now produces `BufferGeometry`.
 - `XLoader` now produces `BufferGeometry`.
 - Removed deprecated `VRControls` and `VREffect`.
-- Removed CTM, FBX, msgpack and UTF8 converters.
+- Removed deprecated CTM, FBX, msgpack and UTF8 converters.
 
 ## r92 → r93
 
