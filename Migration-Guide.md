@@ -2,10 +2,10 @@
 
 - `MD2Loader` now produces `BufferGeometry`.
 - `XLoader` now produces `BufferGeometry`.
-- Removed deprecated `VRControls` and `VREffect`.
 - Removed deprecated CTM, FBX, msgpack and UTF8 converters.
 - Removed deprecated `UTF8Loader`.
 - Renamed `EquiangularToCubeGenerator` to `EquirectangularToCubeGenerator`.
+- Removed deprecated `VRControls` and `VREffect`.
 - `DaydreamController` and `GearVRController` are now deprecated. The new directory of these file is `examples/js/vr/deprecated/`.
 
 ## r92 → r93
