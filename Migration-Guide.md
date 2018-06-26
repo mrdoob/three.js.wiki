@@ -6,6 +6,7 @@
 - Removed deprecated CTM, FBX, msgpack and UTF8 converters.
 - Removed deprecated `UTF8Loader`.
 - Renamed `EquiangularToCubeGenerator` to `EquirectangularToCubeGenerator`.
+- `DaydreamController` and `GearVRController` are now deprecated. The new directory of these file is `examples/js/vr/deprecated/`.
 
 ## r92 → r93
 
