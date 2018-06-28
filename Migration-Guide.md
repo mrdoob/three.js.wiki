@@ -1,5 +1,6 @@
 ## r93 → r94
 
+- `TDSLoader` now produces `BufferGeometry`.
 - `MD2Loader` now produces `BufferGeometry`.
 - `XLoader` now produces `BufferGeometry`.
 - Removed deprecated CTM, FBX, msgpack and UTF8 converters.
