@@ -1,3 +1,7 @@
+## r94 → r95
+
+- `OrbitControls.mouseButtons` key-value pairs have been renamed. Please make a note of it if you wish to change the mouse button bindings.
+
 ## r93 → r94
 
 - `TDSLoader` now produces `BufferGeometry`.
