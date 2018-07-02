@@ -1,6 +1,7 @@
 ## r94 → r95
 
 - `OrbitControls.mouseButtons` key-value pairs have been renamed. Please make a note of it if you wish to change the mouse button bindings.
+- `BufferSubdivisionModifier` has been removed. Use `SubdivisionModifier` instead.
 
 ## r93 → r94
 
