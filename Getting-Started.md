@@ -18,7 +18,7 @@ Next, define a camera. The renderer object will use this camera as it renders th
 		0.1,		// Near
 		10000		// Far
 	);
-	camera.position.set( 15, 10, 15 );
+	camera.position.set( -15, 10, 15 );
 	camera.lookAt( scene.position );
 ```
 In the camera variable definition, the first parameter in the PerspectiveCamera function handles the field of view width. The second parameter defines the aspect ratio: viewing area width divided by viewing area height. The third and fourth parameters specify cut-off points for objects in the camera's view. If the distance between the camera and an object falls outside the range defined between NEAR and FAR then that object will not render in the scene. The position.set line sets the camera's XYZ coordinates to -15, 10, and 15 respectively, and the last line points the camera at the scene object position.
