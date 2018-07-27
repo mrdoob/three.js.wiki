@@ -2,6 +2,7 @@
 
 - `OrbitControls.mouseButtons` key-value pairs have been renamed. Please make a note of it if you wish to change the mouse button bindings.
 - `BufferSubdivisionModifier` has been removed. Use `SubdivisionModifier` instead.
+- Sprites are rendered now along opaque and transparent objects.
 
 ## r93 → r94
 
