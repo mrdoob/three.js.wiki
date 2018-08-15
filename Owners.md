@@ -1,5 +1,8 @@
 List of contributors which have taken ownership of parts of the library:
 
+[@arodic](https://github.com/arodic)
+ * TransformControls
+
 [@donmccurdy](https://github.com/donmccurdy)
  * DRACOLoader
  * GLTFLoader
