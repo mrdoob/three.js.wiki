@@ -1,3 +1,7 @@
+## r95 → r96
+
+- `Object3D.lookAt()` now supports rotated parents.
+
 ## r94 → r95
 
 - `OrbitControls.mouseButtons` key-value pairs have been renamed. Please make a note of it if you wish to change the mouse button bindings.
