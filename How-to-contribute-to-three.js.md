@@ -1,5 +1,3 @@
-# How to contribute to three.js?
-
 * Always make your contributions for the latest `dev` branch, not `master`.
 * Create separate branches per patch or feature.
 * Once done with a patch / feature do not add more commits to a feature branch (pull requests are not repository state snapshots, any change you do in that branch will be included in the pull request).
