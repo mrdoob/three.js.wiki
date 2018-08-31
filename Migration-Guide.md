@@ -1,12 +1,13 @@
 ## r95 → r96
 
 - `Object3D.lookAt()` now supports rotated parents.
+- `EquirectangularToCubeGenerator` constructor args have changed. Please make a note of it.
 
 ## r94 → r95
 
 - `OrbitControls.mouseButtons` key-value pairs have been renamed. Please make a note of it if you wish to change the mouse button bindings.
 - `BufferSubdivisionModifier` has been removed. Use `SubdivisionModifier` instead.
-- Sprites are rendered now along opaque and transparent objects.
+- Sprites are now rendered concurrently with opaque and transparent objects.
 - Keyframe tracks are no longer automatically validated and optimized. Users need to explicitly call `.validate/optimize()`.
 - Renamed shader chunk `lights_pars_maps` to `envmap_physical_pars_fragment`.
 
