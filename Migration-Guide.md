@@ -1,3 +1,9 @@
+## r96 → r97
+
+- Removed `BinaryLoader`.
+- `WebGLRenderer.clearTarget()` is now deprecated. Use `WebGLRenderer.setRenderTarget()` in combination with `WebGLRenderer.clear()` instead.
+
+
 ## r95 → r96
 
 - `Object3D.lookAt()` now supports rotated parents.
