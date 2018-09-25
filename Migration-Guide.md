@@ -2,6 +2,8 @@
 
 - Removed `BinaryLoader`.
 - `WebGLRenderer.clearTarget()` is now deprecated. Use `WebGLRenderer.setRenderTarget()` in combination with `WebGLRenderer.clear()` instead.
+- Renamed `JSONLoader.setTexturePath()` to `JSONLoader.setResourcePath()`
+- Refactored `PointerLockControls`. Please have a look at the [official example](https://threejs.org/examples/misc_controls_pointerlock.html) to see the new API.
 
 
 ## r95 → r96
