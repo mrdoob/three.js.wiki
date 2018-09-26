@@ -7,7 +7,7 @@
 - `GLTFLoader.setPath()` is now used for the original glTF file. Use `GLTFLoader.setResourcePath()` if you want to change the path for resources like textures.
 - `TDSLoader.setPath()` is now used for the original 3DS file. Use `TDSLoader.setResourcePath()` if you want to change the path for resources like textures.
 - Refactored `PointerLockControls`. Please have a look at the [official example](https://threejs.org/examples/misc_controls_pointerlock.html) to see the new API.
-- `/examples/js/Detector.js` was refactored to `/examples/js/WebGL.js`.
+- `Detector.js` was refactored to `WebGL.js`.
 
 
 ## r95 → r96
