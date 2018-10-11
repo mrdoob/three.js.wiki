@@ -1,3 +1,7 @@
+## r97 → r98
+
+- Renamed `ObjectLoader.setTexturePath()` to `ObjectLoader.setResourcePath()`. Added `ObjectLoader.setPath()`.
+
 ## r96 → r97
 
 - Removed `BinaryLoader`.
