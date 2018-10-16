@@ -1,6 +1,7 @@
 ## r97 → r98
 
 - Renamed `ObjectLoader.setTexturePath()` to `ObjectLoader.setResourcePath()`. Added `ObjectLoader.setPath()`.
+- `CanvasRenderer` has been removed.
 
 ## r96 → r97
 
