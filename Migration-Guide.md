@@ -18,7 +18,7 @@
 ## r95 → r96
 
 - `Object3D.lookAt()` now supports rotated parents.
-- `EquirectangularToCubeGenerator` constructor args have changed. Please make a note of it.
+- `EquirectangularToCubeGenerator` constructor args have changed.
 
 ## r94 → r95
 
