@@ -2,6 +2,7 @@
 
 - Renamed `ObjectLoader.setTexturePath()` to `ObjectLoader.setResourcePath()`. Added `ObjectLoader.setPath()`.
 - `CanvasRenderer` has been removed.
+- The order of `LoadingManager`'s callbacks has changed. `onError()` is now called before `onLoad()`.
 
 ## r96 → r97
 
