@@ -1,3 +1,7 @@
+## r98 → r99
+
+- `WebGLRenderTarget.texture.generateMipmaps` is now set to `false` by default.
+
 ## r97 → r98
 
 - Renamed `ObjectLoader.setTexturePath()` to `ObjectLoader.setResourcePath()`. Added `ObjectLoader.setPath()`.
