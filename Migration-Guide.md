@@ -1,7 +1,7 @@
 ## r98 → r99
 
 - `WebGLRenderTarget.texture.generateMipmaps` is now set to `false` by default.
-- There is now a new (not backwards compatible) implementation for `SSAOShader` and `SSAOPass`.
+- There is a new (not backwards compatible) implementation for `SSAOShader` and `SSAOPass`.
 
 ## r97 → r98
 
