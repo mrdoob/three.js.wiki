@@ -2,7 +2,6 @@
 
 - `WebGLRenderTarget.texture.generateMipmaps` is now set to `false` by default.
 - There is a new (not backwards compatible) implementation for `SSAOShader` and `SSAOPass`.
-- `JSONLoader` has been removed from the `THREE` namespace. Please include the file from `examples/js/loaders/deprecated/JSONLoader.js` if you still need it.
 
 ## r97 → r98
 
