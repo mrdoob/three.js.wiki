@@ -21,7 +21,7 @@ npm install
 
 * Run the build script.
 ```bash
-npm run build-uglify
+npm run build
 ```
 
 The compiled file is at `three.js/build/three.min.js`, with `three.js` being the uncompressed concatenated file.
