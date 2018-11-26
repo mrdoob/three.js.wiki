@@ -2,6 +2,8 @@
 
 - `WebGLRenderTarget.texture.generateMipmaps` is now set to `false` by default.
 - There is a new (not backwards compatible) implementation for `SSAOShader` and `SSAOPass`.
+- Removed `Geometry` support from `SkinnedMesh`. Use `BufferGeometry` instead.
+- Removed `SkinnedMesh.initBones()`. No longer `SkinnedMesh` constructor builds bone graph. Build by yourself and then call `SkinnedMesh.bind()`.
 
 ## r97 → r98
 
