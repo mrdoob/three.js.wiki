@@ -5,7 +5,7 @@
 - `JSONLoader` has been removed from core. It is now located here: `examples/js/loaders/deprecated/JSONLoader.js`.
 - Removed `Geometry` support from `ObjectLoader`. Use `BufferGeometry` instead.
 - Removed `Geometry` support from `SkinnedMesh`. Use `BufferGeometry` instead.
-- Removed `SkinnedMesh.initBones()`. The `SkinnedMesh` constructor does not build the bone graph anymore. You have to do this by yourself and then call `SkinnedMesh.bind()`.
+- Removed `SkinnedMesh.initBones()`. The `SkinnedMesh` constructor does not build the bone graph anymore. You have to do this by yourself and then call [SkinnedMesh.bind()](https://threejs.org/docs/#api/en/objects/SkinnedMesh.bind) in order to bind the prepared skeleton.
 
 ## r97 → r98
 
