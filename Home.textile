@@ -13,7 +13,6 @@
 [[How to use OpenGL or ANGLE rendering on Windows]]
 
 *Three.js JSON format schema*
-[[JSON Model format 3]] (Deprecated)
 [[JSON Geometry format 4]]
 [[JSON Texture format 4]]
 [[JSON Material format 4]]
