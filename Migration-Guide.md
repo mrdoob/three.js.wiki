@@ -2,10 +2,10 @@
 
 - `WebGLRenderTarget.texture.generateMipmaps` is now set to `false` by default.
 - There is a new (not backwards compatible) implementation for `SSAOShader` and `SSAOPass`.
-- `JSONLoader` has been removed from core. It is now located here: `examples/js/loaders/deprecated/JSONLoader.js`.
-- Removed `Geometry` support from `ObjectLoader`. Use `BufferGeometry` instead.
+- `JSONLoader` has been removed from core. It is now located in `examples/js/loaders/deprecated/LegacyJSONLoader.js`.
+- Removed `Geometry` support from `ObjectLoader`. You have to include `LegacyJSONLoader` if you still want to load geometry data of type `Geometry`. 
 - Removed `Geometry` support from `SkinnedMesh`. Use `BufferGeometry` instead.
-- Removed `SkinnedMesh.initBones()`. The `SkinnedMesh` constructor does not build the bone graph anymore. You have to do this by yourself and then call [SkinnedMesh.bind()](https://threejs.org/docs/#api/en/objects/SkinnedMesh.bind) in order to bind the prepared skeleton.
+- Removed `SkinnedMesh.initBones()`. The `SkinnedMesh` constructor does not build the bone hierarchy anymore. You have to do this by yourself and then call [SkinnedMesh.bind()](https://threejs.org/docs/#api/en/objects/SkinnedMesh.bind) in order to bind the prepared skeleton.
 
 ## r97 → r98
 
