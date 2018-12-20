@@ -1,3 +1,7 @@
+## r99 → r100
+
+- `Octree` has been removed.
+
 ## r98 → r99
 
 - `WebGLRenderTarget.texture.generateMipmaps` is now set to `false` by default.
