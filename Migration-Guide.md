@@ -1,6 +1,7 @@
 ## r99 → r100
 
 - `Octree` has been removed.
+- Removed `Geometry` support from `Mesh.updateMorphTargets()`. Use `BufferGeometry` instead.
 
 ## r98 → r99
 
