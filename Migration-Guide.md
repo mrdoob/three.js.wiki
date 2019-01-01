@@ -2,6 +2,7 @@
 
 - `Octree` has been removed.
 - Removed `Geometry` support from `Mesh.updateMorphTargets()`. Use `BufferGeometry` instead.
+- The default orientation of `RectAreaLight` has changed. It now looks along the negative z-axis.
 
 ## r98 → r99
 
