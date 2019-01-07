@@ -11,7 +11,6 @@
   * [JSON Texture format 4](./JSON-Texture-format-4)
   * [JSON Material format 4](./JSON-Material-format-4)
   * [JSON Object Scene format 4](./JSON-Object-Scene-format-4)
-  * [Uniforms types](./Uniforms-types)
   * [Using SketchUp Models](./Using-SketchUp-Models)
   * [Getting Started](./Getting-Started)
 
