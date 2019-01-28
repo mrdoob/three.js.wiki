@@ -1,3 +1,7 @@
+## r100 → r101
+
+- Added `FirstPersonControls.lookAt()`. `lat`, `lon`, `phi`, `theta` and `target` were removed from the public API. `FirstPersonControls` also respects the initial camera orientation now.
+
 ## r99 → r100
 
 - `Octree` has been removed.
