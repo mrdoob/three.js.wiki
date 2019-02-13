@@ -1,6 +1,6 @@
 ## r101 → r102
 
-- Removed `renderTarget` and `forceClear` from `WebGLRenderer.render()`. Please use `.setRenderTarget()` and `.clear()` instead before you perform the rendering. 
+- Removed `renderTarget` and `forceClear` parameters from `WebGLRenderer.render()`. Please use `.setRenderTarget()` and `.clear()` instead before you perform the rendering. 
 
 ## r100 → r101
 
