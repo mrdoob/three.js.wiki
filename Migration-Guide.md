@@ -2,7 +2,7 @@
 
 - Removed `renderTarget` and `forceClear` parameters from `WebGLRenderer.render()`. Please use `.setRenderTarget()` and `.clear()` instead before you perform the rendering. 
 
-- In `WebGLRenderer.setViewport()` and `WebGLRenderer.setViewport()`, `(x, y)` is the coordinate of the _lower left_ corner of the rectangular region.
+- In `WebGLRenderer.setViewport()` and `WebGLRenderer.setScissor()`, `(x, y)` is the coordinate of the _lower left_ corner of the rectangular region.
 
 ## r100 → r101
 
