@@ -4,6 +4,8 @@
 
 - In `WebGLRenderer.setViewport()` and `WebGLRenderer.setScissor()`, `(x, y)` is the coordinate of the _lower left_ corner of the rectangular region.
 
+- `WebGLRenderer.getSize()` now requires a `Vector2` argument.
+
 ## r100 → r101
 
 - Added `FirstPersonControls.lookAt()`. `lat`, `lon`, `phi`, `theta` and `target` were removed from the public API. `FirstPersonControls` also respects the initial camera orientation now.
