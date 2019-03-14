@@ -1,3 +1,7 @@
+## r102 → r103
+
+- The `npm` script `npm run editor` was removed. The editor is now a Progressive Web App (PWA).
+
 ## r101 → r102
 
 - Removed `renderTarget` and `forceClear` parameters from `WebGLRenderer.render()`. Please use `.setRenderTarget()` and `.clear()` instead before you perform the rendering. Be aware that it's now necessary to execute `renderer.setRenderTarget( null )` in order to unset an active render target.
