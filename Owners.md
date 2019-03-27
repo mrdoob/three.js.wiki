@@ -15,6 +15,7 @@ List of contributors which have taken ownership of parts of the library:
 
 [@looeee](https://github.com/looeee)
  * FBXLoader
+ * LWOLoader
 
 [@mugen87](https://github.com/mugen87)
  * ColladaLoader
