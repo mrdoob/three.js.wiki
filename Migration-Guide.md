@@ -1,6 +1,7 @@
 ## r102 → r103
 
 - The `npm` script `npm run editor` was removed. The editor is now a Progressive Web App (PWA).
+- The parameter of `SVGLoader.onLoad()` now returns a `data` object containing the root node of the SVG document and an array of `ShapePath`.
 
 ## r101 → r102
 
