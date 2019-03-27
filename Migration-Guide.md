@@ -1,7 +1,7 @@
 ## r102 → r103
 
 - The `npm` script `npm run editor` was removed. The editor is now a Progressive Web App (PWA).
-- The callback parameter of `SVGLoader.onLoad()` is now an object (`data`) containing the root node of the SVG document and an array of `ShapePath`.
+- The callback parameter of `SVGLoader.onLoad()` is now an object (`data`) containing the root node of the SVG document and an array of `ShapePath` objects.
 
 ## r101 → r102
 
