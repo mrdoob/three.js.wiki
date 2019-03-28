@@ -1,7 +1,7 @@
 ## r102 → r103
 
 - The `npm` script `npm run editor` was removed. The editor is now a Progressive Web App (PWA).
-- The callback parameter of `SVGLoader.onLoad()` is now an object (`data`) containing the root node of the SVG document and an array of `ShapePath` objects.
+- The callback parameter of `SVGLoader.onLoad()` is now an object (`data`) containing the root node of the SVG document and an array of `ShapePath` objects. Also, all paths are returned now (not only the ones with `fill` color)
 - Removed `.allocTextureUnit()`, `.setTexture2D()`, `.setTexture()` and `.setTextureCube()` from `WebGLRenderer`. These methods were never intended to be part of `WebGLRenderer`'s public API and are now private (as a part of `WebGLTexture`).
 
 ## r101 → r102
