@@ -1,3 +1,7 @@
+## r103 → r104
+
+- For performance reasons, `WebGLRenderer` does not perform error checking and reporting when shader programs are being compiled. You have to set `renderer.debug.checkShaderErrors` to `true` to restore the previous behavior.
+
 ## r102 → r103
 
 - The `npm` script `npm run editor` was removed. The editor is now a Progressive Web App (PWA).
