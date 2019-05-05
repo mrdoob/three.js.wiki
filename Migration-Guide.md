@@ -1,3 +1,8 @@
+## r104 → r105
+
+- The default of `WebGLRenderer.debug.checkShaderErrors` is now `false`.
+
+
 ## r103 → r104
 
 - For performance reasons, `WebGLRenderer` does no longer perform error checking and reporting when shader programs are being compiled. You have to set `renderer.debug.checkShaderErrors` to `true` to restore the previous behavior.
