@@ -1,7 +1,6 @@
 ## r104 → r105
 
-- The default of `WebGLRenderer.debug.checkShaderErrors` is now `false`.
-
+- For usability reasons, the default of `WebGLRenderer.debug.checkShaderErrors` is now `false`.
 
 ## r103 → r104
 
