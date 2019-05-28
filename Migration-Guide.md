@@ -2,6 +2,7 @@
 
 - For usability reasons, the default of `WebGLRenderer.debug.checkShaderErrors` is now `false`.
 - `EffectComposer.setSize()` now respects the pixel ratio. An instance of `EffectComposer` can now be resized with the same `width` and `height` values like `WebGLRenderer`.
+- Renamed `QuickHull` to `ConvexHull`. The file is now located in `examples/js/math`.
 
 ## r103 → r104
 
