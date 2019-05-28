@@ -6,7 +6,7 @@
 - `SimplexNoise` and `ImprovedNoise` are now in the `THREE` namespace and located in `examples/js/math`.
 - `AnimationClipCreator` is now located in `examples/js/animation`.
 - `ParametricGeometries ` is now located in `examples/js/geometries`.
-- `hilber2d` and `hilber3D` were removed. Please use `GeometryUtils.hilbert2D()` and `GeometryUtils.hilbert3D()` instead.
+- `hilbert2d` and `hilbert3D` were removed. Please use `GeometryUtils.hilbert2D()` and `GeometryUtils.hilbert3D()` instead.
 
 ## r103 → r104
 
