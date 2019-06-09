@@ -1,3 +1,7 @@
+## r105 → r106
+
+- `VRMLLoader` has a new implementation. It's necessary now to include `chevrotain.min.js` into your code. Check out the [official example](https://threejs.org/examples/webgl_loader_vrml.html) for more details.
+
 ## r104 → r105
 
 - For usability reasons, the default of `WebGLRenderer.debug.checkShaderErrors` is now `false`.
