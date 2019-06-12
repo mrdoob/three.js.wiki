@@ -4,7 +4,7 @@
 
 ## r104 → r105
 
-- For usability reasons, the default of `WebGLRenderer.debug.checkShaderErrors` is now `false`.
+- `WebGLRenderer.debug.checkShaderErrors` is now `true` by default.
 - `EffectComposer.setSize()` now respects the pixel ratio. An instance of `EffectComposer` can now be resized with the same `width` and `height` values like `WebGLRenderer`.
 - Renamed `QuickHull` to `ConvexHull`. The file is now located in `examples/js/math`.
 - `SimplexNoise` and `ImprovedNoise` are now in the `THREE` namespace and located in `examples/js/math`.
