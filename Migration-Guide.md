@@ -4,6 +4,7 @@
 - The optional `update` arg has been removed from the public API of the following methods: `Euler.setFromRotationMatrix( m, order )`, `Euler.setFromQuaternion( q, order )`, and `Quaternion.setFromEuler( e )`.
 - `GPUParticleSystem` has been removed.
 - `DracoExporter` has been renamed to `DRACOExporter`.
+- Objects of type `LOD` are now updated automatically by `WebGLRenderer`. Set `LOD. autoUpdate` to `false` if you want to perform the update by yourself.
 
 ## r104 → r105
 
