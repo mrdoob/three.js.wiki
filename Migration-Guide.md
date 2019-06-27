@@ -1,5 +1,6 @@
 ## r105 → r106
 
+- All examples now use ES6 modules.
 - `VRMLLoader` has a new implementation. It's necessary now to include `chevrotain.min.js` into your code. Check out the [official example](https://threejs.org/examples/webgl_loader_vrml.html) for more details.
 - The optional `update` arg has been removed from the public API of the following methods: `Euler.setFromRotationMatrix( m, order )`, `Euler.setFromQuaternion( q, order )`, and `Quaternion.setFromEuler( e )`.
 - `GPUParticleSystem` has been removed.
