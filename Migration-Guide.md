@@ -5,6 +5,7 @@
 - `GPUParticleSystem` has been removed.
 - `DracoExporter` has been renamed to `DRACOExporter`.
 - Objects of type `LOD` are now updated automatically by `WebGLRenderer`. Set `LOD.autoUpdate` to `false` if you want to perform the update by yourself.
+- MTL related functions like `.loadMtl()` have been removed from `OBJLoader2`. Please use `MTLLoader` and `MtlObjBridge` as shown in basic obj2 example.
 
 ## r104 → r105
 
