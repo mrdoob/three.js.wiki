@@ -1,3 +1,7 @@
+## r106 → r107
+
+- `WebGLRenderer.getActiveMipMapLevel()` has been renamed to `WebGLRenderer.getActiveMipmapLevel()`
+
 ## r105 → r106
 
 - All examples now use ES6 modules.
