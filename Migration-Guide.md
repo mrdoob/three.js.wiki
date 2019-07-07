@@ -1,6 +1,6 @@
 ## r106 → r107
 
-- `WebGLRenderer.getActiveMipMapLevel()` has been renamed to `WebGLRenderer.getActiveMipmapLevel()`
+- Renamed `WebGLRenderer.getActiveMipMapLevel()` to `WebGLRenderer.getActiveMipmapLevel()`
 
 ## r105 → r106
 
