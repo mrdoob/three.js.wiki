@@ -1,6 +1,6 @@
 ## r106 → r107
 
-- Renamed `WebGLRenderer.getActiveMipMapLevel()` to `WebGLRenderer.getActiveMipmapLevel()`
+- Renamed `WebGLRenderer.getActiveMipMapLevel()` to `WebGLRenderer.getActiveMipmapLevel()`.
 - `WebGL` (the namespace from `examples/js/WebGL.js`) is now in the `THREE` namespace.
 
 ## r105 → r106
