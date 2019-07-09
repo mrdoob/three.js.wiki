@@ -6,7 +6,6 @@
   * [An introduction to using Git](./An-introduction-to-using-Git)
   * [Dev Branch Examples](./Dev-Branch-Examples)
   * [How to use OpenGL or ANGLE rendering on Windows](./How-to-use-OpenGL-or-ANGLE-rendering-on-Windows)
-  * [How to run things locally](./How-to-run-things-locally)
   * [JSON Geometry format 4](./JSON-Geometry-format-4)
   * [JSON Texture format 4](./JSON-Texture-format-4)
   * [JSON Material format 4](./JSON-Material-format-4)
