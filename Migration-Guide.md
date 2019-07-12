@@ -3,6 +3,7 @@
 - Renamed `WebGLRenderer.getActiveMipMapLevel()` to `WebGLRenderer.getActiveMipmapLevel()`.
 - `WebGL` (the namespace from `examples/js/WebGL.js`) is now in the `THREE` namespace.
 - The module `MapControls` is now part of `OrbitControls`. Check out the official [example](https://threejs.org/examples/misc_controls_map) for more information.
+- `WebGLRenderer.context` has been removed. Please use `WebGLRenderer.getContext()` instead.
 
 ## r105 → r106
 
