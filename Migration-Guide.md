@@ -1,5 +1,6 @@
 ## r106 → r107
 
+- In the Texture Filter Constants, `MipMap` is now `Mipmap`.  For example, `THREE.LinearMipMapLinearFilter` is now `THREE.LinearMipmapLinearFilter`.
 - Renamed `WebGLRenderer.getActiveMipMapLevel()` to `WebGLRenderer.getActiveMipmapLevel()`.
 - `WEBGL` (the namespace from `examples/js/WebGL.js`) is now in the `THREE` namespace.
 - `WEBVR` (the namespace from `examples/js/vr/WebVR.js`) is now in the `THREE` namespace.
