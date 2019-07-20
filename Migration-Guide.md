@@ -5,6 +5,7 @@
 - `WEBGL` (the namespace from `examples/js/WebGL.js`) is now in the `THREE` namespace.
 - `WEBVR` (the namespace from `examples/js/vr/WebVR.js`) is now in the `THREE` namespace.
 - The module `MapControls` is now part of `OrbitControls`. Check out the official [example](https://threejs.org/examples/misc_controls_map) for more information.
+- `OrbitControls` and `MapControls` now have a new default value for `dampingFactor`.
 - `WebGLRenderer.context` has been removed. Please use `WebGLRenderer.getContext()` instead.
 
 ## r105 → r106
