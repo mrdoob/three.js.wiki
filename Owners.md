@@ -19,6 +19,7 @@ List of contributors which have taken ownership of parts of the library:
 
 [@mugen87](https://github.com/mugen87)
  * ColladaLoader
+ * VRMLLoader
 
 [@sunag](https://github.com/sunag)
  * NodeMaterial
