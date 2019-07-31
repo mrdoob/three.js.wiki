@@ -8,6 +8,7 @@
 - `OrbitControls` and `MapControls` now have a new default value for `dampingFactor`.
 - `WebGLRenderer.context` has been removed. Please use `WebGLRenderer.getContext()` instead.
 - `FBXLoader` now correctly sets the texture encoding. When using FBX assets in your scene, you have to set `renderer.gammaOutput = true;` (unless you need post-processing in linear colorspace).
+- When loading an FBX asset with TGA textures, `FBXLoader` requires now the following setup: `THREE.Loader.Handlers.add( /\.tga$/i, new TGALoader() );`.
 
 ## r105 → r106
 
