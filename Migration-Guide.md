@@ -7,6 +7,7 @@
 - The module `MapControls` is now part of `OrbitControls`. Check out the official [example](https://threejs.org/examples/misc_controls_map) for more information.
 - `OrbitControls` and `MapControls` now have a new default value for `dampingFactor`.
 - `WebGLRenderer.context` has been removed. Please use `WebGLRenderer.getContext()` instead.
+- `FBXLoader` now correctly sets the texture encoding. When using FBX assets in your scene, you have to set `renderer.gammaOutput = true;` (unless you need post-processing in linear colorspace).
 
 ## r105 → r106
 
