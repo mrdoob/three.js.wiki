@@ -1,3 +1,7 @@
+## r107 → r108
+
+- `CTMLoader` has been removed.
+
 ## r106 → r107
 
 - In the Texture Filter Constants, `MipMap` is now `Mipmap`.  For example, `THREE.LinearMipMapLinearFilter` is now `THREE.LinearMipmapLinearFilter`.
