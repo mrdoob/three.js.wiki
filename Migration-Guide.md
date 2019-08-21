@@ -1,6 +1,7 @@
 ## r107 → r108
 
 - `CTMLoader` has been removed.
+- In `MeshPhysicalMaterial`, renamed `.clearCoat` to `.clearcoat` and `.clearCoatRoughness` to `.clearcoatRoughness`.
 
 ## r106 → r107
 
