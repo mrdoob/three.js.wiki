@@ -2,6 +2,7 @@
 
 - `CTMLoader` has been removed.
 - In `MeshPhysicalMaterial`, renamed `.clearCoat` to `.clearcoat` and `.clearCoatRoughness` to `.clearcoatRoughness`.
+- Removed `.initMaterials()` and `.createMaterial()` from `Loader`.
 
 ## r106 → r107
 
