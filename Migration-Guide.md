@@ -1,5 +1,7 @@
 ## r108 → r109
 
+- ` Loader.Handler` has been removed. Use the new interface of `LoadingManager` instead (`.addHandler()`, `.removeHandler()` and `.getHandler()`).
+
 ## r107 → r108
 
 - `CTMLoader` has been removed.
