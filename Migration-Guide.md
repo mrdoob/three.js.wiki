@@ -8,6 +8,7 @@
 - In `MeshPhysicalMaterial`, renamed `.clearCoat` to `.clearcoat` and `.clearCoatRoughness` to `.clearcoatRoughness`.
 - Removed `.initMaterials()` and `.createMaterial()` from `Loader`.
 - The obsolete callbacks `onLoadStart()`, `onLoadProgress()` and `onLoadComplete()` have been removed from `Loader`.
+- `DRACOLoader.setDecoderPath()` is now an instance method.
 
 ## r106 → r107
 
