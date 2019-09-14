@@ -3,6 +3,7 @@
 - `Loader.Handler` has been removed. Use `LoadingManager`'s `.addHandler()`, `.removeHandler()` and `.getHandler()` instead.
 - `BabylonLoader` has been removed. Please use `glTF` instead.
 - `PlayCanvasLoader` has been removed. Please use `glTF` instead.
+- `EditorControls` is now located in `editor/js`.
 
 ## r107 → r108
 
