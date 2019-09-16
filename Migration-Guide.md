@@ -7,6 +7,7 @@
 - `EditorControls` is now located in `editor/js`.
 - `OrthographicTrackballControls` has been removed. `TrackballControls` now supports orthographic cameras.
 - `BufferAttribute.setArray()` has been removed.
+- Displacement maps are not ignoring the transformation of texture coordinates anymore.
 
 ## r107 → r108
 
