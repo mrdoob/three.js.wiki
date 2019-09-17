@@ -4,6 +4,7 @@
 - `BabylonLoader` has been removed. Please use `glTF` instead.
 - `PlayCanvasLoader` has been removed. Please use `glTF` instead.
 - `AWDLoader` has been removed. Please use `glTF` instead.
+- `SEA3DLoader` has been removed. Please use `glTF` instead.
 - `EditorControls` is now located in `editor/js`.
 - `OrthographicTrackballControls` has been removed. `TrackballControls` now supports orthographic cameras.
 - `BufferAttribute.setArray()` has been removed.
