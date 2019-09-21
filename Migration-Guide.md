@@ -9,6 +9,7 @@
 - `OrthographicTrackballControls` has been removed. `TrackballControls` now supports orthographic cameras.
 - `BufferAttribute.setArray()` has been removed.
 - Displacement maps are not ignoring the transformation of texture coordinates anymore.
+- It's not necessary anymore to set `.needsUpdate` to `true` when creating a `DataTextures` (assuming the data are provided at construction time as a constructor parameter).
 
 ## r107 → r108
 
