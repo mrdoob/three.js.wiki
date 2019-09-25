@@ -9,7 +9,7 @@
 - `OrthographicTrackballControls` has been removed. `TrackballControls` now supports orthographic cameras.
 - `BufferAttribute.setArray()` has been removed.
 - Displacement maps do not ignore the transformation of texture coordinates anymore.
-- It's not necessary anymore to set `.needsUpdate` to `true` when creating a `DataTextures` (assuming the data are provided at construction time as a constructor parameter).
+- It's not necessary anymore to set `.needsUpdate` to `true` when creating a `DataTexture` (assuming the data are provided at construction time as a constructor parameter).
 - `BoxGeometry` and `BoxBufferGeometry` are now ES6 classes (except in `three.js` and `three.min.js`).
 
 ## r107 → r108
