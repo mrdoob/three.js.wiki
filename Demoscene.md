@@ -26,7 +26,7 @@ List of [demoscene](https://en.wikipedia.org/wiki/Demoscene) productions using t
 * 2014
   * ["Inakuwa Oasis" by Ninjadev](http://arkt.is/inakuwa-oasis)
 * 2013
-  * ["Dark Sunrise'](http://acko.net/files/dark-sunrise/git/)
+  * ["Dark Sunrise"](http://acko.net/files/dark-sunrise/git/)
   * ["Obsidian" by xplsv](https://xplsv.github.io/obsidian/)
   * ["Tunl-Mntn-Wter" by Ninjadev](http://www.stianj.com/skog)
 * 2012
