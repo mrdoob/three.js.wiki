@@ -12,7 +12,7 @@ List of [demoscene](https://en.wikipedia.org/wiki/Demoscene) productions using t
   * ["Crystal" by Mr.doob](https://christmasexperiments.com/2017/08/crystal/)
   * ["And The Crowd Gathered At Cookie"](http://leon196.github.io/Cookie2017/)
   * ["Zeven" by Ninjadev](https://stianj.com/zeven/)
-  * ["Boxbuffergeometry" by Elude and Logicoma](http://www.theelude.eu/boxbuffergeometry/)
+  * ["BoxBufferGeometry" by Elude and Logicoma](http://www.theelude.eu/boxbuffergeometry/)
   * ["Suddenly" by Elude](http://www.theelude.eu/suddenly/)
   * ["What Are You Syncing About?" by Ninjadev](https://stianj.com/what-are-you-syncing-about/)
 * 2016
