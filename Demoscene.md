@@ -1,6 +1,10 @@
 List of [demoscene](https://en.wikipedia.org/wiki/Demoscene) productions using three.js (sorted by release date)
 
 * 2019
+  * ["Ω" by jumalauta](http://jumalauta.untergrund.net/omega/)
+  * ["Konseptuaalinen kissa" by jumalauta](http://rimina.kapsi.fi/JML-KonseptuaalinenKissa/)
+  * ["Genesis" by Netro](http://function2019.wponline.eu/)
+  * ["AK-03: Hypertension" by AateKorjaamo](http://rimina.kapsi.fi/AK-03-Hypertension/)
   * ["Construct" by Ninjadev](http://arkt.is/construct.html)
   * ["Flat Shade Society" by Ninjadev](https://stianj.com/flat-shade-society/)
 * 2018
