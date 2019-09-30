@@ -25,6 +25,7 @@ List of [demoscene](https://en.wikipedia.org/wiki/Demoscene) productions using t
   * ["Crankwork Steamfist" by Ninjadev](https://stianj.com/crankwork-steamfist/)
 * 2015
   * ["Everything is fashion" by Ninjadev](http://stianj.com/fashion/)
+  * ["Monolith"](https://www.clicktorelease.com/code/monolith/)
   * ["I Want To See Other Worlds" by Primitive](http://primitive.be/prods/IWTSOW/) ([video](https://www.youtube.com/watch?v=tv8YHzTd98g))
 * 2014
   * ["Inakuwa Oasis" by Ninjadev](http://arkt.is/inakuwa-oasis)
