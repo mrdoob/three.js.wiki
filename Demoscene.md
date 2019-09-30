@@ -22,9 +22,9 @@ List of [demoscene](https://en.wikipedia.org/wiki/Demoscene) productions using t
 * 2015
   * ["Everything is fashion" by Ninjadev](http://stianj.com/fashion/)
   * ["I Want To See Other Worlds" by Primitive](http://primitive.be/prods/IWTSOW/)
-  * ["Thisway.js" by stravaganza](http://fernandojsg.com/lab/thiswayjs/)
 * 2014
   * ["Inakuwa Oasis" by Ninjadev](http://arkt.is/inakuwa-oasis)
+  * ["Thisway.js" by stravaganza](http://fernandojsg.com/lab/thiswayjs/)
 * 2013
   * ["Dark Sunrise"](http://acko.net/files/dark-sunrise/git/)
   * ["Obsidian" by xplsv](https://xplsv.github.io/obsidian/)
