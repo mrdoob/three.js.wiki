@@ -8,7 +8,7 @@ List of [demoscene](https://en.wikipedia.org/wiki/Demoscene) productions using t
   * ["Construct" by Ninjadev](http://arkt.is/construct.html)
   * ["Flat Shade Society" by Ninjadev](https://stianj.com/flat-shade-society/)
 * 2018
-  * ["Look closer" by Ninjadev](https://stianj.com/look-closer/)
+  * ["Look closer" by Ninjadev](https://stianj.com/look-closer/) ([video](https://www.youtube.com/watch?v=5ajVQe6ujC4))
   * ["Pinky Frinky" by Ninjadev](https://stianj.com/pinky-frinky.png.html)
   * ["run_grinds" by Polyop](http://polyop.uk/run_grids/)
 * 2017
