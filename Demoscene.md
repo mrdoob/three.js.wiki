@@ -18,6 +18,7 @@ List of [demoscene](https://en.wikipedia.org/wiki/Demoscene) productions using t
 * 2017
   * ["No Invitation" by Ninjadev](http://arkt.is/no-invitation/)
   * ["Crystal" by Mr.doob](https://christmasexperiments.com/2017/08/crystal/)
+  * ["Explore With Me"](https://www.clicktorelease.com/code/explore-with-me/)
   * ["And The Crowd Gathered At Cookie"](http://leon196.github.io/Cookie2017/)
   * ["Zeven" by Ninjadev](https://stianj.com/zeven/)
   * ["BoxBufferGeometry" by Elude and Logicoma](http://www.theelude.eu/boxbuffergeometry/)
