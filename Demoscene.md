@@ -35,4 +35,4 @@ List of [demoscene](https://en.wikipedia.org/wiki/Demoscene) productions using t
 * 2011
   * ["Anaemia" by LiteWerx.](http://litewerx.dk/anaemia/)
 * 2010
-  * ["Or so they say" by xplsv](http://xplsv.com/prods/demos/xplsv_orsotheysay/)
+  * ["Or so they say..." by xplsv](http://xplsv.com/prods/demos/xplsv_orsotheysay/)
