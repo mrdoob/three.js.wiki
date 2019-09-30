@@ -24,6 +24,7 @@ List of [demoscene](https://en.wikipedia.org/wiki/Demoscene) productions using t
   * ["Koherent" by Konvergence](https://excaa.github.io/konvergence/koherent/)
   * ["Crankwork Steamfist" by Ninjadev](https://stianj.com/crankwork-steamfist/)
 * 2015
+  * ["Christmas Virus"](https://www.clicktorelease.com/code/xmas-virus/)
   * ["Everything is fashion" by Ninjadev](http://stianj.com/fashion/)
   * ["Monolith"](https://www.clicktorelease.com/code/monolith/)
   * ["I Want To See Other Worlds" by Primitive](http://primitive.be/prods/IWTSOW/) ([video](https://www.youtube.com/watch?v=tv8YHzTd98g))
