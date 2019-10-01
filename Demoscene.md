@@ -14,7 +14,7 @@ List of [demoscene](https://en.wikipedia.org/wiki/Demoscene) productions using t
 * 2018
   * ["Look closer" by Ninjadev](https://stianj.com/look-closer/)
   * ["Pinky Frinky" by Ninjadev](https://stianj.com/pinky-frinky.png.html)
-  * ["run_grinds" by Polyop](http://polyop.uk/run_grids/)
+  * ["run_grids" by Polyop](http://polyop.uk/run_grids/)
 * 2017
   * ["No Invitation" by Ninjadev](http://arkt.is/no-invitation/)
   * ["Crystal" by Mr.doob](https://christmasexperiments.com/2017/08/crystal/)
