@@ -1,6 +1,6 @@
 ## r109 → r110
 
-- `BufferAttribute.dynamic` and `BufferAttribute.setDynamic()` has been removed. Please use `BufferAttribute.usage` and `BufferAttribute.setUsage()` instead.
+- `BufferAttribute.dynamic` and `BufferAttribute.setDynamic()` has been deprecated. Please use `BufferAttribute.usage` and `BufferAttribute.setUsage()` instead.
 
 ## r108 → r109
 
