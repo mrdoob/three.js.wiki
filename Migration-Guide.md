@@ -1,6 +1,7 @@
 ## r109 → r110
 
 - `BufferAttribute.dynamic` and `BufferAttribute.setDynamic()` has been deprecated. Please use `BufferAttribute.usage` and `BufferAttribute.setUsage()` instead.
+- `CubemapGenerator` has been removed. Please use `WebGLRenderTargetCube.fromEquirectangularTexture()` instead.
 
 ## r108 → r109
 
