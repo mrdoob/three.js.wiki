@@ -1,12 +1,12 @@
 ## r109 → r110
 
 - `BufferAttribute.dynamic` and `BufferAttribute.setDynamic()` have been deprecated. Please use `BufferAttribute.usage` and `BufferAttribute.setUsage()` instead.
+- `BufferGeometry.addAttribute()` has been renamed to `BufferGeometry.setAttribute()`.
+- `BufferGeometry.removeAttribute()` has been renamed to `BufferGeometry.deleteAttribute()`.
 - `CubemapGenerator` has been removed. Please use `WebGLRenderTargetCube.fromEquirectangularTexture()` instead.
 - `EquirectangularToCubeGenerator` has been removed. Please use `WebGLRenderTargetCube.fromEquirectangularTexture()` instead.
 - The second constructor parameter `domElement` of `OrbitControls`, `TrackballControls`, `TransformControls`, `FlyControls`, `PointerLockControls` and `FirstPersonControls` is now mandatory.
 - `OrbitControls` and `TrackballControls` do not support `document` as an argument for `domElement` anymore. Please use the canvas element of the renderer (`renderer.domElement`) instead.
-- `BufferGeometry.addAttribute()` has been renamed to `BufferGeometry.setAttribute()`.
-- `BufferGeometry.removeAttribute()` has been renamed to `BufferGeometry.deleteAttribute()`.
 
 ## r108 → r109
 
