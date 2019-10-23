@@ -9,6 +9,7 @@
 - `OrbitControls` and `TrackballControls` do not support `document` as an argument for `domElement` anymore. Please use the canvas element of the renderer (`renderer.domElement`) instead.
 - `Audio.startTime` has been removed. Please use `Audio.play( delay )` instead.
 - When loading a `DataTexture` via `DataTextureLoader`, it's default `minFilter` value is now `LinearFilter`.
+- `AssimpJSONLoader` has been removed. Please use `AssimpLoader` instead.
 
 ## r108 → r109
 
