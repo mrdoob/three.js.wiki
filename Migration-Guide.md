@@ -10,6 +10,7 @@
 - `Audio.startTime` has been removed. Please use `Audio.play( delay )` instead.
 - When loading a `DataTexture` via `DataTextureLoader`, it's default `minFilter` value is now `LinearFilter`.
 - `AssimpJSONLoader` has been removed. Please use `AssimpLoader` instead.
+- `SoftwareRenderer` has been removed.
 
 ## r108 → r109
 
