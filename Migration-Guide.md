@@ -1,6 +1,7 @@
 ## r110 → r111
 
 - The semantics of `Material.needsUpdate` has changed. Setting it to `true` now increases the internal version counter (similar to `Texture` or `BufferAttribute`). It's not possible anymore to use `Material.needsUpdate` in conditional statements.
+- `LegacyGLTFLoader` and `LegacyJSONLoader` have been removed.
 
 ## r109 → r110
 
