@@ -1,6 +1,6 @@
 ## r111 → r112
 
-- `PMREMGenerator` has a new implementation. Check out the [webgl_loader_gltf](https://raw.githack.com/mrdoob/three.js/dev/examples/webgl_loader_gltf.html) to understand the new workflow.
+- `PMREMGenerator` has a new implementation. Check out the [webgl_loader_gltf](https://raw.githack.com/mrdoob/three.js/dev/examples/webgl_loader_gltf.html) example to understand the new workflow.
 - `MeshToonMaterial` does not support environment maps anymore.
 - `Mesh.drawMode` and `Mesh.setDrawMode()` have been removed. `WebGLRenderer` does render meshes always with `THREE.TrianglesDrawMode` now. Please use `BufferGeometryUtils.toTrianglesDrawMode()` to transform `THREE.TriangleStripDrawMode` and `THREE.TriangleFanDrawMode` of existing geometries to `THREE.TrianglesDrawMode`.
 - `TerrainShader` has been removed.
