@@ -1,7 +1,7 @@
 ## r111 → r112
 
 - `PMREMGenerator` has a new implementation. Check out the [webgl_loader_gltf](https://raw.githack.com/mrdoob/three.js/dev/examples/webgl_loader_gltf.html) example to understand the new workflow.
-- `WebGLRenderer.gammaInput` has been removed. Please define the correct color spaces for textures via `Texture.encoding` instead.
+- `WebGLRenderer.gammaInput` has been removed.  Set the encoding for textures via `Texture.encoding` instead.
 - `WebGLRenderer.gammaOutput` has been removed. Please use `WebGLRenderer.outputEncoding` instead.
 - `MeshToonMaterial` does not support environment maps anymore.
 - `Mesh.drawMode` and `Mesh.setDrawMode()` have been removed. `WebGLRenderer` does render meshes always with `THREE.TrianglesDrawMode` now. Please use `BufferGeometryUtils.toTrianglesDrawMode()` to transform `THREE.TriangleStripDrawMode` and `THREE.TriangleFanDrawMode` of existing geometries to `THREE.TrianglesDrawMode`.
