@@ -5,7 +5,7 @@
 - `WebGLRenderer.gammaOutput` has been removed. Please use `WebGLRenderer.outputEncoding` instead.
 - `MeshToonMaterial` does not support environment maps anymore.
 - `Mesh.drawMode` and `Mesh.setDrawMode()` have been removed. `WebGLRenderer` does render meshes always with `THREE.TrianglesDrawMode` now. Please use `BufferGeometryUtils.toTrianglesDrawMode()` to transform `THREE.TriangleStripDrawMode` and `THREE.TriangleFanDrawMode` of existing geometries to `THREE.TrianglesDrawMode`.
-- `TerrainShader` and `CarControls` have been removed.
+- `TerrainShader`, `SkinShader` and `CarControls` have been removed.
 - `WebVR` support has been removed. Please use `WebXR` instead.
 - The default value of `MeshStandardMaterial.roughness` has changed from `0.5` to `1`.
 - The default value of `MeshStandardMaterial.metalness` has changed from `0.5` to `0`.
