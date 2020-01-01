@@ -1,6 +1,7 @@
 ## r112 → r113
 
 - `Math` has been renamed to `MathUtils`.
+- `RaytracingRenderer` has been removed.
 
 ## r111 → r112
 
