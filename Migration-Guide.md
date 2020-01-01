@@ -1,3 +1,7 @@
+## r112 → r113
+
+- `Math` has been renamed to `MathUtils`.
+
 ## r111 → r112
 
 - `PMREMGenerator` has a new implementation and is now part of the core library. Check out the [webgl_loader_gltf](https://raw.githack.com/mrdoob/three.js/dev/examples/webgl_loader_gltf.html) example to understand the new workflow.
