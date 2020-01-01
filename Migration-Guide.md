@@ -2,6 +2,7 @@
 
 - `Math` has been renamed to `MathUtils`.
 - `RaytracingRenderer` has been removed.
+- `WebGLDeferredRenderer` has been removed.
 
 ## r111 → r112
 
