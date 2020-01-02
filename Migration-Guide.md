@@ -1,6 +1,7 @@
 ## r112 → r113
 
 - `Math` has been renamed to `MathUtils`.
+- `WebGLRenderTargetCube` has been renamed to `WebGLCubeRenderTarget`.
 - `RaytracingRenderer` has been removed.
 - `WebGLDeferredRenderer` has been removed.
 
