@@ -1,9 +1,10 @@
 ## r112 → r113
 
-- `Math` has been renamed to `MathUtils`, and `/examples/js/utils/MathUtils.js` has been promoted to the library.
+- `Math` has been renamed to `MathUtils`, and `/examples/js/utils/MathUtils.js` has been promoted to the core.
 - `WebGLRenderTargetCube` has been renamed to `WebGLCubeRenderTarget`.
 - `RaytracingRenderer` has been removed.
 - `WebGLDeferredRenderer` has been removed.
+- The default material of meshes, points and lines is now always white.
 
 ## r111 → r112
 
