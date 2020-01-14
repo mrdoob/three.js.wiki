@@ -4,7 +4,7 @@
 - `WebGLRenderTargetCube` has been renamed to `WebGLCubeRenderTarget`, and the constructor signature is now `WebGLCubeRenderTarget( size, options )`.
 - `RaytracingRenderer` has been removed.
 - `WebGLDeferredRenderer` has been removed.
-- The default material of `Mesh`, `Points` and `Line` and all derived classes is now white.
+- The color of the default material for `Mesh`, `Points`, `Line`, and all derived classes, is now white.
 
 ## r111 → r112
 
