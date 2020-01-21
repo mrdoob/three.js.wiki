@@ -4,6 +4,10 @@
 
 See the online [mrdoobapproves](http://zz85.github.io/mrdoobapproves/) code beautifier.
 
+## ESlint Plugin
+
+This code style is also available as an [eslint plugin on NPM](https://www.npmjs.com/package/eslint-config-mdcs). 
+
 ## General Provisions
 
 - Code should be in UTF-8.
