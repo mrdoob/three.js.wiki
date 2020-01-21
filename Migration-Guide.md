@@ -17,7 +17,7 @@
 - `WebVR` support has been removed. Please use `WebXR` instead.
 - The default value of `MeshStandardMaterial.roughness` has changed from `0.5` to `1`.
 - The default value of `MeshStandardMaterial.metalness` has changed from `0.5` to `0`.
-- `FaceNormalHelper`, `LightProbeHelper`, `PositionalAudioHelper`, `RectAreaLightHelper`, `VertexNormalsHelper` and `VertexTangentsHelper` are now part of the examples.
+- `FaceNormalsHelper`, `LightProbeHelper`, `PositionalAudioHelper`, `RectAreaLightHelper`, `VertexNormalsHelper` and `VertexTangentsHelper` are now part of the examples.
 
 ## r110 → r111
 
