@@ -6,6 +6,7 @@
 - `BufferGeometry.applyMatrix()` has been renamed to `BufferGeometry.applyMatrix4()`.
 - `Object3D.applyMatrix()` has been renamed to `Object3D.applyMatrix4()`.
 - `LineSegmentsGeometry.applyMatrix()` has been renamed to `LineSegmentsGeometry.applyMatrix4()`.
+- `Frustum.setFromMatrix()` has been renamed to `Frustum.setFromProjectionMatrix()`.
 - `RaytracingRenderer` has been removed.
 - `WebGLDeferredRenderer` has been removed.
 - The color of the default material for `Mesh`, `Points`, `Line`, and all derived classes, is now white.
