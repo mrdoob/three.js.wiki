@@ -9,7 +9,7 @@
 - `Frustum.setFromMatrix()` has been renamed to `Frustum.setFromProjectionMatrix()`.
 - `RaytracingRenderer` has been removed.
 - `WebGLDeferredRenderer` has been removed.
-- `GammaCorrectionShader` now converts to `sRGB`. 
+- `GammaCorrectionShader` converts to `sRGB`, too. 
 - The color of the default material for `Mesh`, `Points`, `Line`, and all derived classes, is now white.
 
 ## r111 → r112
