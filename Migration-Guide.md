@@ -105,6 +105,7 @@
 ## r103 → r104
 
 - For performance reasons, `WebGLRenderer` does no longer perform error checking and reporting when shader programs are being compiled. You have to set `renderer.debug.checkShaderErrors` to `true` to restore the previous behavior.
+- `Object3D.applyMatrix()` now updates the local matrix if `Object3D.matrixAutoUpdate` is set to `true`.
 
 ## r102 → r103
 
