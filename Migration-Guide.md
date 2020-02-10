@@ -1,3 +1,7 @@
+## r113 → r114
+
+- `Material.vertexColors` is now a boolean. The default value is `false`.
+
 ## r112 → r113
 
 - `Math` has been renamed to `MathUtils`, and `/examples/js/utils/MathUtils.js` has been promoted to the core.
