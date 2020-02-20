@@ -1,6 +1,7 @@
 ## r113 → r114
 
 - `Material.vertexColors` is now a boolean. The default value is `false`.
+- `Raycaster` honors now invisible 3D objects in intersection tests. Use the new property [Raycaster.layers](https://raw.githack.com/mrdoob/three.js/dev/docs/index.html#api/en/core/Raycaster.layers) for selectively ignoring 3D objects during raycasting.
 
 ## r112 → r113
 
