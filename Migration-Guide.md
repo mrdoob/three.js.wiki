@@ -5,6 +5,7 @@
 - `GLTFLoader` now returns an instance of `Group` instead of `Scene`.
 - `GLTFLoader` now sets `depthWrite` to `false` for transparent materials.
 - When rendering with opaque materials, alpha in textures are now ignored (meaning the alpha channel for all fragments is set to `1`). 
+- The `OBJ` and `FBX` converters now require the [esm](https://www.npmjs.com/package/esm) npm package.
 
 ## r112 → r113
 
