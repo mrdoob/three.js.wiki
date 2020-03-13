@@ -1,3 +1,7 @@
+## r114 - r115
+
+- The `throwOnDegenerate` parameter of `Matrix3.getInverse()` and `Matrix4.getInverse()` has been removed. Besides, the methods return now a zero matrix if one tries to invert a matrix with a determinant of zero.
+
 ## r113 → r114
 
 - `Material.vertexColors` is now a boolean. The default value is `false`.
