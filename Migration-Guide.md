@@ -1,4 +1,8 @@
-## r114 - r115
+## r115 → r116
+
+- `Sphere.empty()` has been renamed to `Sphere.isEmpty()`.
+
+## r114 → r115
 
 - The `throwOnDegenerate` parameter of `Matrix3.getInverse()` and `Matrix4.getInverse()` has been removed. Besides, the methods return now a zero matrix if one tries to invert a matrix with a determinant of zero.
 
