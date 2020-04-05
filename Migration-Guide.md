@@ -4,7 +4,7 @@
 
 ## r114 → r115
 
-- The `throwOnDegenerate` parameter of `Matrix3.getInverse()` and `Matrix4.getInverse()` has been removed. Besides, the methods return now a zero matrix if one tries to invert a matrix with a determinant of zero.
+- The `throwOnDegenerate` parameter of `Matrix3.getInverse()` and `Matrix4.getInverse()` has been removed. In addition, the methods now return the zero matrix if one tries to invert a matrix having a determinant of zero.
 
 ## r113 → r114
 
