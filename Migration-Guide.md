@@ -1,6 +1,7 @@
 ## r115 → r116
 
 - `Sphere.empty()` has been renamed to `Sphere.isEmpty()`.
+- `TranslucentShader` has been renamed to `SubsurfaceScatteringShader`.
 
 ## r114 → r115
 
