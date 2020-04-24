@@ -1,5 +1,6 @@
 ## r115 → r116
 
+- The default value of `WebGLRenderer.toneMapping` is now `NoToneMapping`.
 - `Sphere.empty()` has been renamed to `Sphere.isEmpty()`.
 - `TranslucentShader` has been renamed to `SubsurfaceScatteringShader`.
 
