@@ -3,6 +3,7 @@
 - The default value of `WebGLRenderer.toneMapping` is now `NoToneMapping`.
 - `Sphere.empty()` has been renamed to `Sphere.isEmpty()`.
 - `TranslucentShader` has been renamed to `SubsurfaceScatteringShader`.
+- `PDBLoader` does not return raw bonds data in the JSON result anymore.
 
 ## r114 → r115
 
