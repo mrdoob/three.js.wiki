@@ -4,6 +4,7 @@
 - `Sphere.empty()` has been renamed to `Sphere.isEmpty()`.
 - `TranslucentShader` has been renamed to `SubsurfaceScatteringShader`.
 - `PDBLoader` does not return raw bonds data in the JSON result anymore.
+- The `options` parameter of `VRButton.createButton()` has been removed. Please set the reference space type via `WebGLRenderer.xr.setReferenceSpaceType()` instead.
 
 ## r114 → r115
 
