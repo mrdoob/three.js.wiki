@@ -1,3 +1,7 @@
+## r116 → r117
+
+- The TypeScript declaration for `Texture.mipmaps` is now `any[]` instead of `ImageData[]`.
+
 ## r115 → r116
 
 - The default value of `WebGLRenderer.toneMapping` is now `NoToneMapping`.
