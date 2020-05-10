@@ -4,9 +4,9 @@ This page describes how to compile three.js into a compressed Javascript file.
 
 * Install [Node.js](https://nodejs.org/).
 
-* Clone (or download and unzip) the project to your file system:
+* Clone repository, use --depth parameter to prevent fetching all commit history. Also you can just download and unzip folder.
 ```bash
-git clone https://github.com/mrdoob/three.js.git
+git clone --depth=30 https://github.com/mrdoob/three.js.git
 ```
 
 * Go into the three.js directory.
