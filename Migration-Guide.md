@@ -2,6 +2,7 @@
 
 - The TypeScript declaration for `Texture.mipmaps` is now `any[]` instead of `ImageData[]`.
 - `InstancedBufferGeometry.maxInstancedCount` has been renamed to `InstancedBufferGeometry.instanceCount`.
+- The constructor of `CubeCamera` has changed. It now expects an instance of WebGLCubeRenderTarget as third parameter. The fourth parameter `options` has been removed.
 
 ## r115 → r116
 
