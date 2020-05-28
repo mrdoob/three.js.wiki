@@ -16,6 +16,7 @@
 ## r114 → r115
 
 - The `throwOnDegenerate` parameter of `Matrix3.getInverse()` and `Matrix4.getInverse()` has been removed. In addition, the methods now return the zero matrix if one tries to invert a matrix having a determinant of zero.
+- The TypeScript declaration for `Geometry.boundingBox` and `Geometry.boundingSphere` is now nullable, as it actually be.
 
 ## r113 → r114
 
