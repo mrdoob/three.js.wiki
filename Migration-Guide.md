@@ -1,3 +1,7 @@
+## r117 → r118
+
+- `SphericalReflectionMapping` is no longer supported. Consider using a Matcap texture with `MeshMatcapMaterial` instead.
+
 ## r116 → r117
 
 - The TypeScript declaration for `Texture.mipmaps` is now `any[]` instead of `ImageData[]`.
