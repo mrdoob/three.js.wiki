@@ -24,13 +24,13 @@ npm install
 npm run build
 ```
 
-The build file is at `build/three.module.js`, with `three.js` being the UMD version.
+The build file is at `build/three.module.js`, with `build/three.js` being the UMD version.
 
 ---
 
 Other builds:
 * `npm run build`: Concatenation only, no compression.
-* `npm run build-closure`: Compile using the [Google Closure Compiler](https://developers.google.com/closure/compiler/) producing `build/three.min.js`.
+* `npm run build-closure`: Compile using the [Google Closure Compiler](https://developers.google.com/closure/compiler/) producing the compressed UMD file `build/three.min.js`.
 * `npm run dev`: Watches the files in 'src' folder and automatically concatenate (`npm run build`) when source files are changed
 
 ##  Why compression?
