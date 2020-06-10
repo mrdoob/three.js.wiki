@@ -1,6 +1,7 @@
 ## r117 → r118
 
 - `SphericalReflectionMapping` is no longer supported. Consider using a Matcap texture with `MeshMatcapMaterial` instead.
+- `Uncharted2ToneMapping` has been removed.
 
 ## r116 → r117
 
