@@ -2,6 +2,7 @@
 
 - `SphericalReflectionMapping` is no longer supported. Consider using a Matcap texture with `MeshMatcapMaterial` instead.
 - `Uncharted2ToneMapping` has been removed.
+- `WebGLRenderer` automatically creates a WebGL 2 rendering context now.
 
 ## r116 → r117
 
