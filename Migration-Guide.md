@@ -3,7 +3,7 @@
 - `SphericalReflectionMapping` is no longer supported. Consider using a Matcap texture with `MeshMatcapMaterial` instead.
 - `Uncharted2ToneMapping` has been removed.
 - `WebGLRenderer` automatically creates a WebGL 2 rendering context now.
-- The implementation of `ACESFilmicToneMapping` has been improved. However, with same exposure settings the result is now darker. You can fix this by increasing `WebGLRenderer.toneMappingExposure` (e.g. from `1` to `2`).
+- The implementation of `ACESFilmicToneMapping` has been improved. However, with same exposure settings the rendering is now darker. You can fix this by increasing `WebGLRenderer.toneMappingExposure` (e.g. from `1` to `2`).
 
 ## r116 → r117
 
