@@ -2,7 +2,7 @@
 
 - `SphericalReflectionMapping` is no longer supported. Consider using a Matcap texture with `MeshMatcapMaterial` instead.
 - `Uncharted2ToneMapping` has been removed.
-- `WebGLRenderer` automatically creates a WebGL 2 rendering context now (and fallbacks to WebGL 1 if necessary).
+- `WebGLRenderer` automatically creates a WebGL 2 rendering context now (and fallbacks to WebGL 1 if necessary). If your app can only use WebGL 1, you can use [WebGL1Renderer](https://raw.githack.com/mrdoob/three.js/dev/docs/index.html#api/en/renderers/WebGL1Renderer).
 - The implementation of `ACESFilmicToneMapping` has been improved. However, with same exposure settings the rendering is now darker. You can fix this by increasing `WebGLRenderer.toneMappingExposure` (e.g. from `1` to `2`).
 - The default value of `OrbitControls.screenSpacePanning` is now `true`.
 - `Water` can only be used when setting `WebGLRenderer.outputEncoding` to `THREE.LinearEncoding`.
