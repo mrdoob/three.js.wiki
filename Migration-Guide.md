@@ -4,6 +4,7 @@
 - `Uncharted2ToneMapping` has been removed.
 - `WebGLRenderer` automatically creates a WebGL 2 rendering context now (and fallbacks to WebGL 1 if necessary).
 - The implementation of `ACESFilmicToneMapping` has been improved. However, with same exposure settings the rendering is now darker. You can fix this by increasing `WebGLRenderer.toneMappingExposure` (e.g. from `1` to `2`).
+- The default value of `OrbitControls.screenSpacePanning` is now `true`.
 
 ## r116 → r117
 
