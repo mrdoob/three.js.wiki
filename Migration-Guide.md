@@ -1,6 +1,7 @@
 ## r117 → r118
 
 - `SphericalReflectionMapping` is no longer supported. Consider using a Matcap texture with `MeshMatcapMaterial` instead.
+- `WebGLRenderer.toneMappingWhitePoint` has been removed.
 - `Uncharted2ToneMapping` has been removed. However, it's now possible to define your own custom tone mapping function by using `CustomToneMapping`.
 - `WebGLRenderer` automatically creates a WebGL 2 rendering context now (and fallbacks to WebGL 1 if necessary). If your app can only use WebGL 1, you can use [WebGL1Renderer](https://raw.githack.com/mrdoob/three.js/dev/docs/index.html#api/en/renderers/WebGL1Renderer).
 - The default value of `OrbitControls.screenSpacePanning` is now `true`.
