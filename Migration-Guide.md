@@ -6,6 +6,7 @@
 - `WebGLRenderer` automatically creates a WebGL 2 rendering context now (and fallbacks to WebGL 1 if necessary). If your app can only use WebGL 1, you can use [WebGL1Renderer](https://raw.githack.com/mrdoob/three.js/dev/docs/index.html#api/en/renderers/WebGL1Renderer).
 - The default value of `OrbitControls.screenSpacePanning` is now `true`.
 - `Water` can only be used when setting `WebGLRenderer.outputEncoding` to `THREE.LinearEncoding`.
+- `shininess`, `specular` and `specularMap ` have been removed from `MeshToonMaterial`.
 
 ## r116 → r117
 
