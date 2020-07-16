@@ -32,7 +32,7 @@
 ## r113 → r114
 
 - `Material.vertexColors` is now a boolean. The default value is `false`.
-- `Raycaster` honors now invisible 3D objects in intersection tests. Use the new property [Raycaster.layers](https://raw.githack.com/mrdoob/three.js/dev/docs/index.html#api/en/core/Raycaster.layers) for selectively ignoring 3D objects during raycasting.
+- `Raycaster` honors now invisible 3D objects in intersection tests. Use the new property [Raycaster.layers](https://threejs.org/docs/index.html#api/en/core/Raycaster.layers) for selectively ignoring 3D objects during raycasting.
 - `GLTFLoader` now returns an instance of `Group` instead of `Scene`.
 - `GLTFLoader` now sets `depthWrite` to `false` for transparent materials.
 - The `OBJ` and `FBX` converters now require the [esm](https://www.npmjs.com/package/esm) npm package.
