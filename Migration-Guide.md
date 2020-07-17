@@ -1,3 +1,7 @@
+## r118 r119
+
+- `MeshPhysicalMaterial.transparency` has been renamed to `MeshPhysicalMaterial.transmission`.
+
 ## r117 → r118
 
 - `SphericalReflectionMapping` is no longer supported. Consider using a Matcap texture with `MeshMatcapMaterial` instead.
