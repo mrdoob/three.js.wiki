@@ -1,4 +1,4 @@
-## r118 r119
+## r118 → r119
 
 - `MeshPhysicalMaterial.transparency` has been renamed to `MeshPhysicalMaterial.transmission`.
 
