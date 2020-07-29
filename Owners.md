@@ -23,7 +23,6 @@ List of contributors which have taken ownership of parts of the library:
 
 [@sunag](https://github.com/sunag)
  * NodeMaterial
- * SEA3DLoader
 
 [@takahirox](https://github.com/takahirox)
  * MMDLoader
