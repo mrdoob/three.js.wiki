@@ -2,7 +2,6 @@
   * [Build instructions](./Build-instructions)
   * [Migration Guide](./Migration-Guide)
   * [Owners](./Owners)
-  * [How to contribute to three.js](./How-to-contribute-to-three.js)
   * [An introduction to using Git](./An-introduction-to-using-Git)
   * [Dev Branch Examples](./Dev-Branch-Examples)
   * [How to use OpenGL or ANGLE rendering on Windows](./How-to-use-OpenGL-or-ANGLE-rendering-on-Windows)
