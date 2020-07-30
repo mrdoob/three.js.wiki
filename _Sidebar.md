@@ -1,4 +1,3 @@
-  * [Purpose of Wiki](./Purpose-of-Wiki)
   * [Build instructions](./Build-instructions)
   * [Migration Guide](./Migration-Guide)
   * [Owners](./Owners)
