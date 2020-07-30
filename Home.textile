@@ -7,7 +7,6 @@
 *Developer Guide*
 [[Owners]]
 [[Mr.doob's Code Style™]]
-[[How to contribute to three.js]]
 [[An introduction to using Git]]
 [[Dev Branch Examples]]
 [[How to use OpenGL or ANGLE rendering on Windows]]
