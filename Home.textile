@@ -1,5 +1,4 @@
 *Introduction*
-[[Purpose of Wiki]]
 "API Documentation and Manual":https://threejs.org/docs/
 [[Build Instructions]]
 [[Migration Guide]]
