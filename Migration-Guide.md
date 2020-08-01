@@ -1,3 +1,7 @@
+## r119 → r120
+
+- `Scene.dispose()` has been removed.
+
 ## r118 → r119
 
 - `MeshPhysicalMaterial.transparency` has been renamed to `MeshPhysicalMaterial.transmission`.
