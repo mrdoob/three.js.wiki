@@ -1,6 +1,7 @@
 ## r119 → r120
 
 - `Scene.dispose()` has been removed.
+- `WebGLRenderTarget.stencilBuffer` and `WebGLCubeRenderTarget.stencilBuffer` are now false by default. Enable the buffer by setting `stencilBuffer: true` in the constructor options.
 
 ## r118 → r119
 
