@@ -4,6 +4,7 @@
 - `WebGLRenderTarget.stencilBuffer` and `WebGLCubeRenderTarget.stencilBuffer` are now false by default. Enable the buffer by setting `stencilBuffer: true` in the constructor options.
 - When using `ShaderMaterial` and `RawShaderMaterial`, it's now necessary to set the new `glslVersion` property to `THREE.GLSL3` if you want to write GLSL 3.0 shader code. The GLSL version directive is not allowed in custom shader code anymore. It's always added automatically by the engine.
 - `LightShadow` classes have been removed from the public API.
+- `CannonPhysics` has been removed.
 
 ## r118 → r119
 
