@@ -5,6 +5,7 @@
 - When using `ShaderMaterial` and `RawShaderMaterial`, it's now necessary to set the new `glslVersion` property to `THREE.GLSL3` if you want to write GLSL 3.0 shader code. The GLSL version directive is not allowed in custom shader code anymore. It's always added automatically by the engine.
 - `SpotLightShadow` and `DirectionalLightShadow` have been removed from the public API.
 - `CannonPhysics` has been removed.
+- `OrbitControls`, `TrackballControls` and `TransformControls` now use Pointer Events. This change might require that you move your custom event listeners to Pointer Events, too.
 
 ## r118 → r119
 
