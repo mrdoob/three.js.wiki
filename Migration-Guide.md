@@ -1,3 +1,7 @@
+## r120 → r121
+
+- The `detail` parameter of `PolyhedronGeometry` is now more fine-grained. Meaning it can produce now more different subdivisions.
+
 ## r119 → r120
 
 - `Scene.dispose()` has been removed.
