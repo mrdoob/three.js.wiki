@@ -1,6 +1,7 @@
 ## r120 → r121
 
 - The `detail` parameter of `PolyhedronGeometry` is now more fine-grained. Meaning it can produce now more different subdivisions.
+- `LightShadow` has been removed from the public API. If you need to configure a custom shadow frustum for spot lights, use the new `SpotLightShadow.focus` property.
 
 ## r119 → r120
 
