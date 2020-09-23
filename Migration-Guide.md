@@ -3,6 +3,7 @@
 - The `detail` parameter of `PolyhedronGeometry` is now more fine-grained. Meaning it can produce now more different subdivisions.
 - `LightShadow` has been removed from the public API. If you need to configure a custom shadow frustum for spot lights, use the new `SpotLightShadow.focus` property.
 - Geometry generator classes are now located in their own files. For example `BoxGeometry` and `BoxBufferGeometry` do not share a single file anymore but are located in `src/geometries/BoxGeometry.js` and `src/geometries/BoxBufferGeometry.js`.
+- `WebGLCubeRenderTarget.texture` is now of type `CubeTexture`.
 
 ## r119 → r120
 
