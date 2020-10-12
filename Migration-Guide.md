@@ -1,6 +1,7 @@
 ## r121 → r120
 
 - `ExplodeModifier` has been removed.
+- `Fire` and the respective `webgl_fire` example have been removed.
 
 ## r120 → r121
 
@@ -8,7 +9,7 @@
 - `LightShadow` has been removed from the public API. If you need to configure a custom shadow frustum for spot lights, use the new `SpotLightShadow.focus` property.
 - Geometry generator classes are now located in their own files. For example `BoxGeometry` and `BoxBufferGeometry` do not share a single file anymore but are located in `src/geometries/BoxGeometry.js` and `src/geometries/BoxBufferGeometry.js`.
 - `WebGLCubeRenderTarget.texture` is now of type `CubeTexture`.
-- `TimelinerController` has been removed.
+- `TimelinerController` and the respective example `misc_animation_authoring` have been removed.
 - `TypedGeometryExporter` has been removed.
 
 ## r119 → r120
