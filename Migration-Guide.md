@@ -40,7 +40,6 @@
 - `InstancedBufferGeometry.maxInstancedCount` has been renamed to `InstancedBufferGeometry.instanceCount`.
 - The constructor of `CubeCamera` has changed. It now expects an instance of WebGLCubeRenderTarget as third parameter. The fourth parameter `options` has been removed.
 - Files in the `examples/js` directoy are now deprecated and will be deleted in December 2020 (r124). It's recommended to start new projects with ES6 modules (`examples/jsm`) or migrate existing code to ES6 modules over the next months. 
-- `OBJLoader` is now able to handle inconsistent face definitions more flexible. If your `OBJ` file has no normal data and you want to restore the old behavior, call `BufferGeometry.computeVertexNormals()` after the loading process. Otherwise face normals will be generated.
 
 ## r115 → r116
 
