@@ -39,7 +39,7 @@
 - The TypeScript declaration for `Texture.mipmaps` is now `any[]` instead of `ImageData[]`.
 - `InstancedBufferGeometry.maxInstancedCount` has been renamed to `InstancedBufferGeometry.instanceCount`.
 - The constructor of `CubeCamera` has changed. It now expects an instance of WebGLCubeRenderTarget as third parameter. The fourth parameter `options` has been removed.
-- Files in the `examples/js` directoy are now deprecated and will be deleted in December 2020 (r124). It's recommended to start new projects with ES6 modules (`examples/jsm`) or migrate existing code to ES6 modules over the next months. 
+- Files in the `examples/js` directoy are now deprecated and will be deleted in December 2020 (r124). It's recommended to start new projects with ES6 modules (`examples/jsm`) or migrate existing code to ES6 modules over the next months.
 
 ## r115 → r116
 
