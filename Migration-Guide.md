@@ -11,6 +11,7 @@
 - `WebGLCubeRenderTarget.texture` is now of type `CubeTexture`.
 - `TimelinerController` and the respective example `misc_animation_authoring` have been removed.
 - `TypedGeometryExporter` has been removed.
+- A performance improvement for `DRACOLoader` required an update of the DRACO library.
 
 ## r119 → r120
 
