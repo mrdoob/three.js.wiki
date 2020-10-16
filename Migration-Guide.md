@@ -91,6 +91,7 @@
 - The default value of `MeshStandardMaterial.roughness` has changed from `0.5` to `1`.
 - The default value of `MeshStandardMaterial.metalness` has changed from `0.5` to `0`.
 - `FaceNormalsHelper`, `LightProbeHelper`, `PositionalAudioHelper`, `RectAreaLightHelper`, `VertexNormalsHelper` and `VertexTangentsHelper` are now part of the examples.
+- Instances of `BufferGeometry` require at least a position attribute _or_ index now.
 
 ## r110 → r111
 
@@ -99,6 +100,7 @@
 - `WebVRManager.setPoseTarget()` has been removed.
 - `WebVRManager` and `WebXRManager` do no longer modify the camera when not presenting.
 - The default value of `Ray.direction` is now `( 0, 0, - 1)`.
+- Instances of `BufferGeometry` require at least a position attribute now.
 
 ## r109 → r110
 
