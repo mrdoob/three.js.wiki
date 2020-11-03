@@ -1,3 +1,7 @@
+## r122 → r123
+
+- `Matrix3/4.getInverse()` has been deprecated. Please use the new method `.invert()` with this pattern: `matrixInv.copy( matrix ).invert();`.
+
 ## r121 → r122
 
 - `ExplodeModifier` has been removed.
