@@ -2,6 +2,7 @@
 
 - `Matrix3/4.getInverse()` has been deprecated. Please use the new method `.invert()` with this pattern: `matrixInv.copy( matrix ).invert();`.
 - `Quaternion.inverse()` has been renamed to `Quaternion.invert()`.
+- The option `forcePowerOfTwoTextures` has been removed from `GLTFExporter`.
 
 ## r121 → r122
 
