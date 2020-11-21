@@ -4,6 +4,7 @@
 - `Quaternion.inverse()` has been renamed to `Quaternion.invert()`.
 - The option `forcePowerOfTwoTextures` has been removed from `GLTFExporter`.
 - The first parameter of `DRACOExporter.parse()` is now of type `Mesh` or `Points`.
+- `DragControls` now use Pointer Events. This change might require that you move your custom event listeners to Pointer Events, too.
 
 ## r121 → r122
 
