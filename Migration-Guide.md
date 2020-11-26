@@ -1,3 +1,7 @@
+## r123 → r124
+
+- `ColladaLoader` stores animation clips in `collada.scene.animations` now.
+
 ## r122 → r123
 
 - `Matrix3/4.getInverse()` has been deprecated. Please use the new method `.invert()` with this pattern: `matrixInv.copy( matrix ).invert();`.
