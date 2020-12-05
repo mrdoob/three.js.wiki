@@ -1,6 +1,7 @@
 ## r123 → r124
 
 - `ColladaLoader` stores animation clips in `collada.scene.animations` now.
+- `WebGLRenderer.getClearColor()` now expects a target argument.
 
 ## r122 → r123
 
