@@ -2,6 +2,7 @@
 
 - `ColladaLoader` stores animation clips in `collada.scene.animations` now.
 - `WebGLRenderer.getClearColor()` now expects a target argument.
+- `TypedArrayUtils` and `webgl_nearestneighbour` demo have been removed.
 
 ## r122 → r123
 
