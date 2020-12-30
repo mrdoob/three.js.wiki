@@ -1,3 +1,7 @@
+## r124 → r125
+
+- `3MFLoader`, `AMFLoader`, `EXRLoader`, `FBXLoader`, `KMZLoader` and `VTKLoader` now depend on `fflate`. Other decompression libs (`JSZip` and `ZLib`) are not used anymore.
+
 ## r123 → r124
 
 - `ColladaLoader` stores animation clips in `collada.scene.animations` now.
