@@ -1,6 +1,7 @@
 ## r124 → r125
 
 - `3MFLoader`, `AMFLoader`, `EXRLoader`, `FBXLoader`, `KMZLoader`, `NRRDLoader`, `TiltLoader` and `VTKLoader` now depend on `fflate`. Other decompression libs (`JSZip` and `ZLib`) are not used anymore.
+- Exporters do not support `Geometry` anymore.
 
 ## r123 → r124
 
