@@ -3,6 +3,7 @@
 - `3MFLoader`, `AMFLoader`, `EXRLoader`, `FBXLoader`, `KMZLoader`, `NRRDLoader`, `TiltLoader` and `VTKLoader` now depend on `fflate`. Other decompression libs (`JSZip` and `ZLib`) are not used anymore.
 - Exporters do not support `Geometry` anymore.
 - `Line.computeLineDistances()` does not support `Geometry` anymore.
+- `Mesh`, `Line` and `Points` do not support raycasting with `Geometry` anymore.
 
 ## r123 → r124
 
