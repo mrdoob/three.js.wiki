@@ -5,7 +5,7 @@
 - `Line.computeLineDistances()` does not support `Geometry` anymore.
 - `Mesh`, `Line` and `Points` do not support raycasting with `Geometry` anymore.
 - `DecalGeometry`, `EdgesGeometry` and `WireframeGeometry` do not support `Geometry` anymore.
-- Geometry generators of type `Geometry` have been removed. Instead of using e.g. `BoxGeometry`, use `BoxBufferGeometry`.
+- Geometry generators like `BoxGeometry` now produce a `BufferGeometry`.
 
 ## r123 → r124
 
