@@ -6,6 +6,7 @@
 - `Mesh`, `Line` and `Points` do not support raycasting with `Geometry` anymore.
 - `DecalGeometry`, `EdgesGeometry` and `WireframeGeometry` do not support `Geometry` anymore.
 - Geometry generators like `BoxGeometry` now produce a `BufferGeometry`.
+- `ConvexBufferGeometry` has been removed. Similar to `DecalGeometry`, `ConvexGeometry` is now derived from `BufferGeometry`.
 
 ## r123 → r124
 
