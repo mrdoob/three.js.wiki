@@ -7,6 +7,8 @@
 - `DecalGeometry`, `EdgesGeometry` and `WireframeGeometry` do not support `Geometry` anymore.
 - Geometry generators like `BoxGeometry` now produce a `BufferGeometry`.
 - `ConvexBufferGeometry` has been removed. Similar to `DecalGeometry`, `ConvexGeometry` is now derived from `BufferGeometry`.
+- `TeapotBufferGeometry` has been renamed to `TeapotGeometry`.
+- `RoundedBoxBufferGeometry` has been renamed to `RoundedBoxGeometry`.
 
 ## r123 → r124
 
