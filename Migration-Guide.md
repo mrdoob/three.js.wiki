@@ -4,7 +4,7 @@
 - Exporters do not support `Geometry` anymore.
 - `Line.computeLineDistances()` does not support `Geometry` anymore.
 - `Mesh`, `Line` and `Points` do not support raycasting with `Geometry` anymore.
-- `DecalGeometry`, `EdgesGeometry` and `WireframeGeometry` do not support `Geometry` anymore.
+- `DecalGeometry`, `EdgesGeometry`, `WireframeGeometry` and `EdgeSplitModifier` do not support `Geometry` anymore.
 - Geometry generators like `BoxGeometry` now produce a `BufferGeometry`.
 - `ConvexBufferGeometry` has been removed. Similar to `DecalGeometry`, `ConvexGeometry` is now derived from `BufferGeometry`.
 - `TeapotBufferGeometry` has been renamed to `TeapotGeometry`.
