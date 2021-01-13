@@ -1,5 +1,6 @@
 ## r124 → r125
 
+- `Geometry` has been removed from the core. It is now located in `examples/jsm/deprecated/Geometry.js`.
 - Geometry generators like `BoxGeometry` now produce a `BufferGeometry`.
 - `Mesh`, `Line` and `Points` do not support raycasting with `Geometry` anymore.
 - `Line.computeLineDistances()` does not support `Geometry` anymore.
