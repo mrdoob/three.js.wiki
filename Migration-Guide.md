@@ -5,12 +5,13 @@
 - `Mesh`, `Line` and `Points` do not support raycasting with `Geometry` anymore.
 - `Line.computeLineDistances()` does not support `Geometry` anymore.
 - Exporters do not support `Geometry` anymore.
-- `DecalGeometry`, `EdgesGeometry`, `WireframeGeometry`, `EdgeSplitModifier`, `SimplifyModifier` and `TessellateModifier ` do not support `Geometry` anymore.
+- `DecalGeometry`, `EdgesGeometry`, `WireframeGeometry`, `EdgeSplitModifier` and `TessellateModifier ` do not support `Geometry` anymore.
 - `ConvexBufferGeometry` has been removed. Similar to `DecalGeometry`, `ConvexGeometry` is now derived from `BufferGeometry`.
 - `TeapotBufferGeometry` has been renamed to `TeapotGeometry`.
 - `RoundedBoxBufferGeometry` has been renamed to `RoundedBoxGeometry`.
 - `3MFLoader`, `AMFLoader`, `EXRLoader`, `FBXLoader`, `KMZLoader`, `NRRDLoader`, `TiltLoader` and `VTKLoader` now depend on `fflate`. Other decompression libs (`JSZip` and `ZLib`) are not used anymore.
 - `SubdivisionModifier` has been removed.
+- `SimplifyModifier` does not support `Geometry` anymore and now relies on `BufferGeometryUtils`.
 - `OBJLoader2` has been removed. If you still need it, use this [repository](https://github.com/kaisalmen/WWOBJLoader).
 
 ## r123 → r124
