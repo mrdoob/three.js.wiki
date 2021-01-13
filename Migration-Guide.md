@@ -10,6 +10,7 @@
 - `RoundedBoxBufferGeometry` has been renamed to `RoundedBoxGeometry`.
 - `3MFLoader`, `AMFLoader`, `EXRLoader`, `FBXLoader`, `KMZLoader`, `NRRDLoader`, `TiltLoader` and `VTKLoader` now depend on `fflate`. Other decompression libs (`JSZip` and `ZLib`) are not used anymore.
 - `SubdivisionModifier` has been removed.
+- `OBJLoader2` has been removed. If you still need it, use this [repository](https://github.com/kaisalmen/WWOBJLoader).
 
 ## r123 → r124
 
