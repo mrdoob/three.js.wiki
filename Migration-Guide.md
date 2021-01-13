@@ -9,6 +9,7 @@
 - `TeapotBufferGeometry` has been renamed to `TeapotGeometry`.
 - `RoundedBoxBufferGeometry` has been renamed to `RoundedBoxGeometry`.
 - `3MFLoader`, `AMFLoader`, `EXRLoader`, `FBXLoader`, `KMZLoader`, `NRRDLoader`, `TiltLoader` and `VTKLoader` now depend on `fflate`. Other decompression libs (`JSZip` and `ZLib`) are not used anymore.
+- `SubdivisionModifier` has been removed.
 
 ## r123 → r124
 
