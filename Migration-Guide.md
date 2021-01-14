@@ -14,6 +14,7 @@
 - `SimplifyModifier` does not support `Geometry` anymore and now relies on `BufferGeometryUtils`.
 - `OBJLoader2` has been removed. If you still need it, use this [repository](https://github.com/kaisalmen/WWOBJLoader).
 - `OrbitControls` does not listen automatically to key events anymore. You have to call `OrbitControls.listenToKeyEvents()` if your app requires key controls.
+- `BufferGeometryUtils.computeTangents()` has been moved into the core. You can now use `BufferGeometry.computeTangents()`.
 
 ## r123 → r124
 
