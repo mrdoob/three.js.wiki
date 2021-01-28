@@ -1,3 +1,7 @@
+## r125 → r126
+
+- `Face3` has been removed from core. It is now located in `examples/jsm/deprecated/Geometry.js`.
+
 ## r124 → r125
 
 - `Geometry` has been removed from the core. It is now located in `examples/jsm/deprecated/Geometry.js`.
