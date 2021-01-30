@@ -1,5 +1,6 @@
 ## r125 → r126
 
+- TypeScript type declaration files have been removed from the repository. They are now located on DefinitelyTyped.
 - `Face3` has been removed from core. It is now located in `examples/jsm/deprecated/Geometry.js`.
 
 ## r124 → r125
