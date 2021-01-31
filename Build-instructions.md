@@ -1,4 +1,4 @@
-This page describes how to compile three.js into a compressed Javascript file.
+This page describes how to compile three.js into a compressed JavaScript file.
 
 # Quickstart
 
