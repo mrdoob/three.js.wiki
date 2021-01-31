@@ -125,13 +125,11 @@ poor:
 
 ### Strings
 
-Strings are written using single quotes or double quotes:
+Strings are written using single quotes:
 
 good:
 
     var  lyrics  =  'Never gonna Give you up, Never gonna Let you down' ;
-    var  lyrics  =  "Never gonna Give you up, Never gonna Let you down" ;
-
 
 ### Semicolon
 
