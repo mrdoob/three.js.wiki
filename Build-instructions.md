@@ -16,7 +16,7 @@ cd ./three.js
 
 * Install build dependencies
 ```bash
-npm install
+npm i
 ```
 
 * Run the build script.
@@ -24,14 +24,11 @@ npm install
 npm run build
 ```
 
-The build file is at `build/three.module.js`, with `build/three.js` being the UMD version.
+The build file is at `build/three.module.js`, with `build/three.js` being the UMD version and `build/three.min.js` the compressed UMD version.
 
 ---
 
-Other builds:
-* `npm run build`: Concatenation only, no compression.
-* `npm run build-closure`: Compile using the [Google Closure Compiler](https://developers.google.com/closure/compiler/) producing the compressed UMD file `build/three.min.js`.
-* `npm run dev`: Watches the files in 'src' folder and automatically concatenate (`npm run build`) when source files are changed
+When developing it is recommended to use `npm start` or `npm run dev`. This will host a local web server and watch the files in 'src' folder and automatically perform a build when source files are changed.
 
 ##  Why compression?
 
@@ -41,4 +38,4 @@ In production, you want to
 - use the least amount of files possible (to minimize the number of connections to your server)
 - transmit as few bytes as possible (to save on bandwidth and on wait-time on both sides)
 
-So how do we put all files into just one and make it smaller than the sum of the parts? Well, the answer is the awesome combination of our build script plus Javascript compressors!
+So how do we put all files into just one and make it smaller than the sum of the parts? Well, the answer is the awesome combination of our build script plus JavaScript compressors!
