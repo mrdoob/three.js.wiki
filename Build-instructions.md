@@ -28,7 +28,7 @@ The build file is at `build/three.module.js`, with `build/three.js` being the UM
 
 ---
 
-When developing it is recommended to use `npm start` or `npm run dev`. This will host a local web server and watch the files in 'src' folder and automatically perform a build when source files are changed.
+When developing it is recommended to use `npm start` or `npm run dev`. This will host a local web server and watch the files in `src` folder and automatically perform a build when source files are changed.
 
 ##  Why compression?
 
