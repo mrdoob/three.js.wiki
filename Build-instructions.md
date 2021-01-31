@@ -24,7 +24,7 @@ npm i
 npm run build
 ```
 
-The build file is at `build/three.module.js`, with `build/three.js` being the UMD version and `build/three.min.js` the compressed UMD version.
+The ESM build file is at `build/three.module.js`, with `build/three.js` being the UMD version and `build/three.min.js` the compressed UMD version.
 
 ---
 
