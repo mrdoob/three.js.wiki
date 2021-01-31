@@ -10,14 +10,12 @@ List of contributors which have taken ownership of parts of the library:
 [@fernandojsg](https://github.com/fernandojsg)
  * GLTFExporter
 
-[@kaisalmen](https://github.com/kaisalmen)
- * OBJLoader2
-
 [@looeee](https://github.com/looeee)
  * FBXLoader
  * LWOLoader
 
-[@mugen87](https://github.com/mugen87)
+[@Mugen87](https://github.com/Mugen87)
+ * 3MFLoader
  * ColladaLoader
  * VRMLLoader
 
