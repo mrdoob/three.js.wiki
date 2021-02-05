@@ -1,6 +1,6 @@
 ## r125 → r126
 
-- TypeScript type declaration files have been removed from the repository. They are now located on DefinitelyTyped.
+- TypeScript type declaration files have been removed from the repository. They are now available via [DefinitelyTyped](https://www.npmjs.com/package/@types/three).
 
 ## r124 → r125
 
