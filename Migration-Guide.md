@@ -1,6 +1,7 @@
 ## r125 → r126
 
 - TypeScript type declaration files have been removed from the repository. They are now available via [DefinitelyTyped](https://www.npmjs.com/package/@types/three).
+- `Face3` has been removed from core. It is now located in `examples/jsm/deprecated/Geometry.js`.
 
 ## r124 → r125
 
@@ -19,7 +20,6 @@
 - `OBJLoader2` has been removed. If you still need it, use this [repository](https://github.com/kaisalmen/WWOBJLoader).
 - `OrbitControls` does not listen automatically to key events anymore. You have to call `OrbitControls.listenToKeyEvents()` if your app requires key controls.
 - `BufferGeometryUtils.computeTangents()` has been moved into the core. You can now use `BufferGeometry.computeTangents()`.
-- `Face3` has been removed from core. It is now located in `examples/jsm/deprecated/Geometry.js`.
 
 ## r123 → r124
 
