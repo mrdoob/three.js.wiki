@@ -82,6 +82,10 @@ poor:
       , C : 3 
     };
 
+### Classes
+
+- Private properties should start with an underscore.
+
 ### Arrays
 
 - Arrays should always be created by `[]` and not `new Array()`.
