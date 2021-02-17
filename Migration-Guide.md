@@ -2,6 +2,7 @@
 
 - TypeScript type declaration files have been moved to [three-types/three-ts-types](https://github.com/three-types/three-ts-types).
 - `Face3` has been removed from core. It is now located in `examples/jsm/deprecated/Geometry.js`.
+- `examples/jsm/misc/Ocean.js` has been removed.
 
 ## r124 → r125
 
