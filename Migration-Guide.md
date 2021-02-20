@@ -4,7 +4,7 @@
 - `Face3` has been removed from core. It is now located in `examples/jsm/deprecated/Geometry.js`.
 - `Ocean` and `OceanShaders` have been removed.
 - `polyfills.js` has been removed. You now have to provide polyfills for `Number.EPSILON`, `Number.isInteger`, `Math.sign`, `Function.name` and `Object.assign()` at application level for IE11 support.
-- `CSS3DRenderer` does not support Internet Explorer anymore.
+- `CSS3DRenderer` does not support IE11 anymore.
 
 ## r124 → r125
 
