@@ -3,7 +3,7 @@
 - TypeScript type declaration files have been moved to [three-types/three-ts-types](https://github.com/three-types/three-ts-types).
 - `Face3` has been removed from core. It is now located in `examples/jsm/deprecated/Geometry.js`.
 - `Ocean` and `OceanShaders` have been removed.
-- `polyfills.js` has been removed. You have to provide polyfills for `Number.EPSILON`, `Number.isInteger`, `Math.sign`, `Function.name` and `Object.assign()` at application level now.
+- `polyfills.js` has been removed. You have to provide polyfills for `Number.EPSILON`, `Number.isInteger`, `Math.sign`, `Function.name` and `Object.assign()` at application level now if necessary.
 
 ## r124 → r125
 
