@@ -3,7 +3,7 @@
 - TypeScript type declaration files have been moved to [three-types/three-ts-types](https://github.com/three-types/three-ts-types).
 - `Face3` has been removed from core. It is now located in `examples/jsm/deprecated/Geometry.js`.
 - `Ocean` and `OceanShaders` have been removed.
-- `polyfills.js` has been removed. The polyfills for `Function.name`, `Number.EPSILON`, `Number.isInteger`, `Math.log2`, `Math.sign` and `Object.assign()` need to be added at application level for IE11 support: [misc_legacy](https://github.com/mrdoob/three.js/blob/4d90e23c8f1663842f789bf2b19638719134075c/examples/misc_legacy.html#L11).
+- `polyfills.js` has been removed. The polyfills for `Array.from()`, `Function.name`, `Number.EPSILON`, `Number.isInteger`, `Math.log2`, `Math.sign` and `Object.assign()` need to be added at application level for IE11 support: [misc_legacy](https://github.com/mrdoob/three.js/blob/4d90e23c8f1663842f789bf2b19638719134075c/examples/misc_legacy.html#L11).
 - `CSS3DRenderer` does not support IE11 anymore.
 
 ## r124 → r125
