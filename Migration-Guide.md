@@ -5,7 +5,7 @@
 - `Ocean` and `OceanShaders` have been removed.
 - `polyfills.js` has been removed. The polyfills for `Array.from()`, `Function.name`, `Number.EPSILON`, `Number.isInteger`, `Math.log2`, `Math.sign` and `Object.assign()` need to be added at application level for IE11 support: [misc_legacy](https://github.com/mrdoob/three.js/blob/4d90e23c8f1663842f789bf2b19638719134075c/examples/misc_legacy.html#L11).
 - `CSS3DRenderer` does not support IE11 anymore.
-- The renderer sets `gl.UNPACK_COLORSPACE_CONVERSION_WEBGL` always to `gl.NONE` now. Embedded color space data (ICC-profiles) in texture images are now ignored.
+- `WebGLRenderer` now sets `gl.UNPACK_COLORSPACE_CONVERSION_WEBGL` to `gl.NONE`. Embedded color space data (ICC-profiles) in texture images will now ignored.
 
 ## r124 → r125
 
