@@ -1,3 +1,7 @@
+## r126 → r127
+
+- Controls do not use `stopPropagation()` in their event listeners anymore.
+
 ## r125 → r126
 
 - TypeScript type declaration files have been moved to [three-types/three-ts-types](https://github.com/three-types/three-ts-types).
