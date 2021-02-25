@@ -1,6 +1,6 @@
 ## r126 → r127
 
-- Controls do not use `stopPropagation()` in their event listeners anymore.
+- Controls do not use `stopPropagation()` in their event listeners anymore. In certain use cases event listeners on application level are now able to process certain events (which was not possible before).
 
 ## r125 → r126
 
