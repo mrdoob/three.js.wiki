@@ -1,6 +1,7 @@
 ## r126 → r127
 
 - Controls do not use `stopPropagation()` in their event listeners anymore. In certain use cases event listeners on application level are now able to process certain events (which was not possible before).
+- `Scene.background` does not support instances of `WebGLCubeRenderTarget` anymore. Please assign the `texture` property of render targets.
 
 ## r125 → r126
 
