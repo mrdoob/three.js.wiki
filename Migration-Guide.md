@@ -4,6 +4,7 @@
 - `Scene.background` does not support instances of `WebGLCubeRenderTarget` anymore. Please assign the `texture` property of render targets.
 - `WebGLRenderer.setFramebuffer()` has been removed.
 - `AssimpLoader` has been removed.
+- `Plane.intersectLine()` now returns `null` when no intersection was found.
 
 ## r125 → r126
 
