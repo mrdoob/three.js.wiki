@@ -14,7 +14,6 @@
 - `polyfills.js` has been removed. The polyfills for `Array.from()`, `Function.name`, `Number.EPSILON`, `Number.isInteger`, `Math.log2`, `Math.sign` and `Object.assign()` need to be added at application level for IE11 support: [misc_legacy](https://github.com/mrdoob/three.js/blob/4d90e23c8f1663842f789bf2b19638719134075c/examples/misc_legacy.html#L11).
 - `CSS3DRenderer` does not support IE11 anymore.
 - `WebGLRenderer` now sets `gl.UNPACK_COLORSPACE_CONVERSION_WEBGL` to `gl.NONE`. Embedded color space data (ICC-profiles) in texture images will now be ignored.
-- `RectAreaLightHelper.update()` has been removed.
 
 ## r124 → r125
 
@@ -33,6 +32,7 @@
 - `OBJLoader2` has been removed. If you still need it, use this [repository](https://github.com/kaisalmen/WWOBJLoader).
 - `OrbitControls` does not listen automatically to key events anymore. You have to call `OrbitControls.listenToKeyEvents()` if your app requires key controls.
 - `BufferGeometryUtils.computeTangents()` has been moved into the core. You can now use `BufferGeometry.computeTangents()`.
+- `RectAreaLightHelper.update()` has been removed.
 
 ## r123 → r124
 
