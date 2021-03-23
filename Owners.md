@@ -24,3 +24,6 @@ List of contributors which have taken ownership of parts of the library:
 
 [@takahirox](https://github.com/takahirox)
  * MMDLoader
+
+[@yomboprime](https://github.com/yomboprime)
+ * SVGLoader
