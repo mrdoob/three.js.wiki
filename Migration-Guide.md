@@ -6,6 +6,8 @@
 - `AssimpLoader` has been removed.
 - `Plane.intersectLine()` now returns `null` when no intersection was found.
 - `WebGLRenderer.maxMorphTargets` and `WebGLRenderer.maxMorphNormals` have been removed.
+- When using `EventDispatcher`, 
+`event.target` is only valid for the duration of the listener callback now.
 
 ## r125 → r126
 
