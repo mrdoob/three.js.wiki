@@ -1,5 +1,6 @@
 ## 127 → 128
 
+- The JavaScript code in `examples/js` is now based on ES6 and generated from modules in `examples/jsm`. If you need ES5 code in your project, update the configuration in [.babelrc.json](https://github.com/mrdoob/three.js/blob/dev/utils/build/.babelrc.json) and regenerate `examples/js` by using `npm run build-examples`.
 - `XLoader` has been removed.
 
 ## r126 → r127
