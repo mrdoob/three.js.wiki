@@ -1,3 +1,7 @@
+## 127 → 128
+
+- `XLoader` has been removed.
+
 ## r126 → r127
 
 - Controls do not use `stopPropagation()` in their event listeners anymore. In certain use cases event listeners on application level are now able to process events (which was not possible before).
