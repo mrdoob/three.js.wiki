@@ -1,7 +1,7 @@
 ## 127 → 128
 
 - All central engine components like `Object3D`, `BufferGeometry` or `ShaderMaterial` are now ES6 classes. This might impact your application if you derive custom classes from `three.js` classes via ES5 syntax. In this case, you have to upgrade your code to ES6 or transpile `three.js` to ES5. 
-- The JavaScript code in `examples/js` generated from modules in `examples/jsm` and is now based on ES6. If you need ES5 code in your project, update the configuration in [.babelrc.json](https://github.com/mrdoob/three.js/blob/dev/utils/build/.babelrc.json) and regenerate `examples/js` by using `npm run build-examples`.
+- The JavaScript code in `examples/js` generated from modules in `examples/jsm` and is now based on ES6. If you need ES5 code in your project, update the configuration in [.babelrc.json](https://github.com/mrdoob/three.js/blob/dev/utils/build/.babelrc.json) and regenerate `examples/js` by using `npm run build-examples`. The better solution is to upgrade your code to ES6.
 - `XLoader` has been removed.
 
 ## r126 → r127
