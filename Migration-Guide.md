@@ -1,3 +1,7 @@
+## 128 → 129
+
+- The backward compatibility for the deprecated third and forth arguments `renderTarget` and `forceClear` of `WebGLRenderer.render()` has been removed. Use `WebGLRenderer.setRenderTarget()` and `WebGLRenderer.clear()` instead.
+
 ## 127 → 128
 
 - All central engine components like `Object3D`, `BufferGeometry` or `ShaderMaterial` are now ES6 classes.
