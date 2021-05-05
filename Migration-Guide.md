@@ -2,6 +2,7 @@
 
 - The backward compatibility for the deprecated third and forth arguments `renderTarget` and `forceClear` of `WebGLRenderer.render()` has been removed.
   - Use `WebGLRenderer.setRenderTarget()` and `WebGLRenderer.clear()` instead.
+- The `skinning` property of materials has been removed. Skinning is only supported when using `SkinnedMesh`.
 
 ## 127 → 128
 
