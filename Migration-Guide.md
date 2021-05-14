@@ -4,6 +4,7 @@
   - Use `WebGLRenderer.setRenderTarget()` and `WebGLRenderer.clear()` instead.
 - The `skinning` property of materials has been removed.
   - The same material can now be reused between `Mesh` and `SkinnedMesh`.
+- `Matrix4.makeShear()` has a new signature. Please make a note of it.
 
 ## 127 → 128
 
