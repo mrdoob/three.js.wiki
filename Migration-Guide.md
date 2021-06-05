@@ -1,3 +1,7 @@
+## 129 → 130
+
+- Controls do not call `preventDefault()` on mouse events anymore.
+
 ## 128 → 129
 
 - The backward compatibility for the deprecated third and forth arguments `renderTarget` and `forceClear` of `WebGLRenderer.render()` has been removed.
