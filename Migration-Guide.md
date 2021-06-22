@@ -1,6 +1,6 @@
 ## 129 → 130
 
-- Controls do not call `preventDefault()` on mouse events anymore.
+- Controls do not call `preventDefault()` on pointer and mouse events anymore.
 - `DragControls` and `OrbitControls` use pointer events for touch interaction now.
 
 ## 128 → 129
