@@ -1,6 +1,6 @@
 ## 129 → 130
 
-- Controls do not call `preventDefault()` on pointer and mouse events anymore.
+- Controls no longer call `preventDefault()` on pointer and mouse events.
 - `DragControls`, `OrbitControls` and `TrackballControls` use pointer events for touch interaction now.
 
 ## 128 → 129
@@ -23,8 +23,8 @@
 
 ## r126 → r127
 
-- Controls do not use `stopPropagation()` in their event listeners anymore. In certain use cases event listeners on application level are now able to process events (which was not possible before).
-- `Scene.background` does not support instances of `WebGLCubeRenderTarget` anymore. Please assign the `texture` property of render targets.
+- Controls no longer use `stopPropagation()` in their event listeners. In certain use cases event listeners on application level are now able to process events (which was not possible before).
+- `Scene.background` no longer supports instances of `WebGLCubeRenderTarget`. Please assign the `texture` property of render targets.
 - `WebGLRenderer.setFramebuffer()` has been removed.
 - `AssimpLoader` has been removed.
 - `Plane.intersectLine()` now returns `null` when no intersection was found.
@@ -38,25 +38,25 @@
 - `Face3` has been removed from core. It is now located in `examples/jsm/deprecated/Geometry.js`.
 - `Ocean` and `OceanShaders` have been removed.
 - `polyfills.js` has been removed. The polyfills for `Array.from()`, `Function.name`, `Number.EPSILON`, `Number.isInteger`, `Math.log2`, `Math.sign` and `Object.assign()` need to be added at application level for IE11 support: [misc_legacy](https://github.com/mrdoob/three.js/blob/4d90e23c8f1663842f789bf2b19638719134075c/examples/misc_legacy.html#L11).
-- `CSS3DRenderer` does not support IE11 anymore.
+- `CSS3DRenderer` no longer supports IE11.
 - `WebGLRenderer` now sets `gl.UNPACK_COLORSPACE_CONVERSION_WEBGL` to `gl.NONE`. Embedded color space data (ICC-profiles) in texture images will now be ignored.
 
 ## r124 → r125
 
 - `Geometry` has been removed from the core. It is now located in `examples/jsm/deprecated/Geometry.js`.
 - Geometry generators like `BoxGeometry` now produce a `BufferGeometry`.
-- `Mesh`, `Line` and `Points` do not support raycasting with `Geometry` anymore.
-- `Line.computeLineDistances()` does not support `Geometry` anymore.
-- Exporters do not support `Geometry` anymore.
-- `DecalGeometry`, `EdgesGeometry`, `WireframeGeometry`, `Projector`, `LineGeometry`, `LineSegmentsGeometry`, `ConvexHull`, `EdgeSplitModifier` and `TessellateModifier ` do not support `Geometry` anymore.
+- `Mesh`, `Line` and `Points` no longer support raycasting with `Geometry`.
+- `Line.computeLineDistances()` no longer supports `Geometry`.
+- Exporters no longer support `Geometry`.
+- `DecalGeometry`, `EdgesGeometry`, `WireframeGeometry`, `Projector`, `LineGeometry`, `LineSegmentsGeometry`, `ConvexHull`, `EdgeSplitModifier` and `TessellateModifier ` no longer support `Geometry`.
 - `ConvexBufferGeometry` has been removed. Similar to `DecalGeometry`, `ConvexGeometry` is now derived from `BufferGeometry`.
 - `TeapotBufferGeometry` has been renamed to `TeapotGeometry`.
 - `RoundedBoxBufferGeometry` has been renamed to `RoundedBoxGeometry`.
-- `3MFLoader`, `AMFLoader`, `EXRLoader`, `FBXLoader`, `KMZLoader`, `NRRDLoader`, `TiltLoader` and `VTKLoader` now depend on `fflate`. Other decompression libs (`JSZip` and `ZLib`) are not used anymore.
+- `3MFLoader`, `AMFLoader`, `EXRLoader`, `FBXLoader`, `KMZLoader`, `NRRDLoader`, `TiltLoader` and `VTKLoader` now depend on `fflate`. Other decompression libs (`JSZip` and `ZLib`) are no longer used.
 - `SubdivisionModifier` has been removed.
-- `SimplifyModifier` does not support `Geometry` anymore and now relies on `BufferGeometryUtils`.
+- `SimplifyModifier` no longer supports `Geometry` and now relies on `BufferGeometryUtils`.
 - `OBJLoader2` has been removed. If you still need it, use this [repository](https://github.com/kaisalmen/WWOBJLoader).
-- `OrbitControls` does not listen automatically to key events anymore. You have to call `OrbitControls.listenToKeyEvents()` if your app requires key controls.
+- `OrbitControls` no longer listens to key events by default. You have to call `OrbitControls.listenToKeyEvents()` if your app requires key controls.
 - `BufferGeometryUtils.computeTangents()` has been moved into the core. You can now use `BufferGeometry.computeTangents()`.
 - `RectAreaLightHelper.update()` has been removed.
 
@@ -84,7 +84,7 @@
 
 - The `detail` parameter of `PolyhedronGeometry` is now more fine-grained. Meaning it can produce now more different subdivisions.
 - `LightShadow` has been removed from the public API. If you need to configure a custom shadow frustum for spot lights, use the new `SpotLightShadow.focus` property.
-- Geometry generator classes are now located in their own files. For example `BoxGeometry` and `BoxBufferGeometry` do not share a single file anymore but are located in `src/geometries/BoxGeometry.js` and `src/geometries/BoxBufferGeometry.js`.
+- Geometry generator classes are now located in their own files. For example `BoxGeometry` and `BoxBufferGeometry` no longer share a single file and are now located in `src/geometries/BoxGeometry.js` and `src/geometries/BoxBufferGeometry.js`.
 - `WebGLCubeRenderTarget.texture` is now of type `CubeTexture`.
 - `TimelinerController` and the respective example `misc_animation_authoring` have been removed.
 - `TypedGeometryExporter` has been removed.
