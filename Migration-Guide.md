@@ -1,3 +1,7 @@
+## 130 → 131
+
+- The `morphTargets` and `morphNormals` property of materials has been removed.
+
 ## 129 → 130
 
 - Controls no longer call `preventDefault()` on pointer and mouse events.
