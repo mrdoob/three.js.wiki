@@ -9,6 +9,7 @@
 [[An introduction to using Git]]
 [[Dev Branch Examples]]
 [[How to use OpenGL or ANGLE rendering on Windows]]
+[[Editor Manual]]
 
 *Three.js JSON format schema*
 [[JSON Geometry format 4]]
