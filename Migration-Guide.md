@@ -1,6 +1,7 @@
 ## 130 → 131
 
 - The `morphTargets` and `morphNormals` property of materials has been removed.
+- `MeshStandardMaterial.vertexTangents` has been removed.
 
 ## 129 → 130
 
