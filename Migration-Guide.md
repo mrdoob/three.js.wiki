@@ -3,6 +3,7 @@
 - The `morphTargets` and `morphNormals` property of materials has been removed.
 - `MeshStandardMaterial.vertexTangents` has been removed.
 - The default `widthSegments` and `heightSegment` properties of `SphereGeometry` have been increased to `32` and `16`.
+- The default type of textures loaded with `RGBELoader` and `HDRCubeTextureLoader` is now `THREE.FloatType`.
 
 ## 129 → 130
 
