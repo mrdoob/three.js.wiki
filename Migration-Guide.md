@@ -4,7 +4,7 @@
 - `MeshStandardMaterial.vertexTangents` has been removed.
 - The default `widthSegments` and `heightSegment` properties of `SphereGeometry` have been increased to `32` and `16`.
 - The default type of textures loaded with `RGBELoader` and `HDRCubeTextureLoader` is now `THREE.FloatType`.
-- The `envMap` property of `MeshStandardMaterial` and `MeshPhysicalMaterial` is now always interpreted as a PMREM. It might be necessary to update the scene's lighting if no PMREM was previously used.
+- The `envMap` property of `MeshStandardMaterial` and `MeshPhysicalMaterial` is now internally converted to a PMREM. It might be necessary to update the scene's lighting if no PMREM was previously used.
 
 ## 129 → 130
 
