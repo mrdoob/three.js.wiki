@@ -1,6 +1,7 @@
 ## 131 → 132
 
 - The default type of textures loaded with `RGBELoader`, `HDRCubeTextureLoader`  and `EXRLoader` is now `THREE.HalfFloatType`.
+- `BufferGeometryUtils` is now imported using this pattern: `import * as BufferGeometryUtils from './jsm/utils/BufferGeometryUtils.js';`
 
 ## 130 → 131
 
