@@ -1,3 +1,7 @@
+## 131 → 132
+
+- The default type of textures loaded with `RGBELoader`, `HDRCubeTextureLoader`  and `EXRLoader` is now `THREE.HalfFloatType`.
+
 ## 130 → 131
 
 - The `morphTargets` and `morphNormals` property of materials has been removed.
