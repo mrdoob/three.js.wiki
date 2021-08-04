@@ -1,6 +1,5 @@
 ## 131 → 132
 
-- The default type of textures loaded with `RGBELoader`, `HDRCubeTextureLoader`  and `EXRLoader` is now `THREE.HalfFloatType`.
 - `BufferGeometryUtils` is now imported using this pattern: `import * as BufferGeometryUtils from './jsm/utils/BufferGeometryUtils.js';`
 
 ## 130 → 131
@@ -8,7 +7,7 @@
 - The `morphTargets` and `morphNormals` property of materials has been removed.
 - `MeshStandardMaterial.vertexTangents` has been removed.
 - The default `widthSegments` and `heightSegment` properties of `SphereGeometry` have been increased to `32` and `16`.
-- The default type of textures loaded with `RGBELoader` and `HDRCubeTextureLoader` is now `THREE.FloatType`.
+- The default type of textures loaded with `RGBELoader`, `HDRCubeTextureLoader`  and `EXRLoader` is now `THREE.HalfFloatType`.
 - The `envMap` property of `MeshStandardMaterial` and `MeshPhysicalMaterial` is now internally converted to a PMREM. It might be necessary to update the scene's lighting if no PMREM was previously used.
 
 ## 129 → 130
