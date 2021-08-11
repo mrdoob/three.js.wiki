@@ -1,6 +1,7 @@
 ## 131 → 132
 
 - `BufferGeometryUtils` is now imported using this pattern: `import * as BufferGeometryUtils from './jsm/utils/BufferGeometryUtils.js';`
+- `KTX2Loader` requires an updated version of the Basis Universal transcoder from [`examples/js/libs/basis`](https://github.com/mrdoob/three.js/tree/dev/examples/js/libs/basis)
 
 ## 130 → 131
 
