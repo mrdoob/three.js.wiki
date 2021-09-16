@@ -1,10 +1,7 @@
-## 133 → 134
-
-- Some default values of `ExtrudeGeometry`'s parameters have changed. `depth` is now `1`, `bevelThickness` is now `0.2` and `bevelSize` is now `bevelThickness - 0.1`. 
-
 ## 132 → 133
 
 - The `recursive` parameter of `Raycaster.intersectObject()` and `Raycaster.intersectObjects()` is now `true` by default.
+- Some default values of `ExtrudeGeometry`'s parameters have changed. `depth` is now `1`, `bevelThickness` is now `0.2` and `bevelSize` is now `bevelThickness - 0.1`. 
 
 ## 131 → 132
 
