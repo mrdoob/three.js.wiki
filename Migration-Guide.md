@@ -9,6 +9,7 @@
 - `KTX2Loader` requires an updated version of the Basis Universal transcoder from [`examples/js/libs/basis`](https://github.com/mrdoob/three.js/tree/dev/examples/js/libs/basis)
 - `MeshPhysicalMaterial.sheen` has been renamed to `sheenTint`.
 - `BufferGeometry.computeFaceNormals()` has been removed. The method was not implemented and just a stub. Calling it did not affect the geometry.
+- `MeshStandardMaterial` and `MeshPhysicalMaterial` shaders are now more correct and may result in less shinny renders for models using rough materials.
 
 ## 130 → 131
 
