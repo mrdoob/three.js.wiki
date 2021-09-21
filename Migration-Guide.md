@@ -2,6 +2,7 @@
 
 - The `recursive` parameter of `Raycaster.intersectObject()` and `Raycaster.intersectObjects()` is now `true` by default.
 - Some default values of `ExtrudeGeometry`'s parameters have changed. `depth` is now `1`, `bevelThickness` is now `0.2` and `bevelSize` is now `bevelThickness - 0.1`. 
+- `ParametricGeometry` has been removed from core. It's now located in `/examples/jsm/geometries/ParametricGeometry.js`.
 
 ## 131 → 132
 
