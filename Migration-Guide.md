@@ -1,3 +1,7 @@
+## 133 → 134
+
+- `ImmediateRenderObject` has been removed.
+
 ## 132 → 133
 
 - The `recursive` parameter of `Raycaster.intersectObject()` and `Raycaster.intersectObjects()` is now `true` by default.
