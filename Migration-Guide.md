@@ -1,5 +1,6 @@
 ## 133 → 134
 
+- `DeviceOrientationControls` has been removed.
 - `ImmediateRenderObject` has been removed.
 
 ## 132 → 133
