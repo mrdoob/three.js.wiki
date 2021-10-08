@@ -1,6 +1,7 @@
 ## 133 → 134
 
 - `DeviceOrientationControls` has been removed.
+- `OrbitControls` does not allow zomming while rotating anymore.
 - `ImmediateRenderObject` has been removed.
 
 ## 132 → 133
