@@ -1,8 +1,8 @@
 ## 133 → 134
 
 - `DeviceOrientationControls` has been removed.
-- `OrbitControls` does not allow zooming (via mouse wheel) while rotating anymore.
 - `ImmediateRenderObject` has been removed.
+- `OrbitControls` does not allow zooming (via mouse wheel) while rotating anymore.
 
 ## 132 → 133
 
