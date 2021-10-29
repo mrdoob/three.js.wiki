@@ -3,6 +3,7 @@
 - `DeviceOrientationControls` has been removed.
 - `ImmediateRenderObject` has been removed.
 - `OrbitControls` does not allow zooming (via mouse wheel) while rotating anymore.
+- `FileLoader` uses now the `fetch` API. In order to use `onProgress()` callbacks as before, the server has to put `Access-Control-Expose-Headers: Content-Length` in its response header.
 
 ## 132 → 133
 
