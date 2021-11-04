@@ -1,3 +1,7 @@
+## 134 → 135
+
+- `dat.gui` has been replaced with `lil-gui`.
+
 ## 133 → 134
 
 - `DeviceOrientationControls` has been removed.
