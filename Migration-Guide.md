@@ -7,6 +7,7 @@
 - `DeviceOrientationControls` has been removed.
 - `ImmediateRenderObject` has been removed.
 - `OrbitControls` does not allow zooming (via mouse wheel) while rotating anymore.
+- `FileLoader` does now use the `fetch` API instead of `XMLHttpRequest`.
 
 ## 132 → 133
 
