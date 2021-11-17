@@ -1,6 +1,7 @@
 ## 134 → 135
 
 - `dat.gui` has been replaced with `lil-gui`.
+- The dimensions, format and type of a texture cannot be changed after the initial use now.
 
 ## 133 → 134
 
