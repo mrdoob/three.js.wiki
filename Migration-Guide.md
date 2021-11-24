@@ -3,6 +3,7 @@
 - `dat.gui` has been replaced with `lil-gui`.
 - The dimensions, format and type of a texture cannot be changed after the initial use now.
 - `GLTFExporter.parse()` has a new signature. The third parameter is now an error callback. The exporter options are now passed in as the fourth argument.
+- `LogLuvEncoding` has been removed. Please use the new `LogLuvLoader` for Logluv TIFF HDR images as (half precision) floating point textures.
 
 ## 133 → 134
 
