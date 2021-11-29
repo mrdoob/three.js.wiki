@@ -1,3 +1,7 @@
+## 135
+
+- `WebGLRenderer.copyFramebufferToTexture()` has to be used with the new class `FramebufferTexture` now.
+
 ## 134 → 135
 
 - `dat.gui` has been replaced with `lil-gui`.
