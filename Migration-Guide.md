@@ -1,4 +1,4 @@
-## 135
+## 135 → 136
 
 - `WebGLRenderer.copyFramebufferToTexture()` has to be used with the new class `FramebufferTexture` now.
 - If you create an instance of `DataTexture`, `DataTexture2DArray` or `DataTexture2DArray`, you have to set `needsUpdate` to `true` as soon as the data for the texture are ready.
