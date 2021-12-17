@@ -4,6 +4,7 @@
 - If you create an instance of `DataTexture`, `DataTexture2DArray` or `DataTexture2DArray`, you have to set `needsUpdate` to `true` as soon as the texture data are ready.
 - ETC1 texture compression can now only be used with a WebGL 1 rendering context.
 - The `keydown` event listener of `ArcballControls` has been removed. You have to implement it on app level if necessary.
+- `ArcballControls.target` has been removed.
 - When changing `WebGLRenderer.toneMapping`, it is not necessary to set `Material.needsUpdate` to `true` anymore.
 
 ## 134 → 135
