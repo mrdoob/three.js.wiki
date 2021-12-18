@@ -6,7 +6,8 @@
 - The `keydown` event listener of `ArcballControls` has been removed. You have to implement it on app level if necessary.
 - `ArcballControls.setTarget()` has been removed. Update the `target` property instead.
 - When changing `WebGLRenderer.toneMapping`, it is not necessary to set `Material.needsUpdate` to `true` anymore.
-- `EXRLoader` does not support the data type `THREE.UnsignedByteType` anymore. Use the default data type `THREE.HalfFloatType` instead.
+- `EXRLoader` does not support the data type `UnsignedByteType` anymore. Use the default data type `HalfFloatType` instead.
+- `PMREMGenerator` internally works now with half float render targets and does not use `RGBEEncoding` anymore.
 
 ## 134 → 135
 
