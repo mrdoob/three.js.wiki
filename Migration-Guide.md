@@ -8,6 +8,7 @@
 - When changing `WebGLRenderer.toneMapping`, it is not necessary to set `Material.needsUpdate` to `true` anymore.
 - `EXRLoader` does not support the data type `UnsignedByteType` anymore. Use the default data type `HalfFloatType` instead.
 - `PMREMGenerator` internally works now with half float render targets and does not use `RGBEEncoding` anymore.
+- `RGBM7Encoding` and `RGBM16Encoding` have been removed. It is still possible to load RGBM texture as FP16 or FP32 textures. The default is `HalfFloatType`.
 
 ## 134 → 135
 
