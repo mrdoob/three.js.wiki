@@ -5,10 +5,10 @@
 - ETC1 texture compression can now only be used with a WebGL 1 rendering context.
 - The `keydown` event listener of `ArcballControls` has been removed. You have to implement it on app level if necessary.
 - `ArcballControls.setTarget()` has been removed. Update the `target` property instead.
-- When changing `WebGLRenderer.toneMapping`, it is not necessary to set `Material.needsUpdate` to `true` anymore.
-- `EXRLoader` does not support the data type `UnsignedByteType` anymore. Use the default data type `HalfFloatType` instead.
-- `PMREMGenerator` internally works now with half float render targets and does not use `RGBEEncoding` anymore.
-- `RGBM7Encoding` and `RGBM16Encoding` have been removed. It is still possible to load RGBM texture as FP16 or FP32 textures. The default is `HalfFloatType`.
+- When changing `WebGLRenderer.toneMapping`, it is no longer necessary to set `Material.needsUpdate` to `true`.
+- `EXRLoader` no longer supports the data type `UnsignedByteType`. Use the default data type `HalfFloatType` instead.
+- `PMREMGenerator` now uses half float render targets internally, and no longer uses `RGBEEncoding`.
+- `RGBM7Encoding` and `RGBM16Encoding` have been removed. It is still possible to load RGBM texture as FP16 or FP32 textures. The default `type` is `HalfFloatType`.
 
 ## 134 → 135
 
@@ -21,7 +21,7 @@
 
 - `DeviceOrientationControls` has been removed.
 - `ImmediateRenderObject` has been removed.
-- `OrbitControls` does not allow zooming (via mouse wheel) while rotating anymore.
+- `OrbitControls` no longer supports zooming (via mouse wheel) while rotating.
 - `FileLoader` now uses `fetch` instead of `XMLHttpRequest`.
 
 ## 132 → 133
