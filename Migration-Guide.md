@@ -1,6 +1,6 @@
 ## 135 → 136
 
-- HDR workflows with WebGL 1 now require half float texture support.
+- HDR workflows with WebGL 1 now require half float texture extension support (`OES_texture_half_float`/`OES_texture_half_float_linear`).
 - `WebGLRenderer.copyFramebufferToTexture()` has to be used with the new class `FramebufferTexture` now.
 - If you create an instance of `DataTexture`, `DataTexture2DArray` or `DataTexture2DArray`, you have to set `needsUpdate` to `true` as soon as the texture data are ready.
 - ETC1 texture compression can now only be used with a WebGL 1 rendering context.
