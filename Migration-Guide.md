@@ -10,6 +10,7 @@
 - `EXRLoader` no longer supports the data type `UnsignedByteType`. Use the default data type `HalfFloatType` instead.
 - `PMREMGenerator` now uses half float render targets internally, and no longer uses `RGBEEncoding`.
 - `RGBM7Encoding` and `RGBM16Encoding` have been removed. It is still possible to load RGBM texture as FP16 or FP32 textures. The default `type` is `HalfFloatType`.
+- `RGBEEncoding` and `RGBEFormat` have been removed. It is still possible to load RGBE texture as FP16 or FP32 textures. The default `type` is `HalfFloatType`.
 - `RGBDEncoding` has been removed.
 
 ## 134 → 135
