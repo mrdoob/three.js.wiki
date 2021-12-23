@@ -12,6 +12,7 @@
 - `RGBM7Encoding` and `RGBM16Encoding` have been removed. It is still possible to load RGBM texture as FP16 or FP32 textures. The default `type` is `HalfFloatType`.
 - `RGBEEncoding` and `RGBEFormat` have been removed. `RGBELoader` and `HDRCubeTextureLoader` no longer support the data type `UnsignedByteType`. It is still possible to load RGBE texture as FP16 or FP32 textures. The default `type` is `HalfFloatType`.
 - `RGBDEncoding` has been removed.
+- `WebGLRenderer.gammaFactor` and `THREE.GammaEncoding` have been removed. Please use post processing (a gamma correction pass) if you need a special gamma color space.
 
 ## 134 → 135
 
