@@ -1,3 +1,8 @@
+## 136 → 137
+
+- `BasisTextureLoader` has been deprecated. Please use `KTX2Loader` instead.
+- The `SRGB8_ALPHA8_ASTC*` texture formats have been removed. If you want to use sRGB ASTC formats, use the regular `RGBA_ASTC_*` formats and set the `encoding` texture property to `sRGBEncoding`.
+
 ## 135 → 136
 
 - HDR workflows with WebGL 1 now require half float texture extension support (`OES_texture_half_float`/`OES_texture_half_float_linear`).
