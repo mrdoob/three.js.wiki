@@ -4,6 +4,7 @@
 - The `SRGB8_ALPHA8_ASTC*` texture formats have been removed. If you want to use sRGB ASTC formats, use the regular `RGBA_ASTC_*` formats and set the `encoding` texture property to `sRGBEncoding`.
 - With WebGL 2 uncompressed sRGB encoded textures have to use the `RGBAFormat` now.
 - `RoughnessMipmapper` has been removed.
+- `Material.format` has been removed.
 
 ## 135 → 136
 
