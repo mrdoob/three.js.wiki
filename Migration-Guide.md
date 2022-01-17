@@ -7,7 +7,6 @@
 - With WebGL 2 uncompressed sRGB encoded textures have to use the `RGBAFormat` now.
 - `RoughnessMipmapper` has been removed.
 - `Material.format` has been removed.
-- `Lensflare` can now only be used when the `alpha` parameter of `WebGLRenderer` is set to `true`.
 - `GLTFExporter` does not support `RGBFormat` anymore. Please use `RGBAFormat` instead.
 - The default texture format of `VideoTexture` is now `RGBAFormat` (instead of `RGBFormat`).
 
