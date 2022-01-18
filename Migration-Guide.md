@@ -2,6 +2,7 @@
 
 - `three.js` always creates the drawing buffer with an alpha channel now. The `alpha` context parameter is now used to control the default clear alpha value. If you set `alpha` to `false` (the default), the clear alpha value is going to be `1`. If you set `alpha` to `true`, the clear alpha value is going to be `0`. A zero clear alpha value is usually wanted if you want to blend the renderer's canvas with the HTML background.
 - `RGBFormat` has been removed. Please use `RGBAFormat` instead.
+- `RGBIntegerFormat` has been removed. Please use `RGBAIntegerFormat` instead.
 - `BasisTextureLoader` has been deprecated. Please use `KTX2Loader` instead.
 - The `SRGB8_ALPHA8_ASTC*` texture formats have been removed. If you want to use sRGB ASTC formats, use the regular `RGBA_ASTC_*` formats and set the `encoding` texture property to `sRGBEncoding`.
 - With WebGL 2 uncompressed sRGB encoded textures have to use the `RGBAFormat` with `UnsignedByteType` now.
