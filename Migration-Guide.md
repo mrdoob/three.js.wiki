@@ -10,6 +10,7 @@
 - `Material.format` has been removed.
 - `GLTFExporter` does not support `RGBFormat` anymore. Please use `RGBAFormat` instead.
 - The default texture format of `VideoTexture` is now `RGBAFormat` (instead of `RGBFormat`).
+- sRGB decode in GLSL has been removed. sRGB texture always have to use `RGBAFormat` + `THREE.UnsignedByteType` format now.
 
 ## 135 → 136
 
