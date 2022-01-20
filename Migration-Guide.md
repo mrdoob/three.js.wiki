@@ -1,6 +1,6 @@
 ## 136 → 137
 
-- `WebGLRenderer` now always creates the webgl context with an alpha channel. The context parameter `alpha` is now used to control the default clear alpha value. If you set `alpha` to `false` (the default), the clear alpha value is going to be `1`. If you set `alpha` to `true`, the clear alpha value is going to be `0`. A zero clear alpha value is usually wanted if you want to blend the renderer's canvas with the HTML background.
+- `WebGLRenderer` now creates the webgl context with an alpha channel regardless of the value of `alpha` passed in the constructor. However, the value of `alpha` is still used by the renderer when clearing the context first thing every frame.
 - `RGBFormat` has been removed. Please use `RGBAFormat` instead.
 - `RGBIntegerFormat` has been removed. Please use `RGBAIntegerFormat` instead.
 - `BasisTextureLoader` has been deprecated. Please use `KTX2Loader` instead.
