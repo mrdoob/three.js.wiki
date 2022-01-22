@@ -15,7 +15,7 @@
 ## 135 → 136
 
 - HDR workflows with WebGL 1 now require half float texture extension support (`OES_texture_half_float`/`OES_texture_half_float_linear`).
-- If you create an instance of `DataTexture`, `DataTexture2DArray` or `DataTexture3D `, you have to set `needsUpdate` to `true` as soon as the texture data are ready.
+- If you create an instance of `DataTexture`, `DataTexture2DArray` or `DataTexture3D`, you have to set `needsUpdate` to `true` as soon as the texture data are ready.
 - `WebGLRenderer.copyFramebufferToTexture()` has to be used with the new class `FramebufferTexture` now.
 - ETC1 texture compression can now only be used with a WebGL 1 rendering context.
 - The `keydown` event listener of `ArcballControls` has been removed. You have to implement it on app level if necessary.
