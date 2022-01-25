@@ -3,6 +3,7 @@
 - `WebGLRenderer` now creates the webgl context with an alpha channel regardless of the value of `alpha` passed in the constructor. However, the value of `alpha` is still used by the renderer when clearing the context first thing every frame.
 - `RGBFormat` has been removed. Please use `RGBAFormat` instead.
 - `RGBIntegerFormat` has been removed. Please use `RGBAIntegerFormat` instead.
+- `UnsignedShort565Type` has been removed. Please use `UnsignedShort5551Type` instead.
 - `BasisTextureLoader` has been deprecated. Please use `KTX2Loader` instead.
 - The `SRGB8_ALPHA8_ASTC*` texture formats have been removed. If you want to use sRGB ASTC formats, use the regular `RGBA_ASTC_*` formats and set the `encoding` texture property to `sRGBEncoding`.
 - With WebGL 2 uncompressed sRGB encoded textures have to use the `RGBAFormat` with `UnsignedByteType` now.
