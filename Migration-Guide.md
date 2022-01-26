@@ -1,6 +1,6 @@
 ## 136 → 137
 
-- `WebGLRenderer` now creates the webgl context with an alpha channel regardless of the value of `alpha` passed in the constructor. However, the value of `alpha` is still used by the renderer when clearing the context first thing every frame.
+- `WebGLRenderer` now creates the WebGL context with an alpha channel regardless of the value of `alpha` passed in the constructor. However, the value of `alpha` is still used by the renderer when clearing the context first thing every frame.
 - `RGBFormat` has been removed. Please use `RGBAFormat` instead.
 - `RGBIntegerFormat` has been removed. Please use `RGBAIntegerFormat` instead.
 - `UnsignedShort565Type` has been removed. Please use `UnsignedShort5551Type` instead.
