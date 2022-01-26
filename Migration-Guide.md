@@ -12,7 +12,7 @@
 - `GLTFExporter` does not support `RGBFormat` anymore. Please use `RGBAFormat` instead.
 - The default texture format of `VideoTexture` is now `RGBAFormat` (instead of `RGBFormat`).
 - sRGB decode in GLSL has been removed. sRGB texture always have to use `RGBAFormat` + `UnsignedByteType` format now.
-- The import of `examples/jsm` files in web sites now requires the usage of import map to resolve the `three` bare import specifier.
+- The import of `examples/jsm` files in web sites now requires the usage of an import map to resolve the `three` bare import specifier.
 
 ## 135 → 136
 
