@@ -13,6 +13,7 @@
 - The default texture format of `VideoTexture` is now `RGBAFormat` (instead of `RGBFormat`).
 - sRGB decode in GLSL has been removed. sRGB texture always have to use `RGBAFormat` + `UnsignedByteType` format now.
 - The ES6 import of `three.js` and `examples/jsm` modules in web sites now requires the usage of an import map to resolve the `three` bare import specifier.
+- Using `OBJ/MTLLoader` now requires a sRGB workflow.
 
 ## 135 → 136
 
