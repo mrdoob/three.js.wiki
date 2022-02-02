@@ -1,3 +1,9 @@
+## 137 → 138
+
+- `ColladaLoader` and `PLYLoader` require a sRGB workflow now.
+- `OBJExporter`, `ColladaExporter` and `PLYExporter` now produce assets with sRGB encoded colors.
+- `VRMLoader` has been removed. Use [three-vrm](https://github.com/pixiv/three-vrm) instead.
+
 ## 136 → 137
 
 - `WebGLRenderer` now creates the WebGL context with an alpha channel regardless of the value of `alpha` passed in the constructor. However, the value of `alpha` is still used by the renderer when clearing the context first thing every frame.
@@ -14,7 +20,7 @@
 - sRGB decode in GLSL has been removed. sRGB texture always have to use `RGBAFormat` + `UnsignedByteType` format now.
 - The ES6 import of `three.js` and `examples/jsm` modules in web sites now requires the usage of an import map to resolve the `three` bare import specifier.
 - The ES6 import of `examples/jsm` and `examples/fonts` in certain bundlers like esbuild now requires an extension on filenames.
-- Using `OBJ/MTLLoader` now requires a sRGB workflow.
+- `OBJ/MTLLoader` requires a sRGB workflow now.
 
 ## 135 → 136
 
