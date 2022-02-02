@@ -1,6 +1,6 @@
 ## 137 → 138
 
-- `ColladaLoader` and `PLYLoader` require a sRGB workflow now.
+- `ColladaLoader`, `KMZLoader` and `PLYLoader` require a sRGB workflow now.
 - `OBJExporter`, `ColladaExporter` and `PLYExporter` now produce assets with sRGB encoded colors.
 - `VRMLoader` has been removed. Use [three-vrm](https://github.com/pixiv/three-vrm) instead.
 
