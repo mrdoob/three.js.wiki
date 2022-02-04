@@ -4,7 +4,7 @@
 - `ColladaLoader`, `KMZLoader` and `PLYLoader` require a sRGB workflow now.
 - `OBJExporter`, `ColladaExporter` and `PLYExporter` produce assets with sRGB encoded colors now.
 - `VRMLoader` has been removed. Use [three-vrm](https://github.com/pixiv/three-vrm) instead.
-- The second argument of `parser.loadTextureImage()` which can be used in the `GLTFLoader` plugin system has been changed from image source definition to image source index. 
+- The second argument of `parser.loadTextureImage()` which can be used by the `GLTFLoader` plugin system has been changed from image source definition to image source index. 
 
 ## 136 → 137
 
