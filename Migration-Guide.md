@@ -5,6 +5,7 @@
 - `OBJExporter`, `ColladaExporter` and `PLYExporter` produce assets with sRGB encoded colors now.
 - `VRMLoader` has been removed. Use [three-vrm](https://github.com/pixiv/three-vrm) instead.
 - The second argument of `GLTFLoader`'s `parser.loadTextureImage()` has been changed from image source definition to image source index. 
+- `MeshPhysicalMaterial.transmission` requires a WebGL 2 rendering context now.
 
 ## 136 → 137
 
