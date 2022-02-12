@@ -1,5 +1,6 @@
 ## 137 → 138
 
+- `WebGLMultisampleRenderTarget` has been removed. To use multisampling as before, use `WebGLRenderTarget` and set the new `samples` property to a value greater `0`.
 - The node material in `examples/jsm/nodes` has been removed. Use the new node material in `examples/jsm/renderers/nodes`.
 - `ColladaLoader`, `KMZLoader` and `PLYLoader` require a sRGB workflow now.
 - `OBJExporter`, `ColladaExporter` and `PLYExporter` produce assets with sRGB encoded colors now.
