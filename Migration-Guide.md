@@ -9,6 +9,7 @@
 - `Euler.toVector3()` has been removed. Use `Vector3.setFromEuler()` instead.
 - `DataTexture3D` has been renamed to `Data3DTexture`.
 - `DataTexture2DArray` has been renamed to `DataArrayTexture`.
+- `WebGLRenderTarget.setTexture()` has been removed.
 
 ## 136 → 137
 
