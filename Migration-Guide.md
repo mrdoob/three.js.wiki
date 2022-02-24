@@ -28,6 +28,7 @@
 - The ES6 import of `three.js` and `examples/jsm` modules in web sites now requires the usage of an import map to resolve the `three` bare import specifier.
 - The ES6 import of `examples/jsm` and `examples/fonts` in certain bundlers like esbuild now requires an extension on filenames.
 - `OBJ/MTLLoader` requires a sRGB workflow now.
+- Changing `Material.transparent` after its initial use requires setting `needsUpdate` to `true`.
 
 ## 135 → 136
 
