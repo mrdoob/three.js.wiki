@@ -1,3 +1,7 @@
+## 138 → 139
+
+- `CubeUVRefractionMapping` and `MeshStandardMaterial.refractionRatio` have been removed.
+
 ## 137 → 138
 
 - `WebGLMultisampleRenderTarget` has been removed. To use multisampling as before, use `WebGLRenderTarget` and set the new `samples` property to a value greater `0`.
