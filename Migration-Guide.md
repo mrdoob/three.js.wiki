@@ -1,6 +1,6 @@
 ## 138 → 139
 
-- `CubeUVRefractionMapping` and `MeshStandardMaterial.refractionRatio` have been removed.
+- `CubeUVRefractionMapping` and `MeshStandardMaterial.refractionRatio` have been removed. Use the transmission related properties of `MeshPhysicalMaterial` if you want to model refraction with a PBR material.
 
 ## 137 → 138
 
