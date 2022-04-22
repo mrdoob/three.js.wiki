@@ -1,3 +1,7 @@
+## 139 → 140
+
+- `SkinnedMesh` now requires floating point vertex textures.
+
 ## 138 → 139
 
 - `CubeUVRefractionMapping` and `MeshStandardMaterial.refractionRatio` have been removed. Use the transmission related properties of `MeshPhysicalMaterial` if you want to model refraction with a PBR material.
