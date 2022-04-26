@@ -1,6 +1,7 @@
 ## 139 → 140
 
-- `SkinnedMesh` now requires floating point vertex textures.
+- `SkinnedMesh` requires floating point vertex textures now.
+- The `fog` property has been moved from the abstract `Material` class to materials which actually support it.
 
 ## 138 → 139
 
