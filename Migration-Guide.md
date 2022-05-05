@@ -1,3 +1,7 @@
+## 140 → 141
+
+- The `embedImages` option of `GLTFExporter.parse()` has been removed. 
+
 ## 139 → 140
 
 - `SkinnedMesh` requires floating point vertex textures now.
