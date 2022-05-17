@@ -3,6 +3,7 @@
 - The `embedImages` option of `GLTFExporter.parse()` has been removed. 
 - Legacy code is going to be removed from the core after ten releases now. If you plan to upgrade `three.js` in an existing project, try to avoid too large upgrade steps. For example don't upgrade from `r70` to `r140` but do it in a more incremental fashion instead (`r70` -> `r80` -> `r90` etc.).
 - The parameter `selectionBox` has been removed from `SelectionHelper`'s constructor.
+- The methods `beforeStart_()` and `afterEnd_()` have been removed from `Interpolant`. Use `copySampleValue_()` instead.
 
 ## 139 → 140
 
