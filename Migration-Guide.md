@@ -4,6 +4,7 @@
 - Legacy code is going to be removed from the core after ten releases now. If you plan to upgrade `three.js` in an existing project, try to avoid too large upgrade steps. For example don't upgrade from `r70` to `r140` but do it in a more incremental fashion instead (`r70` -> `r80` -> `r90` etc.).
 - The parameter `selectionBox` has been removed from `SelectionHelper`'s constructor.
 - The default `type` of `DepthTexture` is now `UnsignedIntType`.
+- The `url` parameter of `PCDLoader.parse()` has been removed. The loader does not extract the file name from the URL anymore.
 
 ## 139 → 140
 
