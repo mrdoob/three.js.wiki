@@ -5,6 +5,7 @@
 - The parameter `selectionBox` has been removed from `SelectionHelper`'s constructor.
 - The default `type` of `DepthTexture` is now `UnsignedIntType`.
 - The `url` parameter of `PCDLoader.parse()` has been removed. The loader does not extract the file name from the URL anymore.
+- The deprecated `Geometry` class has been removed. 
 
 ## 139 → 140
 
