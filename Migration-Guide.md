@@ -1,6 +1,6 @@
 ## 141 → 142
 
-- When importing `DataUtils` from `src/extras/DataUtils.js`, the import is now `import * as DataUtils from '/src/extras/DataUtils.js';`.
+- When importing `DataUtils` from `src/extras/DataUtils.js` (instead of `three.module.js`), the import is now `import * as DataUtils from '/src/extras/DataUtils.js';`.
 
 ## 140 → 141
 
