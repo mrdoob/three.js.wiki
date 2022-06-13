@@ -1,3 +1,7 @@
+## 141 → 142
+
+- When importing `DataUtils` from `src/extras/DataUtils.js`, the import is now `import * as DataUtils from '/src/extras/DataUtils.js';`.
+
 ## 140 → 141
 
 - The `embedImages` option of `GLTFExporter.parse()` has been removed. 
