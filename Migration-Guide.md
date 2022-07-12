@@ -1,3 +1,7 @@
+## 142 → 143
+
+- When importing `AnimationUtils` from `src/animation/AnimationUtils.js` (instead of `three.module.js`), the import is now `import * as AnimationUtils from '/src/animation/AnimationUtils.js';`.
+
 ## 141 → 142
 
 - When importing `DataUtils` from `src/extras/DataUtils.js` (instead of `three.module.js`), the import is now `import * as DataUtils from '/src/extras/DataUtils.js';`.
