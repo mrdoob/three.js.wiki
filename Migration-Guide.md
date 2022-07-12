@@ -1,6 +1,7 @@
 ## 142 → 143
 
 - When importing `AnimationUtils` from `src/animation/AnimationUtils.js` (instead of `three.module.js`), the import is now `import * as AnimationUtils from '/src/animation/AnimationUtils.js';`.
+- `PCDLoader` now always uses white as the default material color.
 
 ## 141 → 142
 
