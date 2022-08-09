@@ -1,3 +1,7 @@
+## 143 → 144
+
+- `BufferGeometry.merge()` has been removed. Use `BufferGeometryUtils.mergeBufferGeometries()` instead.
+
 ## 142 → 143
 
 - When importing `AnimationUtils` from `src/animation/AnimationUtils.js` (instead of `three.module.js`), the import is now `import * as AnimationUtils from '/src/animation/AnimationUtils.js';`.
