@@ -1,6 +1,7 @@
 ## 143 → 144
 
 - `BufferGeometry.merge()` has been removed. Use `BufferGeometryUtils.mergeBufferGeometries()` instead.
+- `MeshLambertMaterial` now uses per-fragment shading.
 
 ## 142 → 143
 
