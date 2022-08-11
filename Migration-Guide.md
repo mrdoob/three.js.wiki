@@ -1,7 +1,7 @@
 ## 143 → 144
 
 - `BufferGeometry.merge()` has been removed. Use `BufferGeometryUtils.mergeBufferGeometries()` instead.
-- `MeshLambertMaterial` now uses per-fragment shading.
+- `MeshLambertMaterial` now uses per-fragment shading. Use the new `MeshGouraudMaterial` in `examples/jsm/materials` if you want to restore per-vertex shading.
 
 ## 142 → 143
 
