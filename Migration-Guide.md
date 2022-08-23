@@ -3,6 +3,7 @@
 - `BufferGeometry.merge()` has been removed. Use `BufferGeometryUtils.mergeBufferGeometries()` instead.
 - `MeshLambertMaterial` now uses per-fragment shading. Use the new `MeshGouraudMaterial` in `examples/jsm/materials` if you need per-vertex shading.
 - `BufferAttribute` getters and setters (`getX`, `setX`, etc) now respect the normalized flag and transform values to and from normalized values when reading and writing to the underlying array.
+- `Scene.autoUpdate` has been replaced with `Object3D.matrixWorldAutoUpdate`.
 
 ## 142 → 143
 
