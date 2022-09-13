@@ -1,3 +1,7 @@
+## 144 → 145
+
+- The `truncateDrawRange` option has been removed from `GLTFExporter.parse()`.
+
 ## 143 → 144
 
 - `BufferGeometry.merge()` has been removed. Use `BufferGeometryUtils.mergeBufferGeometries()` instead.
