@@ -1,6 +1,7 @@
 ## 144 → 145
 
 - The `truncateDrawRange` option has been removed from `GLTFExporter.parse()`.
+- `FlyControls` and `FirstPersonControls` have been moved to Pointer Events API.
 
 ## 143 → 144
 
