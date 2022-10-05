@@ -1,3 +1,8 @@
+## 145 → 146
+
+- The `resolution` constructor parameter of `BloomPass` has been removed.
+- The `width` and `height` settings of the `params` constructor parameter of `BokehPass` have been removed.
+
 ## 144 → 145
 
 - The `truncateDrawRange` option has been removed from `GLTFExporter.parse()`.
