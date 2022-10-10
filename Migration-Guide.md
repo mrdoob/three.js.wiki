@@ -2,7 +2,7 @@
 
 - The `resolution` constructor parameter of `BloomPass` has been removed.
 - The `width` and `height` settings of the `params` constructor parameter of `BokehPass` have been removed.
-- `BufferGeometryUtils.mergeBufferGeometries()` does not honor `userData` anymore.
+- `BufferGeometryUtils.mergeBufferGeometries()` does not honor `BufferGeometry.userData` anymore.
 
 ## 144 → 145
 
