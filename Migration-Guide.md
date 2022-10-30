@@ -1,3 +1,7 @@
+## 146 → 147
+
+- `PixelShader` has been removed. Use `postprocessing/RenderPixelatedPass` instead.
+
 ## 145 → 146
 
 - The `resolution` constructor parameter of `BloomPass` has been removed.
