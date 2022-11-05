@@ -1,6 +1,7 @@
 ## 146 → 147
 
 - `PixelShader` has been removed. Use `postprocessing/RenderPixelatedPass` instead.
+- `numConstructionSteps` and `constructionStep` of `LDrawLoader` have been renamed to `numBuildingSteps` and `buildingStep`.
 
 ## 145 → 146
 
