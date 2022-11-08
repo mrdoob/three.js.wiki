@@ -2,6 +2,7 @@
 
 - `PixelShader` has been removed. Use `postprocessing/RenderPixelatedPass` instead.
 - `numConstructionSteps` and `constructionStep` of `LDrawLoader` have been renamed to `numBuildingSteps` and `buildingStep`.
+- `BufferAttribute.onUploadCallback()` is now executed every time buffer data are transferred to the GPU.
 
 ## 145 → 146
 
