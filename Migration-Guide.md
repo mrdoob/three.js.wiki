@@ -1,6 +1,6 @@
 ## 146 → 147
 
-- The `decay` property of `PointLight` and `SpotLight` has now a physically correct default value (`2`). If you want to restore the previous behavior, set the value back to `1`.
+- The `decay` property of `PointLight` and `SpotLight` has now a physically correct default value (`2`). This change will affect all scene that use point and spot lights with no defined `decay`. Set the property back to `1` if you want to restore the previous behavior.
 - `PixelShader` has been removed. Use `postprocessing/RenderPixelatedPass` instead.
 - `numConstructionSteps` and `constructionStep` of `LDrawLoader` have been renamed to `numBuildingSteps` and `buildingStep`.
 - `BufferAttribute.onUploadCallback()` is now executed every time buffer data are transferred to the GPU.
