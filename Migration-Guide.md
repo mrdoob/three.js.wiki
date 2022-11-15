@@ -2,6 +2,7 @@
 
 - The `decay` property of `PointLight` and `SpotLight` has now a physically correct default value (`2`). This change will affect all scenes using point and spot lights with no defined `decay`. Set the property back to `1` if you want to restore the previous behavior.
 - `BufferAttribute.onUploadCallback()` is now executed every time buffer data are transferred to the GPU.
+- Support for the `KHR_materials_pbrSpecularGlossiness` extensions has been removed from `GLTFLoader` and `GLTFExporter`.
 - `PixelShader` has been removed. Use `postprocessing/RenderPixelatedPass` instead.
 - `numConstructionSteps` and `constructionStep` of `LDrawLoader` have been renamed to `numBuildingSteps` and `buildingStep`.
 
