@@ -1,6 +1,7 @@
 ## 147 → 148
 
 - The `examples/js` directory has been removed. Addons like `GLTFLoader` or `OrbitControls` are now only available as ES6 modules in the `examples/jsm` directory. Certain library files from `examples/js/libs` are moved to `examples/jsm/libs`. Users of ammo.js, Draco and Basis have to update their import paths (e.g. from `/examples/js/libs/draco/` to `/examples/jsm/libs/draco/`). Also check out the [Installation](https://threejs.org/docs/index.html#manual/en/introduction/Installation) guide in the documentation if you are using ES6 modules for the first time.
+- The default `radial` values of `CircleGeometry`, `RingGeometry`, `CylinderGeometry`, `ConeGeometry` and `TorusGeometry` have been increased.
 
 ## 146 → 147
 
