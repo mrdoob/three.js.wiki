@@ -8,7 +8,6 @@
 [[Mr.doob's Code Style™]]
 [[An introduction to using Git]]
 [[Dev Branch Examples]]
-[[How to use OpenGL or ANGLE rendering on Windows]]
 [[Editor Manual]]
 
 *Three.js JSON format schema*
