@@ -3,7 +3,6 @@
   * [Owners](./Owners)
   * [An introduction to using Git](./An-introduction-to-using-Git)
   * [Dev Branch Examples](./Dev-Branch-Examples)
-  * [How to use OpenGL or ANGLE rendering on Windows](./How-to-use-OpenGL-or-ANGLE-rendering-on-Windows)
   * [JSON Geometry format 4](./JSON-Geometry-format-4)
   * [JSON Texture format 4](./JSON-Texture-format-4)
   * [JSON Material format 4](./JSON-Material-format-4)
