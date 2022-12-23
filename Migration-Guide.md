@@ -2,6 +2,9 @@
 
 - `Euler.DefaultOrder` has been renamed to `Euler.DEFAULT_ORDER`.
 - `Euler.RotationOrders` has been removed.
+- `Object3D.DefaultUp` has been renamed to `Object3D.DEFAULT_UP`.
+- `Object3D.DefaultMatrixAutoUpdate` has been renamed to `Object3D.DEFAULT_MATRIXAUTOUPDATE`.
+- `Object3D.DefaultMatrixWorldAutoUpdate` has been renamed to `Object3D.DEFAULT_MATRIXWORLDAUTOUPDATE`.
 
 ## 147 → 148
 
