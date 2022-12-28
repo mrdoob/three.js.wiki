@@ -5,6 +5,7 @@
 - `Object3D.DefaultUp` has been renamed to `Object3D.DEFAULT_UP`.
 - `Object3D.DefaultMatrixAutoUpdate` has been renamed to `Object3D.DEFAULT_MATRIXAUTOUPDATE`.
 - `Object3D.DefaultMatrixWorldAutoUpdate` has been renamed to `Object3D.DEFAULT_MATRIXWORLDAUTOUPDATE`.
+- `ViewHelper.controls` has been removed. Use the new `center` property to define the helper's center.
 
 ## 147 → 148
 
