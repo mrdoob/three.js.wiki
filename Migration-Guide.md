@@ -3,8 +3,8 @@
 - `Euler.DefaultOrder` has been renamed to `Euler.DEFAULT_ORDER`.
 - `Euler.RotationOrders` has been removed.
 - `Object3D.DefaultUp` has been renamed to `Object3D.DEFAULT_UP`.
-- `Object3D.DefaultMatrixAutoUpdate` has been renamed to `Object3D.DEFAULT_MATRIXAUTOUPDATE`.
-- `Object3D.DefaultMatrixWorldAutoUpdate` has been renamed to `Object3D.DEFAULT_MATRIXWORLDAUTOUPDATE`.
+- `Object3D.DefaultMatrixAutoUpdate` has been renamed to `Object3D.DEFAULT_MATRIX_AUTO_UPDATE`.
+- `Object3D.DefaultMatrixWorldAutoUpdate` has been renamed to `Object3D.DEFAULT_MATRIX_WORLD_AUTO_UPDATE`.
 - `ViewHelper.controls` has been removed. Use the new `center` property to define the helper's center.
 
 ## 147 → 148
