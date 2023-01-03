@@ -23,7 +23,7 @@ Naming should be as descriptive as possible. The only exception is the indexing 
 - functionNamesLikeThis
 - ClassNamesLikeThis
 - methodNamesLikeThis
-- CONSTANTS_LIKE_THIS
+- ConstantsLikeThis or CONSTANTS_LIKE_THIS (depending on use case)
 
 Private properties and methods of objects begin with an underscore _.
 
