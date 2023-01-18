@@ -26,7 +26,7 @@
 - The `resolution` constructor parameter of `BloomPass` has been removed.
 - The `width` and `height` settings of the `params` constructor parameter of `BokehPass` have been removed.
 - `BufferGeometryUtils.mergeBufferGeometries()` does not honor `BufferGeometry.userData` anymore.
-- The `cube` shader in `ShaderLib` has different uniforms now. `envMap` is now `tCube`, `flipEnvMap` is now `tFlip` all other uniforms except of `opacity` have been removed.
+- The `cube` shader in `ShaderLib` has different uniforms now. `envMap` is now `tCube`, `flipEnvMap` is now `tFlip` and all other uniforms except of `opacity` have been removed.
 
 ## 144 → 145
 
