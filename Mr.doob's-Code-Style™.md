@@ -10,6 +10,7 @@ This style guide is also available as an [eslint plugin on NPM](https://www.npmj
 
 ## General Provisions
 
+- ECMASCript 2018
 - Code should be in UTF-8.
 - A new line should be  LF.
 - Indentation should be tabs. 
