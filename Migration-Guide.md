@@ -6,6 +6,7 @@
 - `Object3D.DefaultMatrixAutoUpdate` has been renamed to `Object3D.DEFAULT_MATRIX_AUTO_UPDATE`.
 - `Object3D.DefaultMatrixWorldAutoUpdate` has been renamed to `Object3D.DEFAULT_MATRIX_WORLD_AUTO_UPDATE`.
 - `ViewHelper.controls` has been removed. Use the new `center` property to define the helper's center.
+- `THREE.TwoPassDoubleSide` has been removed. Double-sided, transparent materials are now rendered with two draw calls by default now. This behavior can be disabled by setting the new `Material.forceSinglePass` to `true`.
 
 ## 147 → 148
 
