@@ -1,3 +1,7 @@
+## 149 → 150
+
+- `BasisTextureLoader` has been removed. Use `KTXLoader` instead.
+
 ## 148 → 149
 
 - `Euler.DefaultOrder` has been renamed to `Euler.DEFAULT_ORDER`.
