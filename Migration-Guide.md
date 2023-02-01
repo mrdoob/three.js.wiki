@@ -1,6 +1,6 @@
 ## 149 → 150
 
-- `BasisTextureLoader` has been removed. Use `KTXLoader` instead.
+- `BasisTextureLoader` has been removed. Use Basis Universal compression in KTX2 (.ktx2) files with `KTX2Loader` instead.
 
 ## 148 → 149
 
