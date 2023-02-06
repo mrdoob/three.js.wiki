@@ -1,5 +1,6 @@
 ## 149 → 150
 
+- The UMD build files `three.js` and `three.min.js` have been removed. Alternative ESM workflows are explained in the [installation guide](https://threejs.org/docs/index.html#manual/en/introduction/Installation).
 - `BasisTextureLoader` has been removed. Use Basis Universal compression in KTX2 (.ktx2) files with `KTX2Loader` instead.
 
 ## 148 → 149
