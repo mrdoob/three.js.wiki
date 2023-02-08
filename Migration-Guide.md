@@ -1,6 +1,6 @@
 ## 149 → 150
 
-- The UMD build files `three.js` and `three.min.js` have been removed. Alternative ESM workflows are explained in the [installation guide](https://threejs.org/docs/index.html#manual/en/introduction/Installation).
+- The build files `build/three.js` and `build/three.min.js` are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation
 - `BasisTextureLoader` has been removed. Use Basis Universal compression in KTX2 (.ktx2) files with `KTX2Loader` instead.
 - `ColorManagement.legacyMode=false` is now `ColorManagement.enabled=true`.
 
