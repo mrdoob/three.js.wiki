@@ -1,3 +1,7 @@
+## 150 → 151
+
+- `Float16BufferAttribute` now automatically converts values to and from half float in its setters/getters.
+
 ## 149 → 150
 
 - The build files `build/three.js` and `build/three.min.js` are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation
