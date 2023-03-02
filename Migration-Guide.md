@@ -1,6 +1,7 @@
 ## 150 → 151
 
 - `Float16BufferAttribute` now automatically converts values to and from half float in its setters/getters.
+- `SkinnedMesh.boneTransform()` has been renamed to `applyBoneTransform()`.
 
 ## 149 → 150
 
