@@ -2,6 +2,7 @@
 
 - `Float16BufferAttribute` now automatically converts values to and from half float in its setters/getters.
 - `SkinnedMesh.boneTransform()` has been renamed to `applyBoneTransform()`.
+- `InstancedMesh.frustumCulled` is now `true` by default since `InstancedMesh` supports bounding volume computations now. If you update the transformation of your instances, make sure to call `computeBoundingSphere()` once to recompute the bounding sphere which required for correct view frustum culling. 
 
 ## 149 → 150
 
