@@ -4,6 +4,7 @@
 - `SkinnedMesh.boneTransform()` has been renamed to `applyBoneTransform()`.
 - `InstancedMesh.frustumCulled` is now `true` by default since `InstancedMesh` supports bounding volume computations now. If you update the transformation of your instances, make sure to call `computeBoundingSphere()` once to recompute the bounding sphere which required for correct view frustum culling. 
 - `MapControls` is now located in its own module file `three/addons/controls/MapControls.js`.
+- Tween.js is now imported via `import TWEEN from 'three/addons/libs/tween.module.js';`.
 
 ## 149 → 150
 
