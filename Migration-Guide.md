@@ -5,6 +5,7 @@
 - `InstancedMesh.frustumCulled` is now `true` by default, since `InstancedMesh` now supports bounding volume computations. If you update the transformation of your instances, be sure to call `computeBoundingSphere()` to recompute the bounding sphere, which is required for correct view frustum culling and ray casting. 
 - `MapControls` is now located in its own module file `three/addons/controls/MapControls.js`.
 - Tween.js is now imported via `import TWEEN from 'three/addons/libs/tween.module.js';`.
+- `Triangle.getUV()` has been renamed to `Triangle.getInterpolation()`.
 
 ## 149 → 150
 
