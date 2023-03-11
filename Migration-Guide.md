@@ -7,6 +7,8 @@
 - Tween.js is now imported via `import TWEEN from 'three/addons/libs/tween.module.js';`.
 - `Triangle.getUV()` has been renamed to `Triangle.getInterpolation()`.
 - `GroundProjectedEnv` has been renamed to `GroundProjectedSkybox`.
+- `BufferGeometryUtils.mergeBufferAttributes()` has been renamed to `BufferGeometryUtils.mergeAttributes()`.
+- `BufferGeometryUtils.mergeBufferGeometries()` has been renamed to `BufferGeometryUtils.mergeGeometries()`.
 
 ## 149 → 150
 
