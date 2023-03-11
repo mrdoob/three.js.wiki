@@ -6,6 +6,7 @@
 - `MapControls` is now located in its own module file `three/addons/controls/MapControls.js`.
 - Tween.js is now imported via `import TWEEN from 'three/addons/libs/tween.module.js';`.
 - `Triangle.getUV()` has been renamed to `Triangle.getInterpolation()`.
+- `GroundProjectedEnv` has been renamed to `GroundProjectedSkybox`.
 
 ## 149 → 150
 
