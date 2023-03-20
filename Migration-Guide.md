@@ -9,7 +9,7 @@
 - `GroundProjectedEnv` has been renamed to `GroundProjectedSkybox`.
 - `BufferGeometryUtils.mergeBufferAttributes()` has been renamed to `BufferGeometryUtils.mergeAttributes()`.
 - `BufferGeometryUtils.mergeBufferGeometries()` has been renamed to `BufferGeometryUtils.mergeGeometries()`.
-- The editor uses now the physically correct lighting mode.
+- The editor uses now the physically correct lighting mode (`renderer.useLegacyLights=false`).
 
 ## 149 → 150
 
