@@ -11,6 +11,7 @@
 - `BufferGeometryUtils.mergeBufferGeometries()` has been renamed to `BufferGeometryUtils.mergeGeometries()`.
 - The editor uses now the physically correct lighting mode (`WebGLRenderer.useLegacyLights=false`).
 - `Points` supports texture coordinates now. When a `uv` attribute is present in the geometry, the shader will use it to sample the color or alpha value from `map` or `alphaMap` for a single point. Without a `uv` attribute, point clouds are rendered as before. 
+- `ShaderMaterial.forceSinglePass` is now `true` by default.
 
 ## 149 → 150
 
