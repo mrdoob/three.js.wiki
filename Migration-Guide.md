@@ -13,6 +13,7 @@
 - `Points` now supports texture coordinates. When a `uv` attribute is present in the geometry, the shader will use it to sample the color or alpha value from `map` or `alphaMap` for a single point. Without a `uv` attribute, point clouds are rendered as before. 
 - `ShaderMaterial.forceSinglePass` is now `true` by default.
 - `aoMap` and `lightMap` no longer use `uv2`. Set `material.lightMap.channel` to `0` for `uv` and `1` for `uv2`.
+- The `uv2_*` shader chunks have been removed.
 
 ## 149 → 150
 
