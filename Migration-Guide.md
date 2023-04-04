@@ -1,6 +1,8 @@
 ## 151 → 152
 
 - `WebGLRenderer.outputEncoding` has been renamed to `WebGLRenderer.outputColorSpace`.
+- `THREE.sRGBEncoding` is now `THREE.SRGBColorSpace`.
+- `THREE.LinearEncoding` is now `THREE.LinearSRGBColorSpace`.
 
 ## 150 → 151
 
