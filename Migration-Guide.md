@@ -1,3 +1,7 @@
+## 151 → 152
+
+- `WebGLRenderer.outputEncoding` has been renamed to `WebGLRenderer.outputColorSpace`.
+
 ## 150 → 151
 
 - `Float16BufferAttribute` now automatically converts values to and from half float in its setters/getters.
