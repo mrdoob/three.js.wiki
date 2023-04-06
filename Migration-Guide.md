@@ -2,6 +2,7 @@
 
 - `WebGLRenderer.outputEncoding` has been replaced with `WebGLRenderer.outputColorSpace`.
 - `Texture.encoding` has been replaced with `Texture.colorSpace`.
+- The default value of `Texture.colorSpace` is `THREE.NoColorSpace`.
 - `THREE.sRGBEncoding` is now `THREE.SRGBColorSpace`.
 - `THREE.LinearEncoding` is now `THREE.LinearSRGBColorSpace`.
 
