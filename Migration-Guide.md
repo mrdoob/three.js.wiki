@@ -4,7 +4,6 @@
 - `Texture.encoding` has been replaced with `Texture.colorSpace` with `THREE.NoColorSpace` as the default value.
 - `THREE.sRGBEncoding` is now `THREE.SRGBColorSpace`.
 - `THREE.LinearEncoding` is now `THREE.LinearSRGBColorSpace`.
-- The default value of `WebGPURenderer.outputColorSpace` is now `THREE. SRGBColorSpace `.
 
 ## 150 → 151
 
