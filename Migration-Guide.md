@@ -1,6 +1,6 @@
 ## 151 → 152
 
-- `WebGLRenderer.outputEncoding` has been replaced with `WebGLRenderer.outputColorSpace` with `THREE.SRGBColorSpace ` as the default value.
+- `WebGLRenderer.outputEncoding` has been replaced with `WebGLRenderer.outputColorSpace` with `THREE.SRGBColorSpace` as the default value.
 - `Texture.encoding` has been replaced with `Texture.colorSpace` with `THREE.NoColorSpace` as the default value.
 - `THREE.sRGBEncoding` is now `THREE.SRGBColorSpace`.
 - `THREE.LinearEncoding` is now `THREE.LinearSRGBColorSpace`.
