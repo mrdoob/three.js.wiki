@@ -4,6 +4,7 @@
 - `Texture.encoding` has been replaced with `Texture.colorSpace` with `THREE.NoColorSpace` as the default value.
 - `THREE.sRGBEncoding` is now `THREE.SRGBColorSpace`.
 - `THREE.LinearEncoding` is now `THREE.LinearSRGBColorSpace`.
+- `THREE.ColorManagement.enabled` is now `true` by default.
 
 ## 150 → 151
 
