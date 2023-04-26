@@ -6,6 +6,8 @@
 - `THREE.LinearEncoding` is now `THREE.LinearSRGBColorSpace`.
 - `THREE.ColorManagement.enabled` is now `true` by default.
 
+_For more information, please see the [Updates to Color Management in three.js r152](https://discourse.threejs.org/t/updates-to-color-management-in-three-js-r152/50791) guide._
+
 ## 150 → 151
 
 - `Float16BufferAttribute` now automatically converts values to and from half float in its setters/getters.
