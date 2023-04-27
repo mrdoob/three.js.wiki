@@ -1,5 +1,6 @@
 ## 151 → 152
 
+- The naming convention of texture coordinates has been changed. `uv`, `uv2`, `uv3` and `uv4` are now `uv`, `uv1`, `uv2` and `uv3`.
 - `WebGLRenderer.outputEncoding` has been replaced with `WebGLRenderer.outputColorSpace` with `THREE.SRGBColorSpace` as the default value.
 - `Texture.encoding` has been replaced with `Texture.colorSpace` with `THREE.NoColorSpace` as the default value.
 - `THREE.sRGBEncoding` is now `THREE.SRGBColorSpace`.
