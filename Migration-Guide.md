@@ -1,3 +1,7 @@
+## 152 → 153
+
+- WebGL 1 support in `WebGLRenderer` is now deprecated and will be removed in r163.
+
 ## 151 → 152
 
 - The naming convention of `uv` buffer attributes has been changed. `uv`, `uv2`, `uv3` and `uv4` are now `uv`, `uv1`, `uv2` and `uv3`.
