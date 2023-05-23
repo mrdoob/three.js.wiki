@@ -11,6 +11,7 @@
 - `THREE.sRGBEncoding` is now `THREE.SRGBColorSpace`.
 - `THREE.LinearEncoding` is now `THREE.LinearSRGBColorSpace`.
 - `THREE.ColorManagement.enabled` is now `true` by default.
+- It's now necessary to define the `renderOrder` property for loaded shapes via `SVGLoader`.
 
 _For more information, please see the [Updates to Color Management in three.js r152](https://discourse.threejs.org/t/updates-to-color-management-in-three-js-r152/50791) guide._
 
