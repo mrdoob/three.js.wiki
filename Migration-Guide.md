@@ -2,9 +2,9 @@
 
 - WebGL 1 support in `WebGLRenderer` is now deprecated and will be removed in r163.
 - The default render target texture type in context of post-processing (`EffectComposer`) is now `THREE.HalfFloatType`.
-- `PRWMLoader` has been removed.
+- `AdaptiveToneMappingPass` has been removed. Consider to use the new `OutputPass` for tone mapping and color space conversion.
 - `ColladaExporter` has been removed.
-- `AdaptiveToneMappingPass` has been removed.
+- `PRWMLoader` has been removed.
 
 ## 151 → 152
 
