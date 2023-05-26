@@ -5,6 +5,7 @@
 - `AdaptiveToneMappingPass` has been removed. Consider to use the new `OutputPass` for tone mapping and color space conversion.
 - `ColladaExporter` has been removed.
 - `PRWMLoader` has been removed.
+- `LightningStrike` and `LightningStorm` have been removed.
 
 ## 151 → 152
 
