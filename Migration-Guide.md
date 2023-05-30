@@ -6,6 +6,7 @@
 - `ColladaExporter` has been removed.
 - `PRWMLoader` has been removed.
 - `LightningStrike` and `LightningStorm` have been removed.
+- `CubeTextureLoader` now loads cube textures in sRGB color space by default.
 
 ## 151 → 152
 
