@@ -1,3 +1,7 @@
+## 153 154
+
+- The shader chunk `encodings_fragment` has been renamed to `colorspace_fragment`.
+
 ## 152 → 153
 
 - WebGL 1 support in `WebGLRenderer` is now deprecated and will be removed in r163.
