@@ -1,6 +1,7 @@
 ## 153 → 154
 
 - The shader chunk `encodings_fragment` has been renamed to `colorspace_fragment`.
+- The shader chunk `output_fragment` has been renamed to `opaque_fragment`.
 
 ## 152 → 153
 
