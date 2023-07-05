@@ -1,6 +1,7 @@
 ## 154 → 155
 
 - The inline tone mapping controlled via `WebGLRenderer.toneMapping` only works when rendering to screen now (similar to `WebGLRenderer.outputColorSpace`). In context of post processing, use `OutputPass` to apply tone mapping and color space conversion.
+- The constructor of `OutputPass` has no parameters anymore. Color space and tone mapping settings are now extracted from the renderer.
 
 ## 153 → 154
 
