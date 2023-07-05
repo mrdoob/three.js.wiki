@@ -1,3 +1,7 @@
+## 154 → 155
+
+- The inline tone mapping controlled via `WebGLRenderer.toneMapping` only works when rendering to screen now (similar to `WebGLRenderer.outputColorSpace`). In context of post processing, use `OutputPass` to apply tone mapping and color space conversion.
+
 ## 153 → 154
 
 - The shader chunk `encodings_fragment` has been renamed to `colorspace_fragment`.
