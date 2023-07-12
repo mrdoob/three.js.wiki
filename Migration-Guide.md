@@ -1,6 +1,6 @@
 ## 154 → 155
 
-- `WebGLRenderer.useLegacyLights` is now set to `false` by default and deprecated. Please read the following topic in the three.js forum for more information: [Updates to lighting in three.js r155](https://discourse.threejs.org/t/updates-to-lighting-in-three-js-r155/53733)
+- `WebGLRenderer.useLegacyLights` is now set to `false` by default and deprecated. Please read the following topic at the three.js forum for more information: [Updates to lighting in three.js r155](https://discourse.threejs.org/t/updates-to-lighting-in-three-js-r155/53733)
 - The inline tone mapping controlled via `WebGLRenderer.toneMapping` only works when rendering to screen now (similar to `WebGLRenderer.outputColorSpace`). In context of post processing, use `OutputPass` to apply tone mapping and color space conversion.
 - The constructor of `OutputPass` has no parameters anymore. Color space and tone mapping settings are now extracted from the renderer.
 
