@@ -90,6 +90,7 @@ _For more information, please see the [Updates to Color Management in three.js r
 
 - The `truncateDrawRange` option has been removed from `GLTFExporter.parse()`.
 - `FlyControls` and `FirstPersonControls` have been moved to Pointer Events API.
+- The `BufferGeometry` alias for geometry generators has been deprecated. Use e.g. `BoxGeometry` instead of `BoxBufferGeometry`.
 
 ## 143 → 144
 
