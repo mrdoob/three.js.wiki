@@ -1,3 +1,7 @@
+## 155 → 156
+
+- The constructor of `FilmPass` has changed. `scanlinesIntensity` and `scanlinesCount` are not supported anymore.
+
 ## 154 → 155
 
 - `WebGLRenderer.useLegacyLights` is now set to `false` by default and deprecated. Please read the following topic at the three.js forum for more information: [Updates to lighting in three.js r155](https://discourse.threejs.org/t/updates-to-lighting-in-three-js-r155/53733)
