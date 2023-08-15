@@ -1,6 +1,6 @@
 ## 155 → 156
 
-- The constructor of `FilmPass` has changed. `scanlinesIntensity` and `scanlinesCount` are not supported anymore.
+- The constructor of `FilmPass` has been changed. `scanlinesIntensity` and `scanlinesCount` are not supported anymore.
 
 ## 154 → 155
 
