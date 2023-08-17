@@ -1,6 +1,7 @@
 ## 155 → 156
 
 - The constructor of `FilmPass` has been changed. `scanlinesIntensity` and `scanlinesCount` are not supported anymore.
+- `SSAOPass` requires now the usage of a prior `RenderPass`.
 
 ## 154 → 155
 
