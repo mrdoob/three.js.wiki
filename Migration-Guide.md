@@ -1,6 +1,7 @@
 ## 155 → 156
 
-- The constructor of `FilmPass` has been changed. `scanlinesIntensity` and `scanlinesCount` are not supported anymore.
+- The constructor of `FilmPass` has been changed. The parameters `scanlinesIntensity` and `scanlinesCount` have been removed.
+- The constructor of `SAOPass` has been changed. The parameters `useDepthTexture` and `useNormals` have been removed.
 - `SSAOPass` requires now the usage of a prior `RenderPass`.
 
 ## 154 → 155
