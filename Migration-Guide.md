@@ -146,6 +146,7 @@ _For more information, please see the [Updates to Color Management in three.js r
 - `DataTexture3D` has been renamed to `Data3DTexture`.
 - `DataTexture2DArray` has been renamed to `DataArrayTexture`.
 - `WebGLRenderTarget.setTexture()` has been removed.
+- The import of `CurveExtras` has been changed. It is now `import * as Curves from ...` instead of `import { Curves } from ...`.
 
 ## 136 → 137
 
