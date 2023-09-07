@@ -1,3 +1,7 @@
+## 156 → 157
+
+- `AmbientLightProbe` and `HemisphereLightProbe` have been removed. Use `AmbientLight` or `HemisphereLight`, instead
+
 ## 155 → 156
 
 - The constructor of `FilmPass` has been changed. The parameters `scanlinesIntensity` and `scanlinesCount` have been removed.
