@@ -2,6 +2,7 @@
 
 - `AmbientLightProbe` and `HemisphereLightProbe` have been removed. Use `AmbientLight` or `HemisphereLight`, instead.
 - The GLSL struct `GeometricContext` has been removed from the GLSL code base to make materials more compatible with Adreno mobile GPUs. When you patch shaders via `onBeforeCompile()` or reuse shader chunks with custom materials, you potentially have to remove references to `GeometricContext` similar to https://github.com/mrdoob/three.js/pull/26805.
+- `AnimationUtils.arraySlice()` has been removed. Internal code uses the native `TypedArray.slice()` method instead.
 
 ## 155 → 156
 
