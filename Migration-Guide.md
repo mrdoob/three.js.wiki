@@ -424,10 +424,10 @@ _For more information, please see the [Updates to Color Management in three.js r
 ## r108 → r109
 
 - `Loader.Handler` has been removed. Use `LoadingManager`'s `.addHandler()`, `.removeHandler()` and `.getHandler()` instead.
-- `BabylonLoader` has been removed. Please use `glTF` instead.
-- `PlayCanvasLoader` has been removed. Please use `glTF` instead.
-- `AWDLoader` has been removed. Please use `glTF` instead.
-- `SEA3DLoader` has been removed. Please use `glTF` instead.
+- `BabylonLoader` has been removed.
+- `PlayCanvasLoader` has been removed.
+- `AWDLoader` has been removed.
+- `SEA3DLoader` has been removed.
 - `EditorControls` is now located in `editor/js`.
 - `OrthographicTrackballControls` has been removed. `TrackballControls` now supports orthographic cameras.
 - `BufferAttribute.setArray()` has been removed.
