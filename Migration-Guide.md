@@ -1,3 +1,7 @@
+## 157 → 158
+
+- The material property `bumpScale` is now invariant to the scale of texture coordinates. That means bump maps look now the same regardless of the texture UV scale in world space. If you are using bump mapping, you likely have to update the `bumpScale` value to achieve a similar look like before. More details in https://github.com/mrdoob/three.js/pull/26899.
+
 ## 156 → 157
 
 - `AmbientLightProbe` and `HemisphereLightProbe` have been removed. Use `AmbientLight` or `HemisphereLight`, instead.
