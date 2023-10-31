@@ -1,3 +1,7 @@
+## r158 r159
+
+- `BatchedMesh.applyGeometry()` has been replaced with `addGeometry()`.
+
 ## 157 → 158
 
 - `Quaternion`s are now expected to be normalized.
