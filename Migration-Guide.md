@@ -1,4 +1,4 @@
-## r158 r159
+## r158 → r159
 
 - `BatchedMesh.applyGeometry()` has been replaced with `addGeometry()`.
 
