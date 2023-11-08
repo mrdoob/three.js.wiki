@@ -1,7 +1,7 @@
 ## r158 → r159
 
 - `BatchedMesh.applyGeometry()` has been replaced with `addGeometry()`.
-- `BufferAttribute.updateRange` and `InterleavedBuffer.updateRange` have been replaced with `updateRanges`. You can manage multiple update ranges per buffer attribute via the new methods `addUpdateRange()` and `clearUpdateRanges()`.
+- `BufferAttribute.updateRange` and `InterleavedBuffer.updateRange` have been replaced with `updateRanges`. You can manage multiple update ranges with the new methods `addUpdateRange()` and `clearUpdateRanges()`.
 
 ## 157 → 158
 
