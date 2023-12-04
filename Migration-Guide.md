@@ -2,6 +2,7 @@
 
 - `BatchedMesh.applyGeometry()` has been replaced with `addGeometry()`.
 - `BufferAttribute.updateRange` and `InterleavedBuffer.updateRange` have been replaced with `updateRanges`. You can manage multiple update ranges with the new methods `addUpdateRange()` and `clearUpdateRanges()`.
+- 'SkinnedMesh` is not supported with WebGL 1 anymore.
 
 ## 157 → 158
 
