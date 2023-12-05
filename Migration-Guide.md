@@ -1,3 +1,7 @@
+## r159 → r160
+
+- `HBAOPass` has been replaced with `GTAOPass`.
+
 ## r158 → r159
 
 - `BatchedMesh.applyGeometry()` has been replaced with `addGeometry()`.
