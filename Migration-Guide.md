@@ -1,8 +1,8 @@
 ## r159 → r160
 
 - `HBAOPass` has been replaced with `GTAOPass`.
-- `Triangle.getBarycoord()` now returns `null` if triangle is degenerated. The `target` parameter is set to a 0 vector.
-- `Triangle.getInterpolation()` now returns `null` if triangle is degenerated. The `target` parameter is set to a 0 vector.
+- `Triangle.getBarycoord()` now returns `null` if the triangle is degenerated. The `target` parameter is set to a 0 vector.
+- `Triangle.getInterpolation()` now returns `null` if the triangle is degenerated. The `target` parameter is set to a 0 vector.
 
 ## r158 → r159
 
