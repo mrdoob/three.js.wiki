@@ -1,3 +1,7 @@
+## r160 → r161
+
+- `GroundProjectedSkybox` has been replaced with `GroundedSkybox`.
+
 ## r159 → r160
 
 - `HBAOPass` has been replaced with `GTAOPass`.
