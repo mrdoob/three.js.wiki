@@ -1,6 +1,7 @@
 ## r160 → r161
 
 - The build files `build/three.js` and `build/three.min.js` have been removed. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation
+- `WebGLRenderer` now specifies precision for all GLSL sampler types.
 - `GroundProjectedSkybox` has been replaced with `GroundedSkybox`.
 
 ## r159 → r160
