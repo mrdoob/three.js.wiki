@@ -3,6 +3,7 @@
 - The build files `build/three.js` and `build/three.min.js` have been removed. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation
 - `WebGLRenderer` now specifies precision qualifiers for all GLSL sampler types.
 - `GroundProjectedSkybox` has been replaced with `GroundedSkybox`.
+- When using equirectangular environment maps, `WebGLRenderer` automatically converts to the cube map format now with a larger texture size now. This avoids undersampling resulting in blurry output but it requires more memory. If you encounter performance issues, decrease the resolution of your equirectangular environment map.
 
 ## r159 → r160
 
