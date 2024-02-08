@@ -1,5 +1,6 @@
 ## r161 → r162
 
+- `WebGLMultipleRenderTargets` has been removed. Use the new `count` property of existing render target classes for MRT usage.
 - Hand-Tracking is not requested as an optional feature by default anymore. You have to do this manually on app level now like demonstrated in the related [examples](https://threejs.org/examples/?q=handinput).
 
 ## r160 → r161
