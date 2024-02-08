@@ -1,3 +1,7 @@
+## r161 → r162
+
+- Hand-Tracking is not requested as an optional feature by default anymore. You have to do this manually on app level now like demonstrated in the related [examples](https://threejs.org/examples/?q=handinput).
+
 ## r160 → r161
 
 - The build files `build/three.js` and `build/three.min.js` have been removed. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation
