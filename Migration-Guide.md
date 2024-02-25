@@ -2,7 +2,7 @@
 
 - `WebGLMultipleRenderTargets` has been removed. Use the new `count` property of existing render target classes for MRT usage.
 - Hand-Tracking is not requested as an optional feature by default anymore. You have to do this manually on app level now like demonstrated in the related [examples](https://threejs.org/examples/?q=handinput).
-- The API of `InteractiveGroup` has been changed. You have to use the new methods `listenToXRControllerEvents()` and `listenToPointerEvents()` to register event listeners.
+- The API of `InteractiveGroup` has been changed. You have to use the new methods `listenToXRControllerEvents()` and `listenToPointerEvents()` to register the internal event listeners.
 
 ## r160 → r161
 
