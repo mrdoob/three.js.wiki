@@ -1,3 +1,7 @@
+## 162 → r163
+
+- `WebGLRenderer` does not support WebGL 1 anymore.
+
 ## r161 → r162
 
 - `WebGLMultipleRenderTargets` has been removed. Use the new `count` property of existing render target classes for MRT usage.
