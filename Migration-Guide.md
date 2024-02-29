@@ -1,6 +1,6 @@
 ## 162 → r163
 
-- `WebGLRenderer` does not support WebGL 1 anymore. You have to migrate to WebGL 2 or keep using `r162`.
+- `WebGLRenderer` does not support WebGL 1 anymore. You have to migrate your application to WebGL 2 in order to update to newer versions of `three.js`.
 
 ## r161 → r162
 
