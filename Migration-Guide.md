@@ -8,7 +8,7 @@
 - `WebGLMultipleRenderTargets` has been removed. Use the new `count` property of the render target classes for MRT usage.
 - Hand-Tracking is not requested as an optional feature by default anymore. You have to do this manually on app level now like demonstrated in the related [examples](https://threejs.org/examples/?q=handinput).
 - The API of `InteractiveGroup` has been changed. You have to use the new methods `listenToXRControllerEvents()` and `listenToPointerEvents()` to register the internal event listeners.
-- When using an instance of `HTMLImageElement` for a texture, the renderer uses now `naturalWidth` and `naturalHeight` instead of `width` and `height` for computing the image dimensions. This might allow simplifications on app level if the images are part of the DOM and resized with CSS.
+- When using an instance of `HTMLImageElement` for a texture, the renderer uses now `naturalWidth` and `naturalHeight` instead of `width` and `height` for computing the image dimensions. This eanbles simplifications on app level if the images are part of the DOM and resized with CSS.
 
 ## r160 → r161
 
