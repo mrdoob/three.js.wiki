@@ -1,6 +1,6 @@
 ## 162 → r163
 
-- `WebGLRenderer` does not support WebGL 1 anymore. You have to migrate your application to WebGL 2 in order to update to newer versions of `three.js`.
+- `WebGLRenderer` no longer supports WebGL 1. You have to migrate your application to WebGL 2 in order to update to newer versions of `three.js`.
 - The `stencil` context attribute of `WebGLRenderer` is now `false` by default for performance reasons. If you use stencil related logic in your app, you have to enable `stencil` explicitly now. The corresponding `stencil` property of `WebGPURenderer` is now `false` by default as well.
 - The `height` parameter of `TextGeometry` has been renamed to `depth`.
 
