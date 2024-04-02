@@ -1,6 +1,6 @@
 ## 163 → r164
 
-- `LWOLoader` uses a fixed conversion from left to right-handed coordinate system. That means imported LWO assets will be oriented differently than before. Check out [#28029](https://github.com/mrdoob/three.js/pull/28029) to see how the official example was updated.
+- `LWOLoader` uses a fixed conversion from left to right-handed coordinate system now. That means imported LWO assets will be oriented differently than before. Check out [#28029](https://github.com/mrdoob/three.js/pull/28029) to see how the official example was updated to restore the previous look.
 
 ## 162 → r163
 
