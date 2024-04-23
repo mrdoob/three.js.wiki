@@ -1,6 +1,6 @@
 ## 163 → r164
 
-- `LWOLoader` uses a fixed conversion from left to right-handed coordinate system now. That means imported LWO assets will be oriented differently than before. Check out [#28029](https://github.com/mrdoob/three.js/pull/28029) to see how the official example was updated to restore the previous look.
+- `LWOLoader` uses a new conversion from left to right-handed coordinate system now. That means imported LWO assets will be oriented differently than before. Check out [#28029](https://github.com/mrdoob/three.js/pull/28029) to see how the official example was updated to restore the previous look.
 - The async parse method of `USDZLoader` has been renamed to `parseAsync()`. The new `parse()` method can be used with classic callbacks.
 - The shader chunk `lightmap_fragment` has been removed. If your custom material relies on it, you have to inline the GLSL code into your shader.
 - The legacy `WebGLNodeBuilder` class has been removed which enabled a limited node material usage with `WebGLRenderer`. The node material can only be used with `WebGPURenderer` now.
