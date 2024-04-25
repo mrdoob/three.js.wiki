@@ -1,5 +1,7 @@
-**⚠️ When updating old projects it's recommended to update the library in increments of 10 versions.**  
-Updating in multiple steps makes it easier to deal with API changes as deprecation warnings are available for 10 releases.
+
+<p align=center>⚠️ <strong>When updating old projects it's recommended to update the library in increments of 10 ⚠️</strong><br/>
+Updating in steps helps manage API changes as deprecation warnings last for 10 releases.</p>
+
 
 ## 163 → r164
 
