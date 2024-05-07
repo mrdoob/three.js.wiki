@@ -2,6 +2,9 @@
 <p align=center>⚠️ <strong>When updating old projects it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes as deprecation warnings last for 10 releases</p>
 
+## 164 → r165
+
+- The signature of `WebGLRenderer.copyTextureToTexture()` and `WebGLRenderer.copyTextureToTexture3D()` has changed. It is now `copyTextureToTexture( srcTexture, dstTexture, srcRegion = null, dstPosition = null, level = 0 )`.
 
 ## 163 → r164
 
