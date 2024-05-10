@@ -5,6 +5,7 @@ Updating in steps helps manage API changes as deprecation warnings last for 10 r
 ## 164 → r165
 
 - The signature of `WebGLRenderer.copyTextureToTexture()` and `WebGLRenderer.copyTextureToTexture3D()` has changed. It is now `copyTextureToTexture( srcTexture, dstTexture, srcRegion = null, dstPosition = null, level = 0 )`. For more information, check out the examples [webgl_materials_texture_partialupdate](https://threejs.org/examples/webgl_materials_texture_partialupdate) and [webgl2_materials_texture3d_partialupdate](https://threejs.org/examples/webgl2_materials_texture3d_partialupdate).
+- The signature of `WebGLRenderer.copyFramebufferToTexture()` has changed. It is now `copyFramebufferToTexture( texture, position = null, level = 0 )`. For more information, check out the example [webgl_framebuffer_texture](https://threejs.org/examples/webgl_framebuffer_texture).
 
 ## 163 → r164
 
