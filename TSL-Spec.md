@@ -107,6 +107,20 @@ const swizzled = original.zyx; // swizzled = (3.0, 2.0, 1.0)
 
 ## Functions
 
+### `.toVar( name = null )`
+
+To create a variable from a node use `.toVar()`.
+
+The first parameter is used to add a name to it, otherwise the node system will name it automatically, it can be useful in debugging or access using `wgslFn`.
+
+```js
+const uvScaled = uv().mul( 10 ).toVar();
+
+material.colorNode = texture( map, uvScaled );
+```
+
+***
+
 ### `varying( node, name = null )`
 
 Let's suppose you want to optimize some calculation in the `vertex stage` but are using it in a slot like `material.colorNode`.
@@ -125,11 +139,3 @@ material.colorNode = normalView.normalize();
 The first parameter of `varying` `modelNormalMatrix.mul( normalLocal )` will be executed in `vertex stage`, and the return from `varying()` will be a `varying` as we are used in WGSL/GLSL, this can optimize extra calculations in the `fragment stage`. The second parameter allows you to add a custom name to `varying`.
 
 If `varying()` is added only to `.positionNode`, it will only return a simple variable and varying will not be created.
-
-***
-
-### `.toVar( name = null )`
-
-Will create a variable.
-
-The first parameter is used to add a name to it, otherwise the node system will name it automatically, it can be useful in debugging or access using `wgslFn`.
