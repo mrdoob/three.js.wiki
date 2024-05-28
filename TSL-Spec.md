@@ -218,6 +218,8 @@ const result = a.add( b ); // output: 3
 | `transformedNormalWorld` | Normalized transformed normal in world space. | `vec3` |
 | `transformedClearcoatNormalView` | Transformed clearcoat normal in view space. | `vec3` |
 
+> `transformed*` represents the normal after modifications made by Skinning, Morphers, etc.
+
 ## Functions
 
 ### `.toVar( name = null )`
