@@ -10,11 +10,11 @@ The aim of the project is to create an easy-to-use, even if for this we need to 
 
 Other benefits that TSL brings besides simplifying shading creation is keeping the `renderer agnostic`, while all the complexity of a material can be imported into different modules and use `tree shaking` without breaking during the process.
 
-### Example
+### `Detail Map` example
 
 A `detail map` makes things look more real in games. It adds tiny details like cracks or bumps to surfaces, like walls, without making the game too complicated. Here we scale uv to improve resolution and multiply with a base texture
 
-### Detail Map using `TSL` approach
+### `TSL` approach
 
 ```js
 import { texture, uv } from 'three/tsl'
@@ -26,7 +26,7 @@ material.colorNode = texture( albedoMap ).mul( detail );
 
 ***
 
-### Detail Map using `.onBeforeCompile()` approach
+### `.onBeforeCompile()` approach
 
 ```js
 const material = new THREE.MeshStandardMaterial();
