@@ -73,6 +73,7 @@ Input functions can be used to create contants and do explicit conversions.
 | `.toBmat3()` | `bmat3` |
 | `.toBmat4()` | `bmat4` |
 
+## Functions
 
 ### `varying( node, name = null )`
 
