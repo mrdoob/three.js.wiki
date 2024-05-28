@@ -15,9 +15,9 @@ Input functions can be used to create contants and do explicit conversions.
 | `vec2( node \| Vector2 \| x,y )` | `vec2` |
 | `vec3( node \| Vector3 \| x,y,z )` | `vec3` |
 | `vec4( node \| Vector4 \| x,y,z,w )` | `vec4` |
-| `mat2( node \| a,b,c,d \| Matrix2 )` | `mat2` |
-| `mat3( node \| a,b,c,d,e,f,g,h,i \| Matrix3 )` | `mat3` |
-| `mat4( node \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p \| Matrix4 )` | `mat4` |
+| `mat2( node \| Matrix2 \| a,b,c,d )` | `mat2` |
+| `mat3( node \| Matrix3 \| a,b,c,d,e,f,g,h,i )` | `mat3` |
+| `mat4( node \| Matrix4 \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p )` | `mat4` |
 | Advanced |  |
 | `ivec2( node \| x,y )` | `ivec2` |
 | `ivec3( node \| x,y,z )` | `ivec3` |
@@ -28,15 +28,15 @@ Input functions can be used to create contants and do explicit conversions.
 | `bvec2( node \| x,y )` | `bvec2` |
 | `bvec3( node \| x,y,z )` | `bvec3` |
 | `bvec4( node \| x,y,z,w )` | `bvec4` |
-| `imat2( node \| a,b,c,d \| Matrix2 )` | `imat2` |
-| `imat3( node \| a,b,c,d,e,f,g,h,i \| Matrix3 )` | `imat3` |
-| `imat4( node \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p \| Matrix4 )` | `imat4` |
-| `umat2( node \| a,b,c,d \| Matrix2 )` | `umat2` |
-| `umat3( node \| a,b,c,d,e,f,g,h,i \| Matrix3 )` | `umat3` |
-| `umat4( node \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p \| Matrix4 )` | `umat4` |
-| `bmat2( node \| a,b,c,d \| Matrix2 )` | `bmat2` |
-| `bmat3( node \| a,b,c,d,e,f,g,h,i \| Matrix3 )` | `bmat3` |
-| `bmat4( node \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p \| Matrix4 )` | `bmat4` |
+| `imat2( node \| Matrix2 \| a,b,c,d )` | `imat2` |
+| `imat3( node \| Matrix3 \| a,b,c,d,e,f,g,h,i)` | `imat3` |
+| `imat4( node \| Matrix4 \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p )` | `imat4` |
+| `umat2( node \| Matrix2 \| a,b,c,d )` | `umat2` |
+| `umat3( node \| Matrix3 \| a,b,c,d,e,f,g,h,i )` | `umat3` |
+| `umat4( node \| Matrix4 \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p )` | `umat4` |
+| `bmat2( node \| Matrix2 \| a,b,c,d )` | `bmat2` |
+| `bmat3( node \| Matrix3 \| a,b,c,d,e,f,g,h,i )` | `bmat3` |
+| `bmat4( node \| Matrix4 \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p )` | `bmat4` |
 
 ## Conversions
 
