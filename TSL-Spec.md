@@ -266,7 +266,7 @@ const result = a.add( b ); // output: 3
 | `positionView` | View position. | `vec3` |
 | `positionViewDirection` | Normalized view direction. | `vec3` |
 
-> `positionLocal` represents the position after modifications made by Skinning, Morphers, etc.
+> `positionLocal` represents the position after modifications made by `skinning`, `morpher`, etc.
 
 ### Normal
 
@@ -280,7 +280,7 @@ const result = a.add( b ); // output: 3
 | `transformedNormalWorld` | Normalized transformed normal in world space. | `vec3` |
 | `transformedClearcoatNormalView` | Transformed clearcoat normal in view space. | `vec3` |
 
-> `transformed*` represents the normal after modifications made by Skinning, Morphers, etc.
+> `transformed*` represents the normal after modifications made by `skinning`, `morpher`, etc.
 
 ## Functions
 
