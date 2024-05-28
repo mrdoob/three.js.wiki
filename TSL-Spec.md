@@ -12,7 +12,7 @@ Other benefits that TSL brings besides simplifying shading creation is keeping t
 
 ### Example
 
-A `detail map` makes things look more real in games. It adds tiny details like cracks or bumps to surfaces, like walls, without making the game too complicated. Here we scale uv to improve resolution and multiply with a base texture
+A `detail map` makes things look more real in games. It adds tiny details like cracks or bumps to surfaces, like walls. Here we scale uv to improve resolution and multiply with a base texture
 
 #### `TSL` approach
 
