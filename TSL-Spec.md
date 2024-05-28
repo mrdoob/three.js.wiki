@@ -288,6 +288,43 @@ const positiveValue = abs( value ); // output: 1
 
 > `transformed*` represents the normal after modifications made by `skinning`, `morpher`, etc.
 
+### Tangent
+
+| Variable | Description | Type |
+| ------------- | ------------- | ------------- |
+| `tangentGeometry` | Tangent attribute of geometry. | `vec4` |
+| `tangentLocal` | Local variable for tangent. | `vec3` |
+| `tangentView` | Normalized view tangent. | `vec3` |
+| `tangentWorld` | Normalized world tangent. | `vec3` |
+| `transformedTangentView` | Transformed tangent in view space. | `vec3` |
+| `transformedTangentWorld` | Normalized transformed tangent in world space. | `vec3` |
+
+### Bitangent
+
+| Variable | Description | Type |
+| ------------- | ------------- | ------------- |
+| `bitangentGeometry` | Normalized bitangent in geometry space. | `vec3` |
+| `bitangentLocal` | Normalized bitangent in local space. | `vec3` |
+| `bitangentView` | Normalized bitangent in view space. | `vec3` |
+| `bitangentWorld` | Normalized bitangent in world space. | `vec3` |
+| `transformedBitangentView` | Normalized transformed bitangent in view space. | `vec3` |
+| `transformedBitangentWorld` | Normalized transformed bitangent in world space. | `vec3` |
+
+### Camera
+
+| Variable | Description | Type |
+| ------------- | ------------- | ------------- |
+| `cameraNear` | Near plane distance of the camera. | `float` |
+| `cameraFar` | Far plane distance of the camera. | `float` |
+| `cameraLogDepth` | Logarithmic depth value for the camera. | `float` |
+| `cameraProjectionMatrix` | Projection matrix of the camera. | `mat4` |
+| `cameraProjectionMatrixInverse` | Inverse projection matrix of the camera. | `mat4` |
+| `cameraViewMatrix` | View matrix of the camera. | `mat4` |
+| `cameraWorldMatrix` | World matrix of the camera. | `mat4` |
+| `cameraNormalMatrix` | Normal matrix of the camera. | `mat3` |
+| `cameraPosition` | World position of the camera. | `vec3` |
+
+
 ## Functions
 
 ### `.toVar( name = null )`
