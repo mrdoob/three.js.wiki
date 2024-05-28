@@ -20,6 +20,7 @@ List of contributors which have taken ownership of parts of the library:
  * VRMLLoader
 
 [@sunag](https://github.com/sunag)
+ * TSL
  * NodeMaterial
 
 [@takahirox](https://github.com/takahirox)
