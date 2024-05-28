@@ -352,6 +352,7 @@ const positiveValue = abs( value ); // output: 1
 | -- | -- | -- |
 | `matcapUV` | UV coordinates for matcap material computation. | `vec2` |
 | `rotateUV( uv, rotation, centerNode = vec2( 0.5 ) )` | Rotates UV coordinates around a center point. | `vec2` |
+| `spritesheetUV( count, uv = uv(), frame = float( 0 ) )` | Computes UV coordinates for a sprite sheet based on the number of frames, UV coordinates, and frame index. | `vec2` |
 
 ## Functions
 
