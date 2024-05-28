@@ -6,7 +6,7 @@ Input functions can be used to create contants and do explicit conversions.
 ### Conversions are also performed automatically if the output and input are of different types.
 
 | Functions | Returns a constant or convertion of type: |
-| ------------- | ------------- |
+| -- | -- |
 | `float( node \| number )` | `float` |
 | `int( node \| number )` | `int` |
 | `uint( node \| number )` | `uint` |
@@ -55,7 +55,7 @@ material.colorNode = vec2( positionWorld ); // result positionWorld.xy
 It is also possible to perform conversions using the `method chain`:
 
 | Function | Returns a constant or conversion of type: |
-| ------------- | ------------- |
+| -- | -- |
 | `.toFloat()` | `float` |
 | `.toInt()` | `int` |
 | `.toUint()` | `uint` |
@@ -106,6 +106,23 @@ const swizzled = original.zyx; // swizzled = (3.0, 2.0, 1.0)
 ```
 
 It's possible use `xyzw`, `rgba` or `stpq`.
+
+## Operators
+
+| Function | Description |
+| -- | -- |
+| `.add( node \| value, ... )` | Return the addition of two or more value. |
+| `.sub( node \| value, ... )` | Return the subraction of two or more value. |
+| `.mul( node \| value, ... )` | Return the multiplication of two or more value. |
+| `.div( node \| value, ... )` | Return the division of two or more value. |
+| `.assign( node \| value )` | Assign one or more value to a and return the same. |
+
+```js
+const a = float( 1 );
+const b = float( 2 );
+
+const result = a.add( b ); // output: 3
+```
 
 ## Functions
 
