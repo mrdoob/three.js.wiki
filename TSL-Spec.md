@@ -191,6 +191,19 @@ const result = a.add( b ); // output: 3
 | `oneMinus( x )` | Return 1 minus the parameter. |
 | `difference( x, y )` | Calculate the absolute difference between two values. |
 
+## Inputs
+
+### Position
+
+| Name | Description | Type |
+| ------------- | ------------- | ------------- |
+| `positionGeometry` | Position attribute of geometry. | `vec3` |
+| `positionLocal` | Local variable for position. | `vec3` |
+| `positionWorld` | World position. | `vec3` |
+| `positionWorldDirection` | Normalized world direction. | `vec3` |
+| `positionView` | View position. | `vec3` |
+| `positionViewDirection` | Normalized view direction. | `vec3` |
+
 ## Functions
 
 ### `.toVar( name = null )`
