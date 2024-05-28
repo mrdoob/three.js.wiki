@@ -68,7 +68,7 @@ Another important feature of a graph shader is that we will no longer need to ca
 Input functions can be used to create contants and do explicit conversions.
 > Conversions are also performed automatically if the output and input are of different types.
 
-| Functions | Returns a constant or convertion of type: |
+| Name | Returns a constant or convertion of type: |
 | -- | -- |
 | `float( node \| number )` | `float` |
 | `int( node \| number )` | `int` |
@@ -117,7 +117,7 @@ material.colorNode = vec2( positionWorld ); // result positionWorld.xy
 
 It is also possible to perform conversions using the `method chain`:
 
-| Function | Returns a constant or conversion of type: |
+| Name | Returns a constant or conversion of type: |
 | -- | -- |
 | `.toFloat()` | `float` |
 | `.toInt()` | `int` |
@@ -172,7 +172,7 @@ It's possible use `xyzw`, `rgba` or `stpq`.
 
 ## Operators
 
-| Function | Description |
+| Name | Description |
 | -- | -- |
 | `.add( node \| value, ... )` | Return the addition of two or more value. |
 | `.sub( node \| value, ... )` | Return the subraction of two or more value. |
@@ -189,7 +189,7 @@ const result = a.add( b ); // output: 3
 
 ## Math
 
-| Function | Description |
+| Name | Description |
 | -- | -- |
 | `PI` | The value of π (pi). |
 | `PI2` | The value of 2π (two pi). |
