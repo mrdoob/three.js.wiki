@@ -124,6 +124,52 @@ const b = float( 2 );
 const result = a.add( b ); // output: 3
 ```
 
+## Math
+
+| Function | Description |
+| -- | -- |
+| `abs( x )` | Return the absolute value of the parameter. |
+| `acos( x )` | Return the arccosine of the parameter. |
+| `asin( x )` | Return the arcsine of the parameter. |
+| `atan( x )` | Return the arc-tangent of the parameters. |
+| `ceil( x )` | Find the nearest integer that is greater than or equal to the parameter. |
+| `clamp( x, min, max )` | Constrain a value to lie between two further values. |
+| `cos( x )` | Return the cosine of the parameter. |
+| `cross( x, y )` | Calculate the cross product of two vectors. |
+| `degrees( radians )` | Convert a quantity in radians to degrees. |
+| `distance( x, y )` | Calculate the distance between two points. |
+| `dFdx( p )` | Return the partial derivative of an argument with respect to x. |
+| `dFdy( p )` | Return the partial derivative of an argument with respect to y. |
+| `dot( x, y )` | Calculate the dot product of two vectors. |
+| `exp( x )` | Return the natural exponentiation of the parameter. |
+| `exp2( x )` | Return 2 raised to the power of the parameter. |
+| `faceforward( N, I, Nref )` | Return a vector pointing in the same direction as another. |
+| `floor( x )` | Find the nearest integer less than or equal to the parameter. |
+| `fract( x )` | Compute the fractional part of the argument. |
+| `inversesqrt( x )` | Return the inverse of the square root of the parameter. |
+| `oneMinus( x )` | Invert a alpha value ( 1.0 - x ). |
+| `length( x )` | Calculate the length of a vector. |
+| `log( x )` | Return the natural logarithm of the parameter. |
+| `log2( x )` | Return the base 2 logarithm of the parameter. |
+| `max( x, y )` | Return the greater of two values. |
+| `min( x, y )` | Return the lesser of two values. |
+| `mix( x, y, a )` | Linearly interpolate between two values. |
+| `negate( x )` | Negate the value of the parameter ( -x ). |
+| `normalize( x )` | Calculate the unit vector in the same direction as the original vector. |
+| `pow( x, y )` | Return the value of the first parameter raised to the power of the second. |
+| `radians( degrees )` | Convert a quantity in degrees to radians. |
+| `refract( I, N, eta )` | Calculate the refraction direction for an incident vector. |
+| `saturate( x )` | Constrain a value between 0 and 1. |
+| `sign( x )` | Extract the sign of the parameter. |
+| `sin( x )` | Return the sine of the parameter. |
+| `smoothstep( e0, e1, x )` | Perform Hermite interpolation between two values. |
+| `sqrt( x )` | Return the square root of the parameter. |
+| `step( edge, x )` | Generate a step function by comparing two values. |
+| `reflect( I, N )` | Calculate the reflection direction for an incident vector. |
+| `tan( angle )` | Return the tangent of the parameter. |
+| `transformDirection( dir, matrix )` | Transform the direction of vector by a matrix and then normalize the result. |
+
+
 ## Functions
 
 ### `.toVar( name = null )`
