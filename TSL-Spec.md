@@ -262,6 +262,14 @@ const positiveValue = abs( value ); // output: 1
 
 ## Inputs
 
+### Attributes
+
+| Name | Description | Type |
+| -- | -- | -- |
+| `attribute( name, type = null, default = null )` | Getting geometry attribute using name and type. | `any` |
+| `uv( index = 0 )` | UV attribute named `uv + index`. | `vec2` |
+| `vertexColor( index = 0 )` | Vertex color node for the specified index. | `color` |
+
 ### Position
 
 | Name | Description | Type |
@@ -325,14 +333,6 @@ const positiveValue = abs( value ); // output: 1
 | `cameraNormalMatrix` | Normal matrix of the camera. | `mat3` |
 | `cameraPosition` | World position of the camera. | `vec3` |
 
-### Attributes
-
-| Name | Description | Type |
-| -- | -- | -- |
-| `attribute( name, type = null, default = null )` | Getting geometry attribute using name and type. | `any` |
-| `uv( index = 0 )` | UV attribute named `uv + index`. | `vec2` |
-| `vertexColor( index = 0 )` | Vertex color node for the specified index. | `color` |
-
 ### Texture
 
 | Name | Description | Type |
@@ -352,7 +352,7 @@ const positiveValue = abs( value ); // output: 1
 | `modelViewPosition` | View position of the model. | `vec3` |
 | `modelWorldMatrixInverse` | Inverse world matrix of the model. | `mat4` |
 
-### Coordinates
+### UV Utils
 
 | Name | Description | Type |
 | -- | -- | -- |
