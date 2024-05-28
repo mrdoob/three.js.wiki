@@ -333,6 +333,12 @@ const positiveValue = abs( value ); // output: 1
 | `uv( index = 0 )` | UV attribute named `uv + index`. | `vec2` |
 | `vertexColor( index = 0 )` | Vertex color node for the specified index. | `color` |
 
+### Texture
+
+| Name | Description | Type |
+| -- | -- | -- |
+| `triplanarTexture( textureX, textureY = null, textureZ=null, scale=float(1), position=positionLocal, normal=normalLocal )` | Computes texture using triplanar mapping based on provided parameters. | `vec4` |
+
 ### Model
 
 | Name | Description | Type |
