@@ -115,6 +115,8 @@ The first parameter of `varying` `modelNormalMatrix.mul( normalLocal )` will be 
 
 If `varying()` is added only to `.positionNode`, it will only return a simple variable and varying will not be created.
 
+***
+
 ### `.toVar( name = null )`
 
 Will create a variable.
