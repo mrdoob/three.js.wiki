@@ -337,7 +337,7 @@ const positiveValue = abs( value ); // output: 1
 
 | Name | Description | Type |
 | -- | -- | -- |
-| `triplanarTexture( textureX, textureY = null, textureZ=null, scale=float(1), position=positionLocal, normal=normalLocal )` | Computes texture using triplanar mapping based on provided parameters. | `vec4` |
+| `triplanarTexture( textureX, textureY = null, textureZ = null, scale = float( 1 ), position = positionLocal, normal = normalLocal )` | Computes texture using triplanar mapping based on provided parameters. | `vec4` |
 
 ### Model
 
@@ -357,9 +357,9 @@ const positiveValue = abs( value ); // output: 1
 | Name | Description | Type |
 | -- | -- | -- |
 | `matcapUV` | UV coordinates for matcap material computation. | `vec2` |
-| `rotateUV( uv, rotation, centerNode=vec2(0.5) )` | Rotates UV coordinates around a center point. | `vec2` |
-| `spritesheetUV( count, uv=uv(), frame=float(0) )` | Computes UV coordinates for a sprite sheet based on the number of frames, UV coordinates, and frame index. | `vec2` |
-| `equirectUV( direction=positionWorldDirection )` | Computes UV coordinates for equirectangular mapping based on the direction vector. | `vec2` |
+| `rotateUV( uv, rotation, centerNode = vec2( 0.5 ) )` | Rotates UV coordinates around a center point. | `vec2` |
+| `spritesheetUV( count, uv = uv(), frame = float( 0 ) )` | Computes UV coordinates for a sprite sheet based on the number of frames, UV coordinates, and frame index. | `vec2` |
+| `equirectUV( direction = positionWorldDirection )` | Computes UV coordinates for equirectangular mapping based on the direction vector. | `vec2` |
 
 ## Functions
 
