@@ -38,6 +38,18 @@ Input functions can be used to create contants and do explicit conversions.
 | `bmat3( node \| Matrix3 \| a,b,c,d,e,f,g,h,i )` | `bmat3` |
 | `bmat4( node \| Matrix4 \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p )` | `bmat4` |
 
+Example:
+
+```js
+import { color, vec2, positionWorld } from 'nodes/tsl';
+
+// constant
+material.colorNode = color( 0x0066ff );
+
+// conversion
+material.colorNode = vec2( positionWorld ); // result positionWorld.xy
+```
+
 ## Conversions
 
 | Function | Returns a constant or conversion of type: |
@@ -72,6 +84,15 @@ Input functions can be used to create contants and do explicit conversions.
 | `.toBmat2()` | `bmat2` |
 | `.toBmat3()` | `bmat3` |
 | `.toBmat4()` | `bmat4` |
+
+Example:
+
+```js
+import { positionWorld } from 'nodes/tsl';
+
+// conversion
+material.colorNode = positionWorld.toVec2(); // result positionWorld.xy
+```
 
 ## Functions
 
