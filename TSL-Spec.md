@@ -264,7 +264,7 @@ const positiveValue = abs( value ); // output: 1
 
 ### Position
 
-| Variable | Description | Type |
+| Name | Description | Type |
 | -- | -- | -- |
 | `positionGeometry` | Position attribute of geometry. | `vec3` |
 | `positionLocal` | Local variable for position. | `vec3` |
@@ -277,7 +277,7 @@ const positiveValue = abs( value ); // output: 1
 
 ### Normal
 
-| Variable | Description | Type |
+| Name | Description | Type |
 | -- | -- | -- |
 | `normalGeometry` | Normal attribute of geometry. | `vec3` |
 | `normalLocal` | Local variable for normal. | `vec3` |
@@ -291,7 +291,7 @@ const positiveValue = abs( value ); // output: 1
 
 ### Tangent
 
-| Variable | Description | Type |
+| Name | Description | Type |
 | -- | -- | -- |
 | `tangentGeometry` | Tangent attribute of geometry. | `vec4` |
 | `tangentLocal` | Local variable for tangent. | `vec3` |
@@ -302,7 +302,7 @@ const positiveValue = abs( value ); // output: 1
 
 ### Bitangent
 
-| Variable | Description | Type |
+| Name | Description | Type |
 | -- | -- | -- |
 | `bitangentGeometry` | Normalized bitangent in geometry space. | `vec3` |
 | `bitangentLocal` | Normalized bitangent in local space. | `vec3` |
@@ -313,7 +313,7 @@ const positiveValue = abs( value ); // output: 1
 
 ### Camera
 
-| Variable | Description | Type |
+| Name | Description | Type |
 | -- | -- | -- |
 | `cameraNear` | Near plane distance of the camera. | `float` |
 | `cameraFar` | Far plane distance of the camera. | `float` |
@@ -327,7 +327,7 @@ const positiveValue = abs( value ); // output: 1
 
 ### Attributes
 
-| Function | Description | Type |
+| Name | Description | Type |
 | -- | -- | -- |
 | `attribute( name, type = null, default = null )` | Getting geometry attribute using name and type. | `any` |
 | `uv( index = 0 )` | UV attribute named `uv + index`. | `vec2` |
@@ -335,7 +335,7 @@ const positiveValue = abs( value ); // output: 1
 
 ### Model
 
-| Variable | Description | Type |
+| Name | Description | Type |
 | -- | -- | -- |
 | `modelDirection` | Direction of the model. | `vec3` |
 | `modelViewMatrix` | View matrix of the model. | `mat4` |
@@ -348,7 +348,7 @@ const positiveValue = abs( value ); // output: 1
 
 ### Coordinates
 
-| Variable | Description | Type |
+| Name | Description | Type |
 | -- | -- | -- |
 | `matcapUV` | UV coordinates for matcap material computation. | `vec2` |
 | `rotateUV( uv, rotation, centerNode = vec2( 0.5 ) )` | Rotates UV coordinates around a center point. | `vec2` |
