@@ -352,7 +352,7 @@ const positiveValue = abs( value ); // output: 1
 | `modelViewPosition` | View position of the model. | `vec3` |
 | `modelWorldMatrixInverse` | Inverse world matrix of the model. | `mat4` |
 
-### UV Utils
+### UV
 
 | Name | Description | Type |
 | -- | -- | -- |
