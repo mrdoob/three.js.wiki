@@ -190,6 +190,11 @@ const result = a.add( b ); // output: 3
 
 | Function | Description |
 | -- | -- |
+| `PI` | The value of π (pi). |
+| `PI2` | The value of 2π (two pi). |
+| `EPSION` | A small value used to handle floating-point precision errors. |
+| `INFINITY` | Represent infinity. |
+| | |
 | `abs( x )` | Return the absolute value of the parameter. |
 | `acos( x )` | Return the arccosine of the parameter. |
 | `all( x )` | Return true if all components of x are true. |
@@ -209,7 +214,6 @@ const result = a.add( b ); // output: 3
 | `difference( x, y )` | Calculate the absolute difference between two values. |
 | `distance( x, y )` | Calculate the distance between two points. |
 | `dot( x, y )` | Calculate the dot product of two vectors. |
-| `epsion` | A small value used to handle floating-point precision errors. |
 | `equals( x, y )` | Return true if x equals y. |
 | `exp( x )` | Return the natural exponentiation of the parameter. |
 | `exp2( x )` | Return 2 raised to the power of the parameter. |
@@ -229,8 +233,6 @@ const result = a.add( b ); // output: 3
 | `negate( x )` | Negate the value of the parameter ( -x ). |
 | `normalize( x )` | Calculate the unit vector in the same direction as the original vector. |
 | `oneMinus( x )` | Return 1 minus the parameter. |
-| `pi` | The value of π (pi). |
-| `pi2` | The value of 2π (two pi). |
 | `pow( x, y )` | Return the value of the first parameter raised to the power of the second. |
 | `pow2( x )` | Return the square of the parameter. |
 | `pow3( x )` | Return the cube of the parameter. |
