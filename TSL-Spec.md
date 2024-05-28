@@ -12,17 +12,19 @@ Other benefits that TSL brings besides simplifying shading creation is keeping t
 
 ### Example
 
+A `detail map` makes things look more real in games. It adds tiny details like cracks or bumps to surfaces, like walls, without making the game too complicated. Here we scale uv to improve resolution and multiply with a base texture
+
 ### Detail Map using `TSL` approach
 
 ```js
 import { texture, uv } from 'three/tsl'
 
-// scale uv to improve resolution and multiply with a base texture
-
 const detail = texture( detailMap, uv().mul( 10 ) );
 
 material.colorNode = texture( albedoMap ).mul( detail );
 ```
+
+***
 
 ### Detail Map using `.onBeforeCompile()` approach
 
@@ -53,6 +55,8 @@ material.onBeforeCompile = ( shader ) => {
 ```
 
 > Any simple change from this makes the code increasingly complicated using `.onBeforeCompile`, the result we have today in the community is that we have countless types of parametric materials that do not communicate with each other, and that need to be updated periodically to be operating, limiting the creativity of modules to create unique materials in a simple way.
+
+***
 
 TSL is also capable of encoding code into different outputs such as WGSL/GLSL - WebGPU/WebGL, in addition to optimizing the shader graph automatically and through codes that can be inserted within each Node. This allows the developer to focus on productivity and leave the graphical management part to the `Node System`.
 
@@ -308,6 +312,8 @@ const normalView = varying( modelNormalMatrix.mul( normalLocal ) );
 // because .colorNode is fragment stage slot as default
 material.colorNode = normalView.normalize();
 ```
+
+***
 
 The first parameter of `varying` `modelNormalMatrix.mul( normalLocal )` will be executed in `vertex stage`, and the return from `varying()` will be a `varying` as we are used in WGSL/GLSL, this can optimize extra calculations in the `fragment stage`. The second parameter allows you to add a custom name to `varying`.
 
