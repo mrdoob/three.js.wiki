@@ -127,7 +127,7 @@ const result = a.add( b ); // output: 3
 ## Math
 
 | Function | Description |
-| ------------- | ------------- |
+| -- | -- |
 | `abs( x )` | Return the absolute value of the parameter. |
 | `acos( x )` | Return the arccosine of the parameter. |
 | `asin( x )` | Return the arcsine of the parameter. |
@@ -196,7 +196,7 @@ const result = a.add( b ); // output: 3
 ### Position
 
 | Name | Description | Type |
-| ------------- | ------------- | ------------- |
+| -- | -- | -- |
 | `positionGeometry` | Position attribute of geometry. | `vec3` |
 | `positionLocal` | Local variable for position. | `vec3` |
 | `positionWorld` | World position. | `vec3` |
@@ -209,16 +209,14 @@ const result = a.add( b ); // output: 3
 ### Normal
 
 | Variable | Description | Type |
-| ------------- | ------------- | ------------- |
+| -- | -- | -- |
 | `normalGeometry` | Normal attribute of geometry. | `vec3` |
 | `normalLocal` | Local variable for normal. | `vec3` |
-| `normalView` | Normalized view normal. | `varying` |
-| `normalWorld` | Normalized world normal. | `varying` |
+| `normalView` | Normalized view normal. | `vec3` |
+| `normalWorld` | Normalized world normal. | `vec3` |
 | `transformedNormalView` | Transformed normal in view space. | `vec3` |
-| `transformedNormalWorld` | Normalized transformed normal in world space. | `varying` |
+| `transformedNormalWorld` | Normalized transformed normal in world space. | `vec3` |
 | `transformedClearcoatNormalView` | Transformed clearcoat normal in view space. | `vec3` |
-
-
 
 ## Functions
 
