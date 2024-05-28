@@ -332,6 +332,19 @@ const positiveValue = abs( value ); // output: 1
 | `uv( index = 0 )` | UV attribute named `uv + index`. | `vec2` |
 | `vertexColor( index = 0 )` | Vertex color node for the specified index. | `color` |
 
+### Model
+
+| Variable | Description | Type |
+| -------- | ----------- | ---- |
+| `modelDirection` | Direction of the model. | `vec3` |
+| `modelViewMatrix` | View matrix of the model. | `mat4` |
+| `modelNormalMatrix` | Normal matrix of the model. | `mat4` |
+| `modelWorldMatrix` | World matrix of the model. | `mat4` |
+| `modelPosition` | Position of the model. | `vec3` |
+| `modelScale` | Scale of the model. | `vec3` |
+| `modelViewPosition` | View position of the model. | `vec3` |
+| `modelWorldMatrixInverse` | Inverse world matrix of the model. | `mat4` |
+
 ## Functions
 
 ### `.toVar( name = null )`
