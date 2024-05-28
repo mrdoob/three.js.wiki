@@ -3,7 +3,7 @@
 ## Constants and explicit conversions
 
 Input functions can be used to create contants and do explicit conversions.
-### Conversions are also performed automatically if the output and input are of different types.
+> Conversions are also performed automatically if the output and input are of different types.
 
 | Functions | Returns a constant or convertion of type: |
 | -- | -- |
@@ -203,6 +203,22 @@ const result = a.add( b ); // output: 3
 | `positionWorldDirection` | Normalized world direction. | `vec3` |
 | `positionView` | View position. | `vec3` |
 | `positionViewDirection` | Normalized view direction. | `vec3` |
+
+> `positionLocal` represents the position after modifications made by Skinning, Morphers, etc.
+
+### Normal
+
+| Variable | Description | Type |
+| ------------- | ------------- | ------------- |
+| `normalGeometry` | Normal attribute of geometry. | `vec3` |
+| `normalLocal` | Local variable for normal. | `vec3` |
+| `normalView` | Normalized view normal. | `varying` |
+| `normalWorld` | Normalized world normal. | `varying` |
+| `transformedNormalView` | Transformed normal in view space. | `vec3` |
+| `transformedNormalWorld` | Normalized transformed normal in world space. | `varying` |
+| `transformedClearcoatNormalView` | Transformed clearcoat normal in view space. | `vec3` |
+
+
 
 ## Functions
 
