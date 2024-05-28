@@ -10,6 +10,9 @@
 [[Dev Branch Examples]]
 [[Editor Manual]]
 
+*Three.js Shading Language*
+[[TSL Spec]]
+
 *Three.js JSON format schema*
 [[JSON Geometry format 4]]
 [[JSON Texture format 4]]
