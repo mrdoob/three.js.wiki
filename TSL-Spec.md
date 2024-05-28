@@ -328,9 +328,9 @@ const positiveValue = abs( value ); // output: 1
 
 | Function | Description | Type |
 | -- | -- | -- |
-| `attribute( name, type = null, defaultValue = null )` | Get the geometry attribute with specified name and type. | `any` |
-| `uv( index )` | UV attribute named 'uv' + index. | `vec2` |
-| `vertexColor( index )` | Vertex color node for the specified index. | `color` |
+| `attribute( name, type = null, default = null )` | Get the geometry attribute using name and type. | `any` |
+| `uv( index = 0 )` | UV attribute named `uv + index`. | `vec2` |
+| `vertexColor( index = 0 )` | Vertex color node for the specified index. | `color` |
 
 ## Functions
 
