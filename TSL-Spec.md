@@ -346,6 +346,13 @@ const positiveValue = abs( value ); // output: 1
 | `modelViewPosition` | View position of the model. | `vec3` |
 | `modelWorldMatrixInverse` | Inverse world matrix of the model. | `mat4` |
 
+### Coordinates
+
+| Variable | Description | Type |
+| -------- | ----------- | ---- |
+| `matcapUV` | UV coordinates for matcap material computation. | `vec2` |
+| `rotateUV( uv, rotation, centerNode = vec2( 0.5 ) )` | Rotates UV coordinates around a center point. | `vec2` |
+
 ## Functions
 
 ### `.toVar( name = null )`
