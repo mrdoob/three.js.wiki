@@ -264,7 +264,7 @@ const positiveValue = abs( value ); // output: 1
 
 ### Position
 
-| Name | Description | Type |
+| Variable | Description | Type |
 | -- | -- | -- |
 | `positionGeometry` | Position attribute of geometry. | `vec3` |
 | `positionLocal` | Local variable for position. | `vec3` |
@@ -336,7 +336,7 @@ const positiveValue = abs( value ); // output: 1
 ### Model
 
 | Variable | Description | Type |
-| -------- | ----------- | ---- |
+| -- | -- | -- |
 | `modelDirection` | Direction of the model. | `vec3` |
 | `modelViewMatrix` | View matrix of the model. | `mat4` |
 | `modelNormalMatrix` | Normal matrix of the model. | `mat4` |
@@ -349,7 +349,7 @@ const positiveValue = abs( value ); // output: 1
 ### Coordinates
 
 | Variable | Description | Type |
-| -------- | ----------- | ---- |
+| -- | -- | -- |
 | `matcapUV` | UV coordinates for matcap material computation. | `vec2` |
 | `rotateUV( uv, rotation, centerNode = vec2( 0.5 ) )` | Rotates UV coordinates around a center point. | `vec2` |
 
