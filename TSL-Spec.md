@@ -47,7 +47,7 @@ material.onBeforeCompile = ( shader ) => {
 		diffuseColor *= texture2D( detailMap, vMapUv * 10.0 );
 	`;
 
-	shader.fragmentShader = shader.fragmentShader.replace( token, insert );
+	shader.fragmentShader = shader.fragmentShader.replace( token, token + insert );
 
 };
 ```
