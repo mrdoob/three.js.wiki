@@ -5,7 +5,7 @@
 Input functions can be used to create contants and do explicit conversions.
 ### Conversions are also performed automatically if the output and input are of different types.
 
-| Common functions | Returns a constant or convertion of type: |
+| Functions | Returns a constant or convertion of type: |
 | ------------- | ------------- |
 | `float( node \| number )` | `float` |
 | `int( node \| number )` | `int` |
@@ -18,9 +18,7 @@ Input functions can be used to create contants and do explicit conversions.
 | `mat2( node \| a,b,c,d \| Matrix2 )` | `mat2` |
 | `mat3( node \| a,b,c,d,e,f,g,h,i \| Matrix3 )` | `mat3` |
 | `mat4( node \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p \| Matrix4 )` | `mat4` |
-
-| Advanced function | Returns a constant or convertion of type: |
-| ------------- | ------------- |
+| Advanced |  |
 | `ivec2( node \| x,y )` | `ivec2` |
 | `ivec3( node \| x,y,z )` | `ivec3` |
 | `ivec4( node \| x,y,z,w )` | `ivec4` |
@@ -39,6 +37,41 @@ Input functions can be used to create contants and do explicit conversions.
 | `bmat2( node \| a,b,c,d \| Matrix2 )` | `bmat2` |
 | `bmat3( node \| a,b,c,d,e,f,g,h,i \| Matrix3 )` | `bmat3` |
 | `bmat4( node \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p \| Matrix4 )` | `bmat4` |
+
+## Conversions
+
+| Function | Returns a constant or conversion of type: |
+| ------------- | ------------- |
+| `.toFloat()` | `float` |
+| `.toInt()` | `int` |
+| `.toUint()` | `uint` |
+| `.toBool()` | `boolean` |
+| `.toColor()` | `color` |
+| `.toVec2()` | `vec2` |
+| `.toVec3()` | `vec3` |
+| `.toVec4()` | `vec4` |
+| `.toMat2()` | `mat2` |
+| `.toMat3()` | `mat3` |
+| `.toMat4()` | `mat4` |
+| Advanced | |
+| `.toIvec2()` | `ivec2` |
+| `.toIvec3()` | `ivec3` |
+| `.toIvec4()` | `ivec4` |
+| `.toUvec2()` | `uvec2` |
+| `.toUvec3()` | `uvec3` |
+| `.toUvec4()` | `uvec4` |
+| `.toBvec2()` | `bvec2` |
+| `.toBvec3()` | `bvec3` |
+| `.toBvec4()` | `bvec4` |
+| `.toImat2()` | `imat2` |
+| `.toImat3()` | `imat3` |
+| `.toImat4()` | `imat4` |
+| `.toUmat2()` | `umat2` |
+| `.toUmat3()` | `umat3` |
+| `.toUmat4()` | `umat4` |
+| `.toBmat2()` | `bmat2` |
+| `.toBmat3()` | `bmat3` |
+| `.toBmat4()` | `bmat4` |
 
 
 ### `varying( node, name = null )`
