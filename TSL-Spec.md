@@ -253,6 +253,13 @@ const result = a.add( b ); // output: 3
 | `oneMinus( x )` | Return 1 minus the parameter. |
 | `difference( x, y )` | Calculate the absolute difference between two values. |
 
+```js
+const value = float( -1 );
+
+// It's possible use `value.abs()` too.
+const positiveValue = abs( value ); // output: 1
+```
+
 ## Inputs
 
 ### Position
