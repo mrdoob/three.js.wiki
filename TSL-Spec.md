@@ -127,11 +127,12 @@ const result = a.add( b ); // output: 3
 ## Math
 
 | Function | Description |
-| -- | -- |
+| ------------- | ------------- |
 | `abs( x )` | Return the absolute value of the parameter. |
 | `acos( x )` | Return the arccosine of the parameter. |
 | `asin( x )` | Return the arcsine of the parameter. |
 | `atan( x )` | Return the arc-tangent of the parameters. |
+| `atan2( y, x )` | Return the arc-tangent of the quotient of its arguments. |
 | `ceil( x )` | Find the nearest integer that is greater than or equal to the parameter. |
 | `clamp( x, min, max )` | Constrain a value to lie between two further values. |
 | `cos( x )` | Return the cosine of the parameter. |
@@ -147,7 +148,7 @@ const result = a.add( b ); // output: 3
 | `floor( x )` | Find the nearest integer less than or equal to the parameter. |
 | `fract( x )` | Compute the fractional part of the argument. |
 | `inversesqrt( x )` | Return the inverse of the square root of the parameter. |
-| `oneMinus( x )` | Invert a alpha value ( 1.0 - x ). |
+| `invert( x )` | Invert an alpha parameter ( 1. - x ). |
 | `length( x )` | Calculate the length of a vector. |
 | `log( x )` | Return the natural logarithm of the parameter. |
 | `log2( x )` | Return the base 2 logarithm of the parameter. |
@@ -166,9 +167,29 @@ const result = a.add( b ); // output: 3
 | `sqrt( x )` | Return the square root of the parameter. |
 | `step( edge, x )` | Generate a step function by comparing two values. |
 | `reflect( I, N )` | Calculate the reflection direction for an incident vector. |
-| `tan( angle )` | Return the tangent of the parameter. |
-| `transformDirection( dir, matrix )` | Transform the direction of vector by a matrix and then normalize the result. |
-
+| `tan( x )` | Return the tangent of the parameter. |
+| `transformDirection( dir, matrix )` | Transform the direction of a vector by a matrix and then normalize the result. |
+| `EPSILON` | A small value used to handle floating-point precision errors. |
+| `INFINITY` | Represent infinity. |
+| `PI` | The value of π (pi). |
+| `PI2` | The value of 2π (two pi). |
+| `all( x )` | Return true if all components of x are true. |
+| `any( x )` | Return true if any component of x is true. |
+| `equals( x, y )` | Return true if x equals y. |
+| `inverseSqrt( x )` | Return the inverse of the square root of the parameter. |
+| `round( x )` | Round the parameter to the nearest integer. |
+| `reciprocal( x )` | Return the reciprocal of the parameter (1/x). |
+| `trunc( x )` | Truncate the parameter, removing the fractional part. |
+| `fwidth( x )` | Return the sum of the absolute derivatives in x and y. |
+| `bitcast( x, y )` | Reinterpret the bits of a value as a different type. |
+| `difference( x, y )` | Calculate the absolute difference between two values. |
+| `pow2( x )` | Return the square of the parameter. |
+| `pow3( x )` | Return the cube of the parameter. |
+| `pow4( x )` | Return the fourth power of the parameter. |
+| `cbrt( x )` | Return the cube root of the parameter. |
+| `lengthSq( x )` | Calculate the squared length of a vector. |
+| `oneMinus( x )` | Return 1 minus the parameter. |
+| `difference( x, y )` | Calculate the absolute difference between two values. |
 
 ## Functions
 
