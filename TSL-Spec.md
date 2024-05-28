@@ -1,5 +1,61 @@
 # Three.js Shading Language (WIP)
 
+## Introduction
+
+### Why TSL?
+
+Creating shaders has always been an advanced step for most developers, many game creators have never created GLSL code from scratch. The shader graph solution adopted today by the industry has allowed developers more focused on dynamics to create the necessary graphic effects to meet the demands of their projects.
+
+The aim of the project is to create an easy-to-use, even if for this we need to create complexity behind, this happened initially with `Renderer` and now with the `TSL`.
+
+Other benefits that TSL brings besides simplifying shading creation is keeping the `renderer agnostic`, while all the complexity of a material can be imported into different modules and use `tree shaking` without breaking during the process.
+
+### Example
+
+### Detail Map using `TSL` approach
+
+```js
+import { texture, uv } from 'three/tsl'
+
+// scale uv to improve resolution and multiply with a base texture
+
+const detail = texture( detailMap, uv().mul( 10 ) );
+
+material.colorNode = texture( albedoMap ).mul( detail );
+```
+
+### Detail Map using `.onBeforeCompile()` approach
+
+```js
+const material = new THREE.MeshStandardMaterial();
+material.map = albedoMap;
+material.onBeforeCompile = ( shader ) => {
+
+	shader.uniforms.detailMap = { value: detailMap };
+
+	let token = '#define STANDARD';
+
+	let insert = /* glsl */`
+		uniform sampler2D detailMap;
+	`;
+
+	shader.fragmentShader = shader.fragmentShader.replace( token, token + insert );
+
+	token = '#include <map_fragment>';
+
+	insert = /* glsl */`
+		diffuseColor *= texture2D( detailMap, vMapUv * 10.0 );
+	`;
+
+	shader.fragmentShader = shader.fragmentShader.replace( token, insert );
+
+};
+```
+
+> Any simple change from this makes the code increasingly complicated using `.onBeforeCompile`, the result we have today in the community is that we have countless types of parametric materials that do not communicate with each other, and that need to be updated periodically to be operating, limiting the creativity of modules to create unique materials in a simple way.
+
+TSL is also capable of encoding code into different outputs such as WGSL/GLSL - WebGPU/WebGL, in addition to optimizing the shader graph automatically and through codes that can be inserted within each Node. This allows the developer to focus on productivity and leave the graphical management part to the `Node System`.
+
 ## Constants and explicit conversions
 
 Input functions can be used to create contants and do explicit conversions.
@@ -41,7 +97,7 @@ Input functions can be used to create contants and do explicit conversions.
 Example:
 
 ```js
-import { color, vec2, positionWorld } from 'nodes/tsl';
+import { color, vec2, positionWorld } from 'three/tsl';
 
 // constant
 material.colorNode = color( 0x0066ff );
@@ -90,7 +146,7 @@ It is also possible to perform conversions using the `method chain`:
 Example:
 
 ```js
-import { positionWorld } from 'nodes/tsl';
+import { positionWorld } from 'three/tsl';
 
 // conversion
 material.colorNode = positionWorld.toVec2(); // result positionWorld.xy
