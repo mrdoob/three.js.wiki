@@ -134,7 +134,7 @@ For example:
 const normalView = varying( modelNormalMatrix.mul( normalLocal ) );
 
 // normalize will be executed in fragment stage
-// because .colorNode is a fragment stage slot as default
+// because .colorNode is fragment stage slot as default
 material.colorNode = normalView.normalize();
 ```
 
