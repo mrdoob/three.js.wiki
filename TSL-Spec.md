@@ -291,7 +291,7 @@ const positiveValue = abs( value ); // output: 1
 ### Tangent
 
 | Variable | Description | Type |
-| ------------- | ------------- | ------------- |
+| -- | -- | -- |
 | `tangentGeometry` | Tangent attribute of geometry. | `vec4` |
 | `tangentLocal` | Local variable for tangent. | `vec3` |
 | `tangentView` | Normalized view tangent. | `vec3` |
@@ -302,7 +302,7 @@ const positiveValue = abs( value ); // output: 1
 ### Bitangent
 
 | Variable | Description | Type |
-| ------------- | ------------- | ------------- |
+| -- | -- | -- |
 | `bitangentGeometry` | Normalized bitangent in geometry space. | `vec3` |
 | `bitangentLocal` | Normalized bitangent in local space. | `vec3` |
 | `bitangentView` | Normalized bitangent in view space. | `vec3` |
@@ -313,7 +313,7 @@ const positiveValue = abs( value ); // output: 1
 ### Camera
 
 | Variable | Description | Type |
-| ------------- | ------------- | ------------- |
+| -- | -- | -- |
 | `cameraNear` | Near plane distance of the camera. | `float` |
 | `cameraFar` | Far plane distance of the camera. | `float` |
 | `cameraLogDepth` | Logarithmic depth value for the camera. | `float` |
@@ -324,6 +324,13 @@ const positiveValue = abs( value ); // output: 1
 | `cameraNormalMatrix` | Normal matrix of the camera. | `mat3` |
 | `cameraPosition` | World position of the camera. | `vec3` |
 
+### Attributes
+
+| Function | Description | Type |
+| -- | -- | -- |
+| `attribute( name, type = null, defaultValue = null )` | Get the geometry attribute with specified name and type. | `any` |
+| `uv( index )` | UV attribute named 'uv' + index. | `vec2` |
+| `vertexColor( index )` | Vertex color node for the specified index. |
 
 ## Functions
 
