@@ -367,8 +367,8 @@ const positiveValue = abs( value ); // output: 1
 
 | Variable | Description | Type |
 | -- | -- | -- |
-| `directionToColor( node \| value )` | Converts direction vector to color. | `vec*` |
-| `colorToDirection( node \| value )` | Converts color to direction vector. | `vec*` |
+| `directionToColor( value )` | Converts direction vector to color. | `vec*` |
+| `colorToDirection( value )` | Converts color to direction vector. | `vec*` |
 
 ## Functions
 
