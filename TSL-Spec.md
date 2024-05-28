@@ -14,7 +14,7 @@ Other benefits that TSL brings besides simplifying shading creation is keeping t
 
 A `detail map` makes things look more real in games. It adds tiny details like cracks or bumps to surfaces, like walls, without making the game too complicated. Here we scale uv to improve resolution and multiply with a base texture
 
-### `TSL` approach
+#### `TSL` approach
 
 ```js
 import { texture, uv } from 'three/tsl'
@@ -26,7 +26,7 @@ material.colorNode = texture( albedoMap ).mul( detail );
 
 ***
 
-### `.onBeforeCompile()` approach
+#### `.onBeforeCompile()` approach
 
 ```js
 const material = new THREE.MeshStandardMaterial();
