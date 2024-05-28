@@ -363,6 +363,13 @@ const positiveValue = abs( value ); // output: 1
 | `spritesheetUV( count, uv = uv(), frame = float( 0 ) )` | Computes UV coordinates for a sprite sheet based on the number of frames, UV coordinates, and frame index. | `vec2` |
 | `equirectUV( direction = positionWorldDirection )` | Computes UV coordinates for equirectangular mapping based on the direction vector. | `vec2` |
 
+### Packing
+
+| Variable | Description | Type |
+| -- | -- | -- |
+| `directionToColor(node)` | Converts direction vector to color. | `vec*` |
+| `colorToDirection(node)` | Converts color to direction vector. | `vec*` |
+
 ## Functions
 
 ### `.toVar( name = null )`
