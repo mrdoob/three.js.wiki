@@ -313,8 +313,6 @@ const normalView = varying( modelNormalMatrix.mul( normalLocal ) );
 material.colorNode = normalView.normalize();
 ```
 
-***
-
 The first parameter of `varying` `modelNormalMatrix.mul( normalLocal )` will be executed in `vertex stage`, and the return from `varying()` will be a `varying` as we are used in WGSL/GLSL, this can optimize extra calculations in the `fragment stage`. The second parameter allows you to add a custom name to `varying`.
 
 If `varying()` is added only to `.positionNode`, it will only return a simple variable and varying will not be created.
