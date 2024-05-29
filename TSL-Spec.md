@@ -204,6 +204,41 @@ const b = float( 2 );
 const result = a.add( b ); // output: 3
 ```
 
+## Functions
+
+### `tslFn( function )`
+
+It is possible to use classic JS functions or a `tslFn()` interface. The main difference is that `tslFn()` creates a controllable environment, allowing the use of `stack` where you can use `assign` and `conditional`, while the classic function only allows inline approaches.
+
+Example:
+
+```js
+// tsl function
+export const oscSine = tslFn( [ timer = timerGlobal ] ) => {
+
+	return timer.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
+
+} );
+
+// inline function
+export const oscSine = ( timer = timerGlobal ) => timer.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
+```
+> Both above can be called with `oscSin( value  )`.
+
+TSL allows the entry of parameters as objects, this is useful in functions that have many optional arguments.
+
+Example:
+
+```js
+export const oscSine = tslFn( { timer = timerGlobal } ) => {
+
+	return timer.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
+
+} );
+
+const value = oscSine( { timer: value } );
+```
+
 ## Math
 
 | Name | Description |
