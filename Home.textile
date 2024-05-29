@@ -11,7 +11,7 @@
 [[Editor Manual]]
 
 *Three.js Shading Language*
-[[TSL Spec]]
+[[TSL]]
 
 *Three.js JSON format schema*
 [[JSON Geometry format 4]]
