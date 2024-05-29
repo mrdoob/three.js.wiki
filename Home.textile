@@ -10,14 +10,14 @@
 [[Dev Branch Examples]]
 [[Editor Manual]]
 
-*Three.js Shading Language*
-[[TSL]]
-
 *Three.js JSON format schema*
 [[JSON Geometry format 4]]
 [[JSON Texture format 4]]
 [[JSON Material format 4]]
 [[JSON Object/Scene format 4]]
+
+*Three.js Shading Language*
+[[TSL]]
 
 *Articles*
 [[Using SketchUp Models]]
