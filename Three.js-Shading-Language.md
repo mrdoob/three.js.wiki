@@ -1,5 +1,3 @@
-# Three.js Shading Language (WIP)
-
 ## Introduction
 
 ### Why TSL?
