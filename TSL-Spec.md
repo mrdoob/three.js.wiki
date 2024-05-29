@@ -407,10 +407,10 @@ const positiveValue = abs( value ); // output: 1
 
 | Variable | Description | Type |
 | -- | -- | -- |
-| `oscSine` | Generates a sine wave oscillation based on a timer. | `float` |
-| `oscSquare` | Generates a square wave oscillation based on a timer. | `float` |
-| `oscTriangle` | Generates a triangle wave oscillation based on a timer. | `float` |
-| `oscSawtooth` | Generates a sawtooth wave oscillation based on a timer. | `float` |
+| `oscSine()` | Generates a sine wave oscillation based on a timer. | `float` |
+| `oscSquare()` | Generates a square wave oscillation based on a timer. | `float` |
+| `oscTriangle()` | Generates a triangle wave oscillation based on a timer. | `float` |
+| `oscSawtooth()` | Generates a sawtooth wave oscillation based on a timer. | `float` |
 
 ## Functions
 
