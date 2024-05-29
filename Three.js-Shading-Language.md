@@ -49,7 +49,7 @@ Any simple change from this makes the code increasingly complicated using `.onBe
 With `TSL` the code would look like this:
 
 ```js
-import { texture, uv } from 'three/tsl'
+import { texture, uv } from 'three/tsl';
 
 const detail = texture( detailMap, uv().mul( 10 ) );
 
