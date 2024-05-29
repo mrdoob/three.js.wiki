@@ -209,7 +209,7 @@ It is also possible to create update events on `uniforms`, which can be defined 
 Example:
 
 ```js
-const posY = uniform( 0 );
+const posY = uniform( 0 ); // it's possible use uniform( 'number' )
 
 // or using event to be done automatically
 // { object } will be the current rendering object
