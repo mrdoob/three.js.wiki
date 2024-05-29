@@ -177,6 +177,17 @@ import { positionWorld } from 'three/tsl';
 material.colorNode = positionWorld.toVec2(); // result positionWorld.xy
 ```
 
+## Method chaining
+
+`Method chaining` will only be including operators, converters, math and some core functions. These functions, however, can be used on any `node`.
+
+Example:
+
+```js
+// it will invert the texture color
+material.colorNode = texture( map ).rgb.oneMinus();
+```
+
 ## Swizzle
 
 Swizzling is the technique that allows you to access, reorder, or duplicate the components of a vector using a specific notation within TSL. This is done by combining the identifiers:
