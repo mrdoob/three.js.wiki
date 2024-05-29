@@ -423,7 +423,7 @@ If `varying()` is added only to `.positionNode`, it will only return a simple va
 | `transformedNormal` | `normalLocal` | `vec3` |
 | `vWorldPosition` | `positionWorld` | `vec3` |
 | `vColor` | `vertexColor()` | `vec3` |
-| `vUv` or `uv` | `uv()` | `vec2` |
+| `vUv`\| `uv` | `uv()` | `vec2` |
 | `vNormal` | `normalView` | `vec3` |
 | `viewMatrix` | `cameraViewMatrix` | `mat4` |
 | `modelMatrix` | `modelWorldMatrix` | `mat4` |
