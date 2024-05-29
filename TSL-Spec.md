@@ -63,6 +63,24 @@ TSL is also capable of encoding code into different outputs such as WGSL/GLSL - 
 
 Another important feature of a graph shader is that we will no longer need to care about the sequence in which components are created, because the `Node System` will only declare and include it once. Let's assume that you import `positionWorld` into your code, even if another component uses it, the calculations performed to obtain `position world` will only be performed once, as is the case with any other renderer component such as: `normalWorld`, `modelPosition`, etc.
 
+### Architeture
+
+All `TSL` component is created from a `Node`. A `Node` allows it to communicate with any other, value conversions can be automatic or manual, a `Node` can receive the output value expected by the parent `Node` and modify its own output snippet.
+
+Since they are all components are extended from the `Node` class, it is possible to modulate them using `tree shaking`. In the shader construction process, the `Node` will have important information such as `geometry`, `material`, `renderer` as well as the `backend`, which can influence the type and value of output.
+
+The build process is based on three pillars: `setup`, `analyze` and `generate`.
+
+| | |
+| -- | -- |
+| `setup` | Use TSL to create a completely customized code for the `Node` output. A `Node` can use many others within itself, have countless inputs, but there will always be a single output. |
+| `analyze` | This proccess will check the `nodes` that were created in order to create useful information for `generate` the snippet, such as the need to create or not a cache/variable for optimizing a node. |
+| `generate` | An output of `string` will be sent to each `node` independently, the node will also be able to create code in the flow, supporting multiple lines. |
+
+`Node` also have a native update process invoked by the `update()` function, these events be called by `frame`, `render call` or `object draw`.
+
+It is also possible to serialize or deserialize a `Node` using `serialize()` and `deserialize()` functions.
+
 ## Constants and explicit conversions
 
 Input functions can be used to create contants and do explicit conversions.
