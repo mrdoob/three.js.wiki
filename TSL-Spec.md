@@ -175,27 +175,27 @@ It's possible use `xyzw`, `rgba` or `stpq`.
 | Name | Description |
 | -- | -- |
 | `.add( node \| value, ... )` | Return the addition of two or more value. |
-| `.sub( node \| value, ... )` | Return the subraction of two or more value. |
-| `.mul( node \| value, ... )` | Return the multiplication of two or more value. |
-| `.div( node \| value, ... )` | Return the division of two or more value. |
+| `.sub( node \| value )` | Return the subraction of two or more value. |
+| `.mul( node \| value )` | Return the multiplication of two or more value. |
+| `.div( node \| value )` | Return the division of two or more value. |
 | `.assign( node \| value )` | Assign one or more value to a and return the same. |
-| `remainder` | Computes the remainder of dividing the first node by the second. |
-| `equal` | Checks if two nodes are equal. |
-| `notEqual` | Checks if two nodes are not equal. |
-| `lessThan` | Checks if the first node is less than the second. |
-| `greaterThan` | Checks if the first node is greater than the second. |
-| `lessThanEqual` | Checks if the first node is less than or equal to the second. |
-| `greaterThanEqual` | Checks if the first node is greater than or equal to the second. |
-| `and` | Performs logical AND on two nodes. |
-| `or` | Performs logical OR on two nodes. |
-| `not` | Performs logical NOT on a node. |
-| `xor` | Performs logical XOR on two nodes. |
-| `bitAnd` | Performs bitwise AND on two nodes. |
-| `bitNot` | Performs bitwise NOT on a node. |
-| `bitOr` | Performs bitwise OR on two nodes. |
-| `bitXor` | Performs bitwise XOR on two nodes. |
-| `shiftLeft` | Shifts a node to the left. |
-| `shiftRight` | Shifts a node to the right. |
+| `.remainder( node \| value )` | Computes the remainder of dividing the first node by the second. |
+| `.equal( node \| value )` | Checks if two nodes are equal. |
+| `.notEqual( node \| value )` | Checks if two nodes are not equal. |
+| `.lessThan( node \| value )` | Checks if the first node is less than the second. |
+| `.greaterThan( node \| value )` | Checks if the first node is greater than the second. |
+| `.lessThanEqual( node \| value )` | Checks if the first node is less than or equal to the second. |
+| `.greaterThanEqual( node \| value )` | Checks if the first node is greater than or equal to the second. |
+| `.and( node \| value )` | Performs logical AND on two nodes. |
+| `.or( node \| value )` | Performs logical OR on two nodes. |
+| `.not( node \| value )` | Performs logical NOT on a node. |
+| `.xor` | Performs logical XOR on two nodes. |
+| `.bitAnd( node \| value )` | Performs bitwise AND on two nodes. |
+| `.bitNot( node \| value )` | Performs bitwise NOT on a node. |
+| `.bitOr( node \| value )` | Performs bitwise OR on two nodes. |
+| `.bitXor( node \| value )` | Performs bitwise XOR on two nodes. |
+| `.shiftLeft( node \| value )` | Shifts a node to the left. |
+| `.shiftRight( node \| value )` | Shifts a node to the right. |
 
 ```js
 const a = float( 1 );
