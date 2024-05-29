@@ -65,7 +65,7 @@ Another important feature of a graph shader is that we will no longer need to ca
 
 ### Architeture
 
-All `TSL` component is created from a `Node`. A `Node` allows it to communicate with any other, value conversions can be automatic or manual, a `Node` can receive the output value expected by the parent `Node` and modify its own output snippet.
+All `TSL` component is created from a `Node`. The `Node` allows it to communicate with any other, value conversions can be automatic or manual, a `Node` can receive the output value expected by the parent `Node` and modify its own output snippet.
 
 Since they are all components are extended from the `Node` class, it is possible to modulate them using `tree shaking`. In the shader construction process, the `Node` will have important information such as `geometry`, `material`, `renderer` as well as the `backend`, which can influence the type and value of output.
 
