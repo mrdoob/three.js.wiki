@@ -10,11 +10,11 @@ Other benefits that TSL brings besides simplifying shading creation is keeping t
 
 ### Example
 
-A `detail map` makes things look more real in games. It adds tiny details like cracks or bumps to surfaces, like walls. In this example we will scale uv to improve details when seen up close and multiply with a base texture
+A `detail map` makes things look more real in games. It adds tiny details like cracks or bumps to surfaces, like walls. In this example we will scale uv to improve details when seen up close and multiply with a base texture.
 
-#### `.onBeforeCompile()`
+#### Old
 
-Before `TSL` this is how the code would look like:
+This is how we would achieve that using `.onBeforeCompile()`:
 
 ```js
 const material = new THREE.MeshStandardMaterial();
@@ -44,7 +44,7 @@ material.onBeforeCompile = ( shader ) => {
 
 Any simple change from this makes the code increasingly complicated using `.onBeforeCompile`, the result we have today in the community is that we have countless types of parametric materials that do not communicate with each other, and that need to be updated periodically to be operating, limiting the creativity of modules to create unique materials in a simple way.
 
-#### `TSL`
+#### New
 
 With `TSL` the code would look like this:
 
