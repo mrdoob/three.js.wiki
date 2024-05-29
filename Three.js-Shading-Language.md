@@ -185,6 +185,19 @@ Uniforms are useful to update values of variables like colors, lighting, or tran
 | -- | -- |
 | `uniform( boolean \| number \| Color \| Vector2 \| Vector3 \| Vector4 \| Matrix3 \| Matrix4, type = null )` | Dynamic values. |
 
+Example:
+
+```js
+const posY = uniform( mesh.position.y );
+
+// it's possible use posY.value to update manualy the value
+posY.value = mesh.position.y;
+
+material.colorNode = posY;
+```
+
+### `uniform.on*Update()`
+
 It is also possible to create update events on `uniforms`, which can be defined by the user:
 
 | Name | Description |
@@ -197,9 +210,6 @@ Example:
 
 ```js
 const posY = uniform( mesh.position.y );
-
-// it's possible use posY.value to update manualy the value
-posY.value = mesh.position.y;
 
 // or using event to be done automatically
 // { object } will be the current rendering object
