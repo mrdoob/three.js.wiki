@@ -73,7 +73,7 @@ The build process is based on three pillars: `setup`, `analyze` and `generate`.
 
 | | |
 | -- | -- |
-| `setup` | Use `TSL` to create a completely customized code for the `Node` output. A `Node` can use many others within itself, have countless inputs, but there will always be a single output. |
+| `setup` | Use `TSL` to create a completely customized code for the `Node` output. The `Node` can use many others within itself, have countless inputs, but there will always be a single output. |
 | `analyze` | This proccess will check the `nodes` that were created in order to create useful information for `generate` the snippet, such as the need to create or not a cache/variable for optimizing a node. |
 | `generate` | An output of `string` will be sent to each `node` independently, the node will also be able to create code in the flow, supporting multiple lines. |
 
