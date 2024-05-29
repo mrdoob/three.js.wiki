@@ -446,7 +446,7 @@ const positiveValue = abs( value ); // output: 1
 | `reflectView` | Computes reflection direction in view space. | `vec3` |
 | `reflectVector` | Transforms the reflection direction to world space. | `vec3` |
 
-## UV
+## UV Utils
 
 | Name | Description | Type |
 | -- | -- | -- |
