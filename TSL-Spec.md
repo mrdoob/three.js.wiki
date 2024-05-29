@@ -403,6 +403,15 @@ const positiveValue = abs( value ); // output: 1
 | `hash( seed )` | Generates a hash value in the range [ 0, 1 ] from the given seed. | `float` |
 | `range( min, max )` | Generates a range `attribute` of values between min and max. | `any` |
 
+### Oscillators
+
+| Variable | Description | Type |
+| -- | -- | -- |
+| `oscSine` | Generates a sine wave oscillation based on a timer. | `float` |
+| `oscSquare` | Generates a square wave oscillation based on a timer. | `float` |
+| `oscTriangle` | Generates a triangle wave oscillation based on a timer. | `float` |
+| `oscSawtooth` | Generates a sawtooth wave oscillation based on a timer. | `float` |
+
 ## Functions
 
 ### `.toVar( name = null )`
