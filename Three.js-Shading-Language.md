@@ -202,6 +202,7 @@ const posY = uniform( mesh.position.y );
 posY.value = mesh.position.y;
 
 // or using event to be done automatically
+// { object } will be the current rendering object
 posY.onObjectUpdate( ( { object } ) => object.position.y );
 
 material.colorNode = posY;
