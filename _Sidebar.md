@@ -2,12 +2,12 @@
   * [Migration Guide](./Migration-Guide)
   * [Owners](./Owners)
   * [An introduction to using Git](./An-introduction-to-using-Git)
-  * [TSL Spec](./TSL-Spec)
   * [Dev Branch Examples](./Dev-Branch-Examples)
   * [JSON Geometry format 4](./JSON-Geometry-format-4)
   * [JSON Texture format 4](./JSON-Texture-format-4)
   * [JSON Material format 4](./JSON-Material-format-4)
   * [JSON Object Scene format 4](./JSON-Object-Scene-format-4)
+  * [TSL](./TSL)
   * [Using SketchUp Models](./Using-SketchUp-Models)
 
 
