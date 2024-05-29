@@ -16,8 +16,8 @@
 [[JSON Material format 4]]
 [[JSON Object/Scene format 4]]
 
-*Three.js Shading Language*
-"Spec":https://github.com/mrdoob/three.js/wiki/TSL
+*WebGPURenderer*
+[[Three.js Shading Language]]
 
 *Articles*
 [[Using SketchUp Models]]
