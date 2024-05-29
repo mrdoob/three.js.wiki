@@ -189,7 +189,7 @@ It's possible use `xyzw`, `rgba` or `stpq`.
 | `.and( node \| value )` | Performs logical AND on two nodes. |
 | `.or( node \| value )` | Performs logical OR on two nodes. |
 | `.not( node \| value )` | Performs logical NOT on a node. |
-| `.xor` | Performs logical XOR on two nodes. |
+| `.xor( node \| value )` | Performs logical XOR on two nodes. |
 | `.bitAnd( node \| value )` | Performs bitwise AND on two nodes. |
 | `.bitNot( node \| value )` | Performs bitwise NOT on a node. |
 | `.bitOr( node \| value )` | Performs bitwise OR on two nodes. |
