@@ -379,6 +379,12 @@ const positiveValue = abs( value ); // output: 1
 | `directionToColor( value )` | Converts direction vector to color. | `color` |
 | `colorToDirection( value )` | Converts color to direction vector. | `vec3` |
 
+### Random
+
+| Variable | Description | Type |
+| -- | -- | -- |
+| `range( minNode = float(), maxNode = float() )` | Generates a range of values between minNode and maxNode. | `any` |
+
 ## Functions
 
 ### `.toVar( name = null )`
