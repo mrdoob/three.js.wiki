@@ -232,7 +232,7 @@ Example:
 
 ```js
 // tsl function
-const oscSine = tslFn( [ timer = timerGlobal ] ) => {
+const oscSine = tslFn( ( [ timer = timerGlobal ] ) => {
 
 	return timer.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
 
@@ -248,7 +248,7 @@ TSL allows the entry of parameters as objects, this is useful in functions that 
 Example:
 
 ```js
-const oscSine = tslFn( { timer = timerGlobal } ) => {
+const oscSine = tslFn( ( { timer = timerGlobal } ) => {
 
 	return timer.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
 
