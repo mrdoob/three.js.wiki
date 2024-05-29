@@ -463,8 +463,8 @@ const positiveValue = abs( value ); // output: 1
 
 | Variable | Description | Type |
 | -- | -- | -- |
-| `remap` | Remaps a value from one range to another. | `any` |
-| `remapClamp` | Remaps a value from one range to another, with clamping. | `any` |
+| `remap( node, inLow, inHigh, outLow = float( 0 ), outHigh = float( 1 ) )` | Remaps a value from one range to another. | `any` |
+| `remapClamp( node, inLow, inHigh, outLow = float( 0 ), outHigh = float( 1 ) )` | Remaps a value from one range to another, with clamping. | `any` |
 
 ### Random
 
