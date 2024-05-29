@@ -131,7 +131,7 @@ material.colorNode = color( 0x0066ff );
 material.colorNode = vec2( positionWorld ); // result positionWorld.xy
 ```
 
-## Conversions
+## Conversion
 
 It is also possible to perform conversions using the `method chain`:
 
@@ -233,7 +233,7 @@ const b = float( 2 );
 const result = a.add( b ); // output: 3
 ```
 
-## Functions
+## Function
 
 ### `tslFn( function )`
 
