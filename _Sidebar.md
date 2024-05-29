@@ -7,7 +7,7 @@
   * [JSON Texture format 4](./JSON-Texture-format-4)
   * [JSON Material format 4](./JSON-Material-format-4)
   * [JSON Object Scene format 4](./JSON-Object-Scene-format-4)
-  * [TSL](./TSL)
+  * [Three.js Shading Language](./TSL)
   * [Using SketchUp Models](./Using-SketchUp-Models)
 
 
