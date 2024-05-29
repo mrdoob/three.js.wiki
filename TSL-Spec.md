@@ -389,12 +389,12 @@ const positiveValue = abs( value ); // output: 1
 | `spritesheetUV( count, uv = uv(), frame = float( 0 ) )` | Computes UV coordinates for a sprite sheet based on the number of frames, UV coordinates, and frame index. | `vec2` |
 | `equirectUV( direction = positionWorldDirection )` | Computes UV coordinates for equirectangular mapping based on the direction vector. | `vec2` |
 
-### Packing
+### Remap
 
 | Variable | Description | Type |
 | -- | -- | -- |
-| `directionToColor( value )` | Converts direction vector to color. | `color` |
-| `colorToDirection( value )` | Converts color to direction vector. | `vec3` |
+| `remap` | Remaps a value from one range to another. | `any` |
+| `remapClamp` | Remaps a value from one range to another, with clamping. | `any` |
 
 ### Random
 
@@ -411,6 +411,13 @@ const positiveValue = abs( value ); // output: 1
 | `oscSquare( timer = timerGlobal )` | Generates a square wave oscillation based on a timer. | `float` |
 | `oscTriangle( timer = timerGlobal )` | Generates a triangle wave oscillation based on a timer. | `float` |
 | `oscSawtooth( timer = timerGlobal )` | Generates a sawtooth wave oscillation based on a timer. | `float` |
+
+### Packing
+
+| Variable | Description | Type |
+| -- | -- | -- |
+| `directionToColor( value )` | Converts direction vector to color. | `color` |
+| `colorToDirection( value )` | Converts color to direction vector. | `vec3` |
 
 ## Functions
 
