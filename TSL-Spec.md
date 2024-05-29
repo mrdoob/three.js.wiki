@@ -354,25 +354,6 @@ const positiveValue = abs( value ); // output: 1
 | `modelViewPosition` | View position of the model. | `vec3` |
 | `modelWorldMatrixInverse` | Inverse world matrix of the model. | `mat4` |
 
-## Transitioning common GLSL properties to TSL
-
-| GLSL | TSL | Type |
-| -- | -- | -- |
-| `position` | `positionGeometry` | `vec3` |
-| `transformed` | `positionLocal` | `vec3` |
-| `transformedNormal` | `normalLocal` | `vec3` |
-| `vWorldPosition` | `positionWorld` | `vec3` |
-| `vColor` | `vertexColor()` | `vec3` |
-| `vUv` or `uv` | `uv()` | `vec2` |
-| `vNormal` | `normalView` | `vec3` |
-| `viewMatrix` | `cameraViewMatrix` | `mat4` |
-| `modelMatrix` | `modelWorldMatrix` | `mat4` |
-| `modelViewMatrix` | `modelViewMatrix` | `mat4` |
-| `projectionMatrix` | `cameraProjectionMatrix` | `mat4` |
-| | |
-| `diffuseColor` | `material.colorNode` | `vec4` |
-| `gl_FragColor` | `material.fragmentNode` | `vec4` |
-
 ## Utils
 
 ### Reflect
@@ -432,3 +413,22 @@ material.colorNode = normalView.normalize();
 The first parameter of `varying` `modelNormalMatrix.mul( normalLocal )` will be executed in `vertex stage`, and the return from `varying()` will be a `varying` as we are used in WGSL/GLSL, this can optimize extra calculations in the `fragment stage`. The second parameter allows you to add a custom name to `varying`.
 
 If `varying()` is added only to `.positionNode`, it will only return a simple variable and varying will not be created.
+
+## Transitioning common GLSL properties to TSL
+
+| GLSL | TSL | Type |
+| -- | -- | -- |
+| `position` | `positionGeometry` | `vec3` |
+| `transformed` | `positionLocal` | `vec3` |
+| `transformedNormal` | `normalLocal` | `vec3` |
+| `vWorldPosition` | `positionWorld` | `vec3` |
+| `vColor` | `vertexColor()` | `vec3` |
+| `vUv` or `uv` | `uv()` | `vec2` |
+| `vNormal` | `normalView` | `vec3` |
+| `viewMatrix` | `cameraViewMatrix` | `mat4` |
+| `modelMatrix` | `modelWorldMatrix` | `mat4` |
+| `modelViewMatrix` | `modelViewMatrix` | `mat4` |
+| `projectionMatrix` | `cameraProjectionMatrix` | `mat4` |
+| | |
+| `diffuseColor` | `material.colorNode` | `vec4` |
+| `gl_FragColor` | `material.fragmentNode` | `vec4` |
