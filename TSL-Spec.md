@@ -77,7 +77,7 @@ The build process is based on three pillars: `setup`, `analyze` and `generate`.
 | `analyze` | This proccess will check the `nodes` that were created in order to create useful information for `generate` the snippet, such as the need to create or not a cache/variable for optimizing a node. |
 | `generate` | An output of `string` will be sent to each `node` independently, the node will also be able to create code in the flow, supporting multiple lines. |
 
-`Node` also have a native update process invoked by the `update()` function, these events be called by `frame`, `render call` or `object draw`.
+`Node` also have a native update process invoked by the `update()` function, these events be called by `frame`, `render call` and `object draw`.
 
 It is also possible to serialize or deserialize a `Node` using `serialize()` and `deserialize()` functions.
 
