@@ -20,7 +20,7 @@ import { texture, uv } from 'three/tsl'
 const detail = texture( detailMap, uv().mul( 10 ) );
 
 const material = new MeshStandardNodeMaterial();
-material.colorNode = texture( albedoMap ).mul( detail );
+material.colorNode = texture( colorMap ).mul( detail );
 ```
 
 ***
@@ -29,7 +29,7 @@ material.colorNode = texture( albedoMap ).mul( detail );
 
 ```js
 const material = new THREE.MeshStandardMaterial();
-material.map = albedoMap;
+material.map = colorMap;
 material.onBeforeCompile = ( shader ) => {
 
 	shader.uniforms.detailMap = { value: detailMap };
