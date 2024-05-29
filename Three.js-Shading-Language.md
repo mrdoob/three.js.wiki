@@ -177,6 +177,36 @@ import { positionWorld } from 'three/tsl';
 material.colorNode = positionWorld.toVec2(); // result positionWorld.xy
 ```
 
+## Uniform
+
+Uniforms are useful to update values of variables like colors, lighting, or transformations without having to recreate the shader program. They are the true variables from a CPU's point of view.
+
+| Name | Description |
+| -- | -- |
+| `uniform( boolean \| number \| Color \| Vector2 \| Vector3 \| Vector4 \| Matrix3 \| Matrix4, type = null )` | Dynamic values. |
+
+It is also possible to create update events on `uniforms`, which can be defined by the user:
+
+| Name | Description |
+| -- | -- |
+| `.onObjectUpdate( function )` | It will be updated every time an object like `Mesh` is rendered with this `node` in `Material`. |
+| `.onRenderUpdate( function )` | It will be updated once per render, common and shared materials, fog, tone mapping, etc. |
+| `.onFrameUpdate( function )` | It will be updated only once per frame, recommended for values ​​that will be updated only once per frame, regardless of when `render pass` the frame has, cases like `timer` for example. |
+
+Example:
+
+```js
+const posY = uniform( mesh.position.y );
+
+// it's possible use posY.value to update manualy the value
+posY.value = mesh.position.y;
+
+// or using event to be done automatically
+posY.onObjectUpdate( ( { object } ) => object.position.y );
+
+material.colorNode = posY;
+```
+
 ## Method chaining
 
 `Method chaining` will only be including operators, converters, math and some core functions. These functions, however, can be used on any `node`.
