@@ -420,14 +420,6 @@ const positiveValue = abs( value ); // output: 1
 | `cameraNormalMatrix` | Normal matrix of the camera. | `mat3` |
 | `cameraPosition` | World position of the camera. | `vec3` |
 
-### Texture
-
-| Name | Description | Type |
-| -- | -- | -- |
-| `texture( texture, uv = uv(), level = null )` | Retrieves texels from a texture. | `vec4` |
-| `cubeTexture( texture, uvw = reflectVector, level = null )` | Retrieves texels from a cube texture. | `vec4` |
-| `triplanarTexture( textureX, textureY = null, textureZ = null, scale = float( 1 ), position = positionLocal, normal = normalLocal )` | Computes texture using triplanar mapping based on provided parameters. | `vec4` |
-
 ### Model
 
 | Name | Description | Type |
@@ -440,6 +432,14 @@ const positiveValue = abs( value ); // output: 1
 | `modelScale` | Scale of the model. | `vec3` |
 | `modelViewPosition` | View position of the model. | `vec3` |
 | `modelWorldMatrixInverse` | Inverse world matrix of the model. | `mat4` |
+
+### Texture
+
+| Name | Description | Type |
+| -- | -- | -- |
+| `texture( texture, uv = uv(), level = null )` | Retrieves texels from a texture. | `vec4` |
+| `cubeTexture( texture, uvw = reflectVector, level = null )` | Retrieves texels from a cube texture. | `vec4` |
+| `triplanarTexture( textureX, textureY = null, textureZ = null, scale = float( 1 ), position = positionLocal, normal = normalLocal )` | Computes texture using triplanar mapping based on provided parameters. | `vec4` |
 
 ## Utils
 
