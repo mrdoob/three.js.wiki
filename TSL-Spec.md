@@ -59,7 +59,7 @@ material.onBeforeCompile = ( shader ) => {
 
 ***
 
-TSL is also capable of encoding code into different outputs such as WGSL/GLSL - WebGPU/WebGL, in addition to optimizing the shader graph automatically and through codes that can be inserted within each Node. This allows the developer to focus on productivity and leave the graphical management part to the `Node System`.
+`TSL` is also capable of encoding code into different outputs such as `WGSL`/`GLSL` - `WebGPU`/`WebGL`, in addition to optimizing the shader graph automatically and through codes that can be inserted within each `Node`. This allows the developer to focus on productivity and leave the graphical management part to the `Node System`.
 
 Another important feature of a graph shader is that we will no longer need to care about the sequence in which components are created, because the `Node System` will only declare and include it once. Let's assume that you import `positionWorld` into your code, even if another component uses it, the calculations performed to obtain `position world` will only be performed once, as is the case with any other renderer component such as: `normalWorld`, `modelPosition`, etc.
 
@@ -73,7 +73,7 @@ The build process is based on three pillars: `setup`, `analyze` and `generate`.
 
 | | |
 | -- | -- |
-| `setup` | Use TSL to create a completely customized code for the `Node` output. A `Node` can use many others within itself, have countless inputs, but there will always be a single output. |
+| `setup` | Use `TSL` to create a completely customized code for the `Node` output. A `Node` can use many others within itself, have countless inputs, but there will always be a single output. |
 | `analyze` | This proccess will check the `nodes` that were created in order to create useful information for `generate` the snippet, such as the need to create or not a cache/variable for optimizing a node. |
 | `generate` | An output of `string` will be sent to each `node` independently, the node will also be able to create code in the flow, supporting multiple lines. |
 
