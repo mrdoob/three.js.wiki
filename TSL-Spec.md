@@ -242,7 +242,7 @@ const value = oscSine( { timer: value } );
 > If you want to use an export function compatible with `tree shake`, remember to use `/*#__PURE__*/`
 
 ```js
-export const oscSine = /*#__PURE__*/ tslFn( { timer = timerGlobal } ) => timer.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 ) );
+export const oscSawtooth = /*#__PURE__*/ tslFn( { timer = timerGlobal } ) => timer.fract() );
 ```
 
 ## Math
