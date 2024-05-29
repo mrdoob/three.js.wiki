@@ -179,6 +179,23 @@ It's possible use `xyzw`, `rgba` or `stpq`.
 | `.mul( node \| value, ... )` | Return the multiplication of two or more value. |
 | `.div( node \| value, ... )` | Return the division of two or more value. |
 | `.assign( node \| value )` | Assign one or more value to a and return the same. |
+| `remainder` | Computes the remainder of dividing the first node by the second. |
+| `equal` | Checks if two nodes are equal. |
+| `notEqual` | Checks if two nodes are not equal. |
+| `lessThan` | Checks if the first node is less than the second. |
+| `greaterThan` | Checks if the first node is greater than the second. |
+| `lessThanEqual` | Checks if the first node is less than or equal to the second. |
+| `greaterThanEqual` | Checks if the first node is greater than or equal to the second. |
+| `and` | Performs logical AND on two nodes. |
+| `or` | Performs logical OR on two nodes. |
+| `not` | Performs logical NOT on a node. |
+| `xor` | Performs logical XOR on two nodes. |
+| `bitAnd` | Performs bitwise AND on two nodes. |
+| `bitNot` | Performs bitwise NOT on a node. |
+| `bitOr` | Performs bitwise OR on two nodes. |
+| `bitXor` | Performs bitwise XOR on two nodes. |
+| `shiftLeft` | Shifts a node to the left. |
+| `shiftRight` | Shifts a node to the right. |
 
 ```js
 const a = float( 1 );
