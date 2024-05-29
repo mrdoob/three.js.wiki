@@ -355,9 +355,7 @@ const positiveValue = abs( value ); // output: 1
 | `cubeTexture( texture, uvw = reflectVector, level = null )` | Retrieves texels from a cube texture. | `vec4` |
 | `triplanarTexture( textureX, textureY = null, textureZ = null, scale = float( 1 ), position = positionLocal, normal = normalLocal )` | Computes texture using triplanar mapping based on provided parameters. | `vec4` |
 
-## Inputs
-
-### Attributes
+## Attributes
 
 | Name | Description | Type |
 | -- | -- | -- |
@@ -365,7 +363,7 @@ const positiveValue = abs( value ); // output: 1
 | `uv( index = 0 )` | UV attribute named `uv + index`. | `vec2` |
 | `vertexColor( index = 0 )` | Vertex color node for the specified index. | `color` |
 
-### Position
+## Position
 
 | Name | Description | Type |
 | -- | -- | -- |
@@ -378,7 +376,7 @@ const positiveValue = abs( value ); // output: 1
 
 > `positionLocal` represents the position after modifications made by `skinning`, `morpher`, etc.
 
-### Normal
+## Normal
 
 | Name | Description | Type |
 | -- | -- | -- |
@@ -392,7 +390,7 @@ const positiveValue = abs( value ); // output: 1
 
 > `transformed*` represents the normal after modifications made by `skinning`, `morpher`, etc.
 
-### Tangent
+## Tangent
 
 | Name | Description | Type |
 | -- | -- | -- |
@@ -414,7 +412,7 @@ const positiveValue = abs( value ); // output: 1
 | `transformedBitangentView` | Normalized transformed bitangent in view space. | `vec3` |
 | `transformedBitangentWorld` | Normalized transformed bitangent in world space. | `vec3` |
 
-### Camera
+## Camera
 
 | Name | Description | Type |
 | -- | -- | -- |
@@ -428,7 +426,7 @@ const positiveValue = abs( value ); // output: 1
 | `cameraNormalMatrix` | Normal matrix of the camera. | `mat3` |
 | `cameraPosition` | World position of the camera. | `vec3` |
 
-### Model
+## Model
 
 | Name | Description | Type |
 | -- | -- | -- |
@@ -441,16 +439,14 @@ const positiveValue = abs( value ); // output: 1
 | `modelViewPosition` | View position of the model. | `vec3` |
 | `modelWorldMatrixInverse` | Inverse world matrix of the model. | `mat4` |
 
-## Utils
-
-### Reflect
+## Reflect
 
 | Name | Description | Type |
 | -- | -- | -- |
 | `reflectView` | Computes reflection direction in view space. | `vec3` |
 | `reflectVector` | Transforms the reflection direction to world space. | `vec3` |
 
-### UV
+## UV
 
 | Name | Description | Type |
 | -- | -- | -- |
@@ -459,21 +455,21 @@ const positiveValue = abs( value ); // output: 1
 | `spritesheetUV( count, uv = uv(), frame = float( 0 ) )` | Computes UV coordinates for a sprite sheet based on the number of frames, UV coordinates, and frame index. | `vec2` |
 | `equirectUV( direction = positionWorldDirection )` | Computes UV coordinates for equirectangular mapping based on the direction vector. | `vec2` |
 
-### Interpolation
+## Interpolation
 
 | Variable | Description | Type |
 | -- | -- | -- |
 | `remap( node, inLow, inHigh, outLow = float( 0 ), outHigh = float( 1 ) )` | Remaps a value from one range to another. | `any` |
 | `remapClamp( node, inLow, inHigh, outLow = float( 0 ), outHigh = float( 1 ) )` | Remaps a value from one range to another, with clamping. | `any` |
 
-### Random
+## Random
 
 | Variable | Description | Type |
 | -- | -- | -- |
 | `hash( seed )` | Generates a hash value in the range [ 0, 1 ] from the given seed. | `float` |
 | `range( min, max )` | Generates a range `attribute` of values between min and max. Attribute randomization is useful when you want to randomize values ​​between instances and not between pixels. | `any` |
 
-### Oscillator
+## Oscillator
 
 | Variable | Description | Type |
 | -- | -- | -- |
@@ -482,7 +478,7 @@ const positiveValue = abs( value ); // output: 1
 | `oscTriangle( timer = timerGlobal )` | Generates a triangle wave oscillation based on a timer. | `float` |
 | `oscSawtooth( timer = timerGlobal )` | Generates a sawtooth wave oscillation based on a timer. | `float` |
 
-### Packing
+## Packing
 
 | Variable | Description | Type |
 | -- | -- | -- |
