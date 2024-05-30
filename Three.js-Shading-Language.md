@@ -565,6 +565,15 @@ const positiveValue = abs( value ); // output: 1
 | `viewportCoordinate` | Returns the viewport coordinate. | `vec2` |
 | `viewportResolution` | Returns the viewport resolution. | `vec2` |
 
+## Blend Mode
+
+| Variable | Description | Type |
+| -- | -- | -- |
+| `burn( a, b )` | Returns the burn blend mode. | `color` |
+| `dodge( a, b )` | Returns the dodge blend mode. | `color` |
+| `overlay( a, b )` | Returns the overlay blend mode. | `color` |
+| `screen( a, b )` | Returns the screen blend mode. | `color` |
+
 ## Reflect
 
 | Name | Description | Type |
