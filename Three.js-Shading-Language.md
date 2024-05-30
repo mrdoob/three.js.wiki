@@ -319,8 +319,6 @@ export const oscSawtooth = /*@__PURE__*/ tslFn( ( [ timer = timerGlobal ] ) => t
 
 | Name | Description |
 | -- | -- |
-| `PI` | The value of π (pi). |
-| `PI2` | The value of 2π (two pi). |
 | `EPSION` | A small value used to handle floating-point precision errors. |
 | `INFINITY` | Represent infinity. |
 | | |
