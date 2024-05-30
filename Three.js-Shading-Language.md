@@ -216,6 +216,80 @@ posY.onObjectUpdate( ( { object } ) => object.position.y );
 material.colorNode = posY;
 ```
 
+## Conditional
+
+### If-else
+
+`If-else` conditionals can be used within `tsnFn()`. Conditionals in `TSL` are built using the `If` function:
+
+```js
+If( conditional, function )
+.elseif( conditional, function )
+.else( function )
+```
+> Notice here the `i` in `If` is capitalized.
+
+Example:
+
+In this example below, we will limit the y position of the geometry to 10.
+
+```js
+const limitPosition = tslFn( ( { position } ) => {
+
+	const limit = 10;
+
+	// Convert to variable using `.toVar()` to be able to use assignments.
+	const result = position.toVec3().toVar();
+
+	If( result.y.greaterThan( limit ), () => {
+
+		position.y = limit;
+
+	} );
+
+	return result;
+
+} );
+
+material.positionNode = limitPosition( { position: positionLocal } );
+```
+
+Example using `elseif`:
+
+```js
+const limitPosition = tslFn( ( { position } ) => {
+
+	const limit = 10;
+
+	// Convert to variable using `.toVar()` to be able to use assignments.
+	const result = position.toVec3().toVar();
+
+	If( result.y.greaterThan( limit ), () => {
+
+		position.y = limit;
+
+	} ).elseif( result.y.lessThan( limit ), () => {
+
+		position.y = limit;
+
+	} );
+
+	return result;
+
+} );
+
+material.positionNode = limitPosition( { position: positionLocal } );
+```
+
+### Ternary
+
+Different from `if-else`, a ternary conditional will return a value and can be used outside of `tslFn()`.
+
+```js
+const result = cond( value.greaterThan( 1 ), 1.0, value );
+```
+> Equivalent in JavaScript should be: `value > 1 ? 1.0 : value`
+
 ## Method chaining
 
 `Method chaining` will only be including operators, converters, math and some core functions. These functions, however, can be used on any `node`.
