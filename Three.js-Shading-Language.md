@@ -216,19 +216,6 @@ posY.onObjectUpdate( ( { object } ) => object.position.y );
 material.colorNode = posY;
 ```
 
-## Method chaining
-
-`Method chaining` will only be including operators, converters, math and some core functions. These functions, however, can be used on any `node`.
-
-Example:
-
-`onMinus()` is a mathematical function like `abs()`, `sin()`. This example uses `.onMinus()` as a built-in function in the class that returns a new class component and not as a classic C function like `oneMinus( texture( map ).rgb )`, it is called `method chaining`.
-
-```js
-// it will invert the texture color
-material.colorNode = texture( map ).rgb.oneMinus();
-```
-
 ## Swizzle
 
 Swizzling is the technique that allows you to access, reorder, or duplicate the components of a vector using a specific notation within TSL. This is done by combining the identifiers:
@@ -458,6 +445,19 @@ const value = float( -1 );
 
 // It's possible use `value.abs()` too.
 const positiveValue = abs( value ); // output: 1
+```
+
+## Method chaining
+
+`Method chaining` will only be including operators, converters, math and some core functions. These functions, however, can be used on any `node`.
+
+Example:
+
+`onMinus()` is a mathematical function like `abs()`, `sin()`. This example uses `.onMinus()` as a built-in function in the class that returns a new class component and not as a classic C function like `oneMinus( texture( map ).rgb )`, it is called `method chaining`.
+
+```js
+// it will invert the texture color
+material.colorNode = texture( map ).rgb.oneMinus();
 ```
 
 ## Texture
