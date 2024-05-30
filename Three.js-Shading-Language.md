@@ -65,9 +65,7 @@ Let's say that you import `positionWorld` into your code, even if another compon
 
 ### Architeture
 
-All `TSL` components are created from a `Node`. The `Node` allows it to communicate with any other, value conversions can be automatic or manual, a `Node` can receive the output value expected by the parent `Node` and modify its own output snippet.
-
-Since they are all components are extended from the `Node` class, it is possible to modulate them using `tree shaking`. In the shader construction process, the `Node` will have important information such as `geometry`, `material`, `renderer` as well as the `backend`, which can influence the type and value of output.
+All `TSL` components are extended from a `Node` class. The `Node` allows it to communicate with any other, value conversions can be automatic or manual, a `Node` can receive the output value expected by the parent `Node` and modify its own output snippet. It's possible to modulate them using `tree shaking` in the shader construction process, the `Node` will have important information such as `geometry`, `material`, `renderer` as well as the `backend`, which can influence the type and value of output.
 
 The build process is based on three pillars: `setup`, `analyze` and `generate`.
 
