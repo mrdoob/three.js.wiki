@@ -293,7 +293,7 @@ const oscSine = tslFn( ( [ timer = timerGlobal ] ) => {
 // inline function
 export const oscSine = ( timer = timerGlobal ) => timer.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
 ```
-> Both above can be called with `oscSin( value  )`.
+> Both above can be called with `oscSin( value )`.
 
 TSL allows the entry of parameters as objects, this is useful in functions that have many optional arguments.
 
