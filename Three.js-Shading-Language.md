@@ -131,7 +131,7 @@ material.colorNode = vec2( positionWorld ); // result positionWorld.xy
 
 ## Conversion
 
-It is also possible to perform conversions using the `method chain`:
+It is also possible to perform conversions using the `method chaining`:
 
 | Name | Returns a constant or conversion of type: |
 | -- | -- |
@@ -221,6 +221,8 @@ material.colorNode = posY;
 `Method chaining` will only be including operators, converters, math and some core functions. These functions, however, can be used on any `node`.
 
 Example:
+
+`onMinus()` is a mathematical function like `abs()`, `sin()`. This example uses `.onMinus()` as a built-in function in the class that returns a new class component and not as a classic C function like `oneMinus( texture( map ).rgb )`, it is called `method chaining`.
 
 ```js
 // it will invert the texture color
