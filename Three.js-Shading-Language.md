@@ -552,6 +552,19 @@ const positiveValue = abs( value ); // output: 1
 | `modelViewPosition` | View position of the model. | `vec3` |
 | `modelWorldMatrixInverse` | Inverse world matrix of the model. | `mat4` |
 
+## Viewport
+
+| Variable | Description | Type |
+| -- | -- | -- |
+| `viewportTopLeft` | Returns the top-left `uv` of the viewport. | `vec2` |
+| `viewportBottomLeft` | Returns the bottom-left `uv` of the viewport. | `vec2` |
+| `viewportTopRight` | Returns the top-right `uv` of the viewport. | `vec2` |
+| `viewportBottomRight` | Returns the bottom-right `uv` of the viewport. | `vec2` |
+| | |
+| `viewport` | Returns the viewport dimension. | `vec4` |
+| `viewportCoordinate` | Returns the viewport coordinate. | `vec2` |
+| `viewportResolution` | Returns the viewport resolution. | `vec2` |
+
 ## Reflect
 
 | Name | Description | Type |
