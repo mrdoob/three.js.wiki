@@ -4,7 +4,7 @@
 
 Creating shaders has always been an advanced step for most developers, many game creators have never created GLSL code from scratch. The shader graph solution adopted today by the industry has allowed developers more focused on dynamics to create the necessary graphic effects to meet the demands of their projects.
 
-The aim of the project is to create an easy-to-use, even if for this we need to create complexity behind, this happened initially with `Renderer` and now with the `TSL`.
+The aim of the project is to create an easy-to-use, optimized, environment for shader creation. Even if for this we need to create complexity behind, this happened initially with `Renderer` and now with the `TSL`.
 
 Other benefits that TSL brings besides simplifying shading creation is keeping the `renderer agnostic`, while all the complexity of a material can be imported into different modules and use `tree shaking` without breaking during the process.
 
