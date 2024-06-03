@@ -42,7 +42,7 @@ material.onBeforeCompile = ( shader ) => {
 };
 ```
 
-Any simple change from this makes the code increasingly complicated using `.onBeforeCompile`, the result we have today in the community is that we have countless types of parametric materials that do not communicate with each other, and that need to be updated periodically to be operating, limiting the creativity to create unique materials reusing modules in a simple way.
+Any simple change from this makes the code increasingly complicated using `.onBeforeCompile`, the result we have today in the community are countless types of parametric materials that do not communicate with each other, and that need to be updated periodically to be operating, limiting the creativity to create unique materials reusing modules in a simple way.
 
 #### New
 
