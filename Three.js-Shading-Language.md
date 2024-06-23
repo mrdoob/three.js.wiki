@@ -296,7 +296,7 @@ const oscSine = tslFn( ( { timer = timerGlobal } ) => {
 const value = oscSine( { timer: value } );
 ```
 
-> If you want to use an export function compatible with `tree shaking`, remember to use `/*@__PURE__*/`
+If you want to use an export function compatible with `tree shaking`, remember to use `/*@__PURE__*/`
 
 ```js
 export const oscSawtooth = /*@__PURE__*/ tslFn( ( [ timer = timerGlobal ] ) => timer.fract() );
