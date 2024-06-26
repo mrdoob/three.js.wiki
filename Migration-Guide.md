@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 165 → r166
+
+- No migration tasks required.
+
 ## 164 → r165
 
 - The signature of `WebGLRenderer.copyTextureToTexture()` and `WebGLRenderer.copyTextureToTexture3D()` has changed. It is now `copyTextureToTexture( srcTexture, dstTexture, srcRegion = null, dstPosition = null, level = 0 )`. For more information, check out the examples [webgl_materials_texture_partialupdate](https://threejs.org/examples/webgl_materials_texture_partialupdate) and [webgl2_materials_texture3d_partialupdate](https://threejs.org/examples/webgl2_materials_texture3d_partialupdate).
