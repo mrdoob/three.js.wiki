@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 166 → r167
+
+- The imports of `WebGPURenderer` and TSL have changed. Please read https://github.com/mrdoob/three.js/pull/28650 for all details.
+
 ## 165 → r166
 
 - No migration tasks required.
