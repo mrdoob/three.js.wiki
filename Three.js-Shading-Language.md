@@ -73,7 +73,7 @@ The build process is based on three pillars: `setup`, `analyze` and `generate`.
 | -- | -- |
 | `setup` | Use `TSL` to create a completely customized code for the `Node` output. The `Node` can use many others within itself, have countless inputs, but there will always be a single output. |
 | `analyze` | This proccess will check the `nodes` that were created in order to create useful information for `generate` the snippet, such as the need to create or not a cache/variable for optimizing a node. |
-| `generate` | An output of `string` will be sent to each `node` independently, the node will also be able to create code in the flow, supporting multiple lines. |
+| `generate` | An output of `string` will be returned from each `node`. Any node will also be able to create code in the flow of shader, supporting multiple lines. |
 
 `Node` also have a native update process invoked by the `update()` function, these events be called by `frame`, `render call` and `object draw`.
 
