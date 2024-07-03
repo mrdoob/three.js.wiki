@@ -1,3 +1,26 @@
+- [Introduction](#introduction)
+  - [Why TSL?](#why-tsl)
+  - [Example](#example)
+  - [Architecture](#architecture)
+- [Constants and explicit conversions](#constants-and-explicit-conversions)
+- [Conversions](#conversions)
+- [Uniform](#uniform)
+  - [onUpdate](#uniformonupdate)
+- [Swizzle](#swizzle)
+- [Operators](#operators)
+- [Function](#function)
+- [Conditional](#conditional)
+  - [If-else](#if-else)
+  - [Ternary](#ternary)
+- [Math](#math)
+- [Method chaining](#method-chaining)
+- [Texture](#texture)
+- [Attributes](#attributes)
+- [Position](#position)
+- [Normal](#normal)
+- [Tangent](#tangent)
+- [Bitangent](#bitangent)
+
 ## Introduction
 
 ### Why TSL?
@@ -63,7 +86,7 @@ Another important feature of a graph shader is that we will no longer need to ca
 
 Let's say that you import `positionWorld` into your code, even if another component uses it, the calculations performed to obtain `position world` will only be performed once, as is the case with any other renderer component such as: `normalWorld`, `modelPosition`, etc.
 
-### Architeture
+### Architecture
 
 All `TSL` components are extended from `Node` class. The `Node` allows it to communicate with any other, value conversions can be automatic or manual, a `Node` can receive the output value expected by the parent `Node` and modify its own output snippet. It's possible to modulate them using `tree shaking` in the shader construction process, the `Node` will have important information such as `geometry`, `material`, `renderer` as well as the `backend`, which can influence the type and value of output.
 
@@ -129,7 +152,7 @@ material.colorNode = color( 0x0066ff );
 material.colorNode = vec2( positionWorld ); // result positionWorld.xy
 ```
 
-## Conversion
+## Conversions
 
 It is also possible to perform conversions using the `method chaining`:
 
