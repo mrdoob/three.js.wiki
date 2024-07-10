@@ -5,6 +5,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 ## 166 → r167
 
 - The imports of `WebGPURenderer` and TSL have changed. Please read https://github.com/mrdoob/three.js/pull/28650 for all details.
+- Please load HDRJPEG/Ultra HDR textures with `UltraHDRLoader` now.
 
 ## 165 → r166
 
