@@ -6,7 +6,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 - The imports of `WebGPURenderer` and TSL have changed. Please read https://github.com/mrdoob/three.js/pull/28650 for all details.
 - Please load HDRJPEG/Ultra HDR textures with `UltraHDRLoader` now.
-- The script `utils/packLDrawModel.js` has been renamed to `packLDrawModel.mjs`.
+- The script `utils/packLDrawModel.js` has been renamed to `utils/packLDrawModel.mjs`.
 
 ## 165 → r166
 
