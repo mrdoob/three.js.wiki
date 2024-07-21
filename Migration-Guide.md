@@ -10,7 +10,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 165 → r166
 
-- No migration tasks required.
+- When adding a new geometry to `BatchedMesh` you must now call `addInstance` to enable the object to render.
 
 ## 164 → r165
 
