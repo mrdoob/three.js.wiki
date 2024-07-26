@@ -2,7 +2,7 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
-## 166 → r167
+## 167 → r168
 
 - The TSL function `uniforms()` has been renamed to `uniformArray()`.
 
