@@ -20,6 +20,18 @@
 - [Normal](#normal)
 - [Tangent](#tangent)
 - [Bitangent](#bitangent)
+- [Camera](#bitangent)
+- [Model](#bitangent)
+- [Viewport](#bitangent)
+- [Bitangent](#bitangent)
+- [Blend Mode](#blend-mode)
+- [Reflect](#reflect)
+- [UV Utils](#uv-utils)
+- [Interpolation](#interpolation)
+- [Random](#random)
+- [Oscillator](#oscillator)
+- [Packing](#packing)
+- [Functions](#functions)
 
 ## Introduction
 
@@ -286,15 +298,15 @@ const result = a.add( b ); // output: 3
 
 ## Function
 
-### `tslFn( function )`
+### `Fn( function )`
 
-It is possible to use classic JS functions or a `tslFn()` interface. The main difference is that `tslFn()` creates a controllable environment, allowing the use of `stack` where you can use `assign` and `conditional`, while the classic function only allows inline approaches.
+It is possible to use classic JS functions or a `Fn()` interface. The main difference is that `Fn()` creates a controllable environment, allowing the use of `stack` where you can use `assign` and `conditional`, while the classic function only allows inline approaches.
 
 Example:
 
 ```js
 // tsl function
-const oscSine = tslFn( ( [ timer = timerGlobal ] ) => {
+const oscSine = Fn( ( [ timer = timerGlobal ] ) => {
 
 	return timer.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
 
@@ -310,7 +322,7 @@ TSL allows the entry of parameters as objects, this is useful in functions that 
 Example:
 
 ```js
-const oscSine = tslFn( ( { timer = timerGlobal } ) => {
+const oscSine = Fn( ( { timer = timerGlobal } ) => {
 
 	return timer.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
 
@@ -322,7 +334,7 @@ const value = oscSine( { timer: value } );
 If you want to use an export function compatible with `tree shaking`, remember to use `/*@__PURE__*/`
 
 ```js
-export const oscSawtooth = /*@__PURE__*/ tslFn( ( [ timer = timerGlobal ] ) => timer.fract() );
+export const oscSawtooth = /*@__PURE__*/ Fn( ( [ timer = timerGlobal ] ) => timer.fract() );
 ```
 
 ## Conditional
