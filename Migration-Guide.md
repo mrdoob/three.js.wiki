@@ -2,6 +2,12 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 168 → r169
+
+- `DragControls.activate()` and `DragControls.deactivate()` have been renamed to `connect()` and `disconnect()`.
+- `DragControls.getObjects()` and `DragControls.setObjects()` have been removed. Use `controls.objects` instead.
+- `DragControls.getRaycaster()` has been removed. Use `controls.raycaster` instead.
+
 ## 167 → r168
 
 - The TSL function `uniforms()` has been renamed to `uniformArray()`.
