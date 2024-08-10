@@ -346,8 +346,8 @@ export const oscSawtooth = /*@__PURE__*/ Fn( ( [ timer = timerGlobal ] ) => time
 
 ```js
 If( conditional, function )
-.elseif( conditional, function )
-.else( function )
+.ElseIf( conditional, function )
+.Else( function )
 ```
 > Notice here the `i` in `If` is capitalized.
 
@@ -390,7 +390,7 @@ const limitPosition = Fn( ( { position } ) => {
 
 		position.y = limit;
 
-	} ).elseif( result.y.lessThan( limit ), () => {
+	} ).ElseIf( result.y.lessThan( limit ), () => {
 
 		position.y = limit;
 
