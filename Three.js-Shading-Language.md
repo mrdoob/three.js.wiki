@@ -142,15 +142,6 @@ Input functions can be used to create contants and do explicit conversions.
 | `bvec2( node \| x,y )` | `bvec2` |
 | `bvec3( node \| x,y,z )` | `bvec3` |
 | `bvec4( node \| x,y,z,w )` | `bvec4` |
-| `imat2( node \| Matrix2 \| a,b,c,d )` | `imat2` |
-| `imat3( node \| Matrix3 \| a,b,c,d,e,f,g,h,i)` | `imat3` |
-| `imat4( node \| Matrix4 \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p )` | `imat4` |
-| `umat2( node \| Matrix2 \| a,b,c,d )` | `umat2` |
-| `umat3( node \| Matrix3 \| a,b,c,d,e,f,g,h,i )` | `umat3` |
-| `umat4( node \| Matrix4 \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p )` | `umat4` |
-| `bmat2( node \| Matrix2 \| a,b,c,d )` | `bmat2` |
-| `bmat3( node \| Matrix3 \| a,b,c,d,e,f,g,h,i )` | `bmat3` |
-| `bmat4( node \| Matrix4 \| a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p )` | `bmat4` |
 
 Example:
 
@@ -182,24 +173,15 @@ It is also possible to perform conversions using the `method chaining`:
 | `.toMat3()` | `mat3` |
 | `.toMat4()` | `mat4` |
 | Advanced | |
-| `.toIvec2()` | `ivec2` |
-| `.toIvec3()` | `ivec3` |
-| `.toIvec4()` | `ivec4` |
-| `.toUvec2()` | `uvec2` |
-| `.toUvec3()` | `uvec3` |
-| `.toUvec4()` | `uvec4` |
-| `.toBvec2()` | `bvec2` |
-| `.toBvec3()` | `bvec3` |
-| `.toBvec4()` | `bvec4` |
-| `.toImat2()` | `imat2` |
-| `.toImat3()` | `imat3` |
-| `.toImat4()` | `imat4` |
-| `.toUmat2()` | `umat2` |
-| `.toUmat3()` | `umat3` |
-| `.toUmat4()` | `umat4` |
-| `.toBmat2()` | `bmat2` |
-| `.toBmat3()` | `bmat3` |
-| `.toBmat4()` | `bmat4` |
+| `.toIVec2()` | `ivec2` |
+| `.toIVec3()` | `ivec3` |
+| `.toIVec4()` | `ivec4` |
+| `.toUVec2()` | `uvec2` |
+| `.toUVec3()` | `uvec3` |
+| `.toUVec4()` | `uvec4` |
+| `.toBVec2()` | `bvec2` |
+| `.toBVec3()` | `bvec3` |
+| `.toBVec4()` | `bvec4` |
 
 Example:
 
