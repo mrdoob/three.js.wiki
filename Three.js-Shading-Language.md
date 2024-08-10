@@ -356,7 +356,7 @@ Example:
 In this example below, we will limit the y position of the geometry to 10.
 
 ```js
-const limitPosition = tslFn( ( { position } ) => {
+const limitPosition = Fn( ( { position } ) => {
 
 	const limit = 10;
 
@@ -379,7 +379,7 @@ material.positionNode = limitPosition( { position: positionLocal } );
 Example using `elseif`:
 
 ```js
-const limitPosition = tslFn( ( { position } ) => {
+const limitPosition = Fn( ( { position } ) => {
 
 	const limit = 10;
 
@@ -405,10 +405,10 @@ material.positionNode = limitPosition( { position: positionLocal } );
 
 ### Ternary
 
-Different from `if-else`, a ternary conditional will return a value and can be used outside of `tslFn()`.
+Different from `if-else`, a ternary conditional will return a value and can be used outside of `Fn()`.
 
 ```js
-const result = cond( value.greaterThan( 1 ), 1.0, value );
+const result = select( value.greaterThan( 1 ), 1.0, value );
 ```
 > Equivalent in JavaScript should be: `value > 1 ? 1.0 : value`
 
