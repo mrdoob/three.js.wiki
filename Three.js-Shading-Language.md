@@ -23,7 +23,6 @@
 - [Camera](#bitangent)
 - [Model](#bitangent)
 - [Viewport](#bitangent)
-- [Bitangent](#bitangent)
 - [Blend Mode](#blend-mode)
 - [Reflect](#reflect)
 - [UV Utils](#uv-utils)
