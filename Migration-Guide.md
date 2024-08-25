@@ -9,6 +9,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `DragControls.getRaycaster()` has been removed. Use `controls.raycaster` instead.
 - `PointerLockControls.getObject()` has been removed. Use `controls.object` instead. 
 - The TSL object `viewportTopLeft` has been renamed to `viewportUV`.
+- The TSL object `viewportBottomLeft` has been removed. Use `viewportUV.flipY()` instead.
 
 ## 167 → r168
 
