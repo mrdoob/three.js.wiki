@@ -2,7 +2,7 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
-## 168 → r169
+## 167 → r168
 
 - `DragControls.activate()` and `DragControls.deactivate()` have been renamed to `connect()` and `disconnect()`.
 - `DragControls.getObjects()` and `DragControls.setObjects()` have been removed. Use `controls.objects` instead.
@@ -10,9 +10,6 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `PointerLockControls.getObject()` has been removed. Use `controls.object` instead. 
 - The TSL object `viewportTopLeft` has been renamed to `viewportUV`.
 - The TSL object `viewportBottomLeft` has been removed. Use `viewportUV.flipY()` instead.
-
-## 167 → r168
-
 - The TSL function `uniforms()` has been renamed to `uniformArray()`.
 
 ## 166 → r167
