@@ -470,7 +470,7 @@ const positiveValue = abs( value ); // output: 1
 
 Example:
 
-`onMinus()` is a mathematical function like `abs()`, `sin()`. This example uses `.onMinus()` as a built-in function in the class that returns a new class component and not as a classic C function like `oneMinus( texture( map ).rgb )`, it is called `method chaining`.
+`oneMinus()` is a mathematical function like `abs()`, `sin()`. This example uses `.oneMinus()` as a built-in function in the class that returns a new class component and not as a classic C function like `oneMinus( texture( map ).rgb )`, it is called `method chaining`.
 
 ```js
 // it will invert the texture color
