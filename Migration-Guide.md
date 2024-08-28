@@ -11,6 +11,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - The TSL object `viewportTopLeft` has been renamed to `viewportUV`.
 - The TSL object `viewportBottomLeft` has been removed. Use `viewportUV.flipY()` instead.
 - The TSL function `uniforms()` has been renamed to `uniformArray()`.
+- `LogLuvLoader` has been removed. Consider to switch to `UltraHDRLoader`.
 
 ## 166 → r167
 
