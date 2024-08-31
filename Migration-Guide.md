@@ -4,13 +4,14 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 167 → r168
 
-- `DragControls.activate()` and `DragControls.deactivate()` have been renamed to `connect()` and `disconnect()`.
-- `DragControls.getObjects()` and `DragControls.setObjects()` have been removed. Use `controls.objects` instead.
-- `DragControls.getRaycaster()` has been removed. Use `controls.raycaster` instead.
-- `PointerLockControls.getObject()` has been removed. Use `controls.object` instead. 
+- In order to improve tree-shaking of `WebGPURenderer` and TSL, certain chaining features of TSL have been removed. For example instead of doing `outputPass.fxaa()` it is now `fxaa( outputPass )`. Please have a look at #29187 for more information.
 - The TSL object `viewportTopLeft` has been renamed to `viewportUV`.
 - The TSL object `viewportBottomLeft` has been removed. Use `viewportUV.flipY()` instead.
 - The TSL function `uniforms()` has been renamed to `uniformArray()`.
+- `DragControls.activate()` and `DragControls.deactivate()` have been renamed to `connect()` and `disconnect()`.
+- `DragControls.getObjects()` and `DragControls.setObjects()` have been removed. Use `controls.objects` instead.
+- `DragControls.getRaycaster()` has been removed. Use `controls.raycaster` instead.
+- `PointerLockControls.getObject()` has been removed. Use `controls.object` instead.
 - `LogLuvLoader` has been removed. Consider to switch to `UltraHDRLoader`.
 
 ## 166 → r167
