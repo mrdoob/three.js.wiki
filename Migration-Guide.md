@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 168 → 169
+
+- `SDFGeometryGenerator` has been removed.
+
 ## 167 → r168
 
 - In order to improve tree-shaking of `WebGPURenderer` and TSL, certain chaining features of TSL have been removed. For example instead of doing `outputPass.fxaa()` it is now `fxaa( outputPass )`. Please have a look at [#29187](https://github.com/mrdoob/three.js/pull/29187) for more information.
