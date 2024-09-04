@@ -5,6 +5,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 ## 168 → 169
 
 - `EXRExporter.parse()` is now async.
+- `KTX2Exporter.parse()` is now async.
 - `SDFGeometryGenerator` has been removed.
 
 ## 167 → r168
