@@ -7,6 +7,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `EXRExporter.parse()` is now async.
 - `KTX2Exporter.parse()` is now async.
 - `SDFGeometryGenerator` has been removed.
+- `GPUStatsPanel` has been removed. Please use the package `stats-gl` if you need more detailed performance monitoring.
 
 ## 167 → r168
 
