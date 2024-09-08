@@ -349,7 +349,7 @@ const limitPosition = Fn( ( { position } ) => {
 
 	If( result.y.greaterThan( limit ), () => {
 
-		position.y = limit;
+		result.y = limit;
 
 	} );
 
@@ -372,11 +372,11 @@ const limitPosition = Fn( ( { position } ) => {
 
 	If( result.y.greaterThan( limit ), () => {
 
-		position.y = limit;
+		result.y = limit;
 
 	} ).ElseIf( result.y.lessThan( limit ), () => {
 
-		position.y = limit;
+		result.y = limit;
 
 	} );
 
