@@ -562,13 +562,16 @@ material.colorNode = texture( map ).rgb.oneMinus();
 | Name | Description | Type |
 | -- | -- | -- |
 | `modelDirection` | Direction of the model. | `vec3` |
-| `modelViewMatrix` | View matrix of the model. | `mat4` |
-| `modelNormalMatrix` | Normal matrix of the model. | `mat4` |
-| `modelWorldMatrix` | World matrix of the model. | `mat4` |
+| `modelViewMatrix` | View-space matrix of the model. | `mat4` |
+| `modelNormalMatrix` | View-space matrix of the model. | `mat3` |
+| `modelWorldMatrix` | World-space matrix of the model. | `mat4` |
 | `modelPosition` | Position of the model. | `vec3` |
 | `modelScale` | Scale of the model. | `vec3` |
-| `modelViewPosition` | View position of the model. | `vec3` |
+| `modelViewPosition` | View-space position of the model. | `vec3` |
 | `modelWorldMatrixInverse` | Inverse world matrix of the model. | `mat4` |
+| | |
+| `highPrecisionModelViewMatrix` | View-space matrix of the model computed on CPU using 64-bit. | `mat4` |
+| `highPrecisionModelNormalViewMatrix` | View-space normal matrix of the model computed on CPU using 64-bit. | `mat3` |
 
 ## Screen
 
