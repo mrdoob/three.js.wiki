@@ -572,7 +572,7 @@ material.colorNode = texture( map ).rgb.oneMinus();
 
 ## Screen
 
-Screen nodes will return the values related to the current `frame buffer`, either normalized or in `physical pixel units` with this considering the current `Pixel Ratio`.
+Screen nodes will return the values related to the current `frame buffer`, either normalized or in `physical pixel units` considering the current `Pixel Ratio`.
 
 | Variable | Description | Type |
 | -- | -- | -- |
@@ -582,7 +582,7 @@ Screen nodes will return the values related to the current `frame buffer`, eithe
 
 ## Viewport
 
-`viewport` is influenced by the area defined in `renderer.setViewport()`, different of the values ​​defined in the renderer that are `logical pixel units`, it considers the current `Pixel Ratio`, as it is considered `physical pixel units`.
+`viewport` is influenced by the area defined in `renderer.setViewport()`, different of the values ​​defined in the renderer that are `logical pixel units`, it use `physical pixel units` considering the current `Pixel Ratio`.
 
 | Variable | Description | Type |
 | -- | -- | -- |
