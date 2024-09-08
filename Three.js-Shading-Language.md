@@ -22,7 +22,8 @@
 - [Bitangent](#bitangent)
 - [Camera](#bitangent)
 - [Model](#bitangent)
-- [Viewport](#bitangent)
+- [Screen](#screen)
+- [Viewport](#viewport)
 - [Blend Mode](#blend-mode)
 - [Reflect](#reflect)
 - [UV Utils](#uv-utils)
@@ -569,18 +570,26 @@ material.colorNode = texture( map ).rgb.oneMinus();
 | `modelViewPosition` | View position of the model. | `vec3` |
 | `modelWorldMatrixInverse` | Inverse world matrix of the model. | `mat4` |
 
-## Viewport
+## Screen
+
+Screen nodes will return the values related to the current `frame buffer`, either normalized or in `physical pixel units` with this considering the current `Pixel Ratio`.
 
 | Variable | Description | Type |
 | -- | -- | -- |
-| `viewportTopLeft` | Returns the top-left `uv` of the viewport. | `vec2` |
-| `viewportBottomLeft` | Returns the bottom-left `uv` of the viewport. | `vec2` |
-| `viewportTopRight` | Returns the top-right `uv` of the viewport. | `vec2` |
-| `viewportBottomRight` | Returns the bottom-right `uv` of the viewport. | `vec2` |
-| | |
-| `viewport` | Returns the viewport dimension. | `vec4` |
-| `viewportCoordinate` | Returns the viewport coordinate. | `vec2` |
-| `viewportResolution` | Returns the viewport resolution. | `vec2` |
+| `screenUV` | Returns the normalized frame buffer coordinate. | `vec2` |
+| `screenCoordinate` | Returns the frame buffer coordinate in physical pixel units. | `vec2` |
+| `screentSize` | Returns the frame buffer size in physical pixel units. | `vec2` |
+
+## Viewport
+
+`viewport` is influenced by the area defined in `renderer.setViewport()`, different of the values ​​defined in the renderer that are `logical pixel units`, it considers the current `Pixel Ratio`, as it is considered `physical pixel units`.
+
+| Variable | Description | Type |
+| -- | -- | -- |
+| `viewportUV` | Returns the normalized viewport coordinate. | `vec2` |
+| `viewport` | Returns the viewport dimension in physical pixel units. | `vec4` |
+| `viewportCoordinate` | Returns the viewport coordinate in physical pixel units. | `vec2` |
+| `viewportSize` | Returns the viewport size in physical pixel units. | `vec2` |
 
 ## Blend Mode
 
