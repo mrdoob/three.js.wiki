@@ -32,6 +32,7 @@
 - [Oscillator](#oscillator)
 - [Packing](#packing)
 - [Functions](#functions)
+- [Transitioning common GLSL properties to TSL](#transitioning-common-glsl-properties-to-tsl)
 
 ## Introduction
 
