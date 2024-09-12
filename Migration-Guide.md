@@ -4,6 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 168 → 169
 
+- `TransformControls` is now derived from `Controls`. So instead of `scene.add( controls )`, the visual representation of the controls have to be added to the scene via `scene.add( controls.getGizmo() )` now.
 - `EXRExporter.parse()` is now async.
 - `KTX2Exporter.parse()` is now async.
 - `LightProbeGenerator.fromCubeRenderTarget()` is now async.
