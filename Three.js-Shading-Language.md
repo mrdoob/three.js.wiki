@@ -1,4 +1,4 @@
-## TSL Specifications
+## TSL Specification
 
 - [Introduction](#introduction)
   - [Why TSL?](#why-tsl)
