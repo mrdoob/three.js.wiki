@@ -1,4 +1,4 @@
-## TSL - Three.js Shading Language Specifications
+## TSL Specifications
 
 - [Introduction](#introduction)
   - [Why TSL?](#why-tsl)
