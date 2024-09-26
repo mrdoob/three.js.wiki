@@ -10,6 +10,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `LightProbeGenerator.fromCubeRenderTarget()` is now async.
 - `PackedPhongMaterial` has been removed.
 - `SDFGeometryGenerator` has been removed.
+- `TiltLoader` has been removed.
 - `GPUStatsPanel` has been removed. Please use the package `stats-gl` if you need more detailed performance monitoring.
 - The functions of `GeometryCompressionUtils` accept geometries instead of meshes now.
 
