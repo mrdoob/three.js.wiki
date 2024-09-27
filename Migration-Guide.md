@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 169 → 170
+
+- Certain TSL modules have been moved from core to addons, see https://github.com/mrdoob/three.js/issues/29505.
+
 ## 168 → 169
 
 - `TransformControls` is now derived from `Controls`. Instead of `scene.add( controls )`, the visual representation of the controls have to be added to the scene via `scene.add( controls.getHelper() )` now.
