@@ -5,6 +5,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 ## 169 → 170
 
 - Certain TSL modules have been moved from core to addons, see https://github.com/mrdoob/three.js/issues/29505.
+- Mipmaps are now always generated when `Texture.generateMipmaps` is set to `true` irrespective of the texture filter settings.
 
 ## 168 → 169
 
