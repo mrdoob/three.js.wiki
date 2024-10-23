@@ -7,6 +7,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - Certain TSL modules have been moved from core to addons, see https://github.com/mrdoob/three.js/issues/29505.
 - Mipmaps are now always generated when `Texture.generateMipmaps` is set to `true` irrespective of the texture filter settings.
 - When exporting non-PBR materials with `GLTFExporter`, the value for `metallicFactor` is now `0`. The value of `roughnessFactor` has been changed to `1`.
+- The MMD modules have been deprecated. Please migrate to https://github.com/takahirox/three-mmd-loader until `r172`.
 
 ## 168 → 169
 
