@@ -8,7 +8,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - Mipmaps are now always generated when `Texture.generateMipmaps` is set to `true` irrespective of the texture filter settings.
 - When exporting non-PBR materials with `GLTFExporter`, the value for `metallicFactor` is now `0`. The value of `roughnessFactor` has been changed to `1`.
 - The MMD modules have been deprecated. Please migrate to https://github.com/takahirox/three-mmd-loader until `r172`.
-- `WebGLRenderer.copyTextureToTexture3D()` has been deprecated. Use `copyTextureToTexture()` instead (it supports now 3D and array textures).
+- `WebGLRenderer.copyTextureToTexture3D()` has been deprecated. Please use `copyTextureToTexture()` instead (it supports now 3D and array textures).
 
 ## 168 → 169
 
