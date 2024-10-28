@@ -10,6 +10,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - The MMD modules have been deprecated. Please migrate to https://github.com/takahirox/three-mmd-loader until `r172`.
 - `WebGLRenderer.copyTextureToTexture3D()` has been deprecated. Please use `copyTextureToTexture()` instead (it supports now 3D and array textures).
 - `WebXRManager` now honors the layers settings of the scene's camera, see https://github.com/mrdoob/three.js/pull/29742.
+- `CinematicCamera` has been removed.
 
 ## 168 → 169
 
