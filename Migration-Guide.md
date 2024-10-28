@@ -9,6 +9,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - When exporting non-PBR materials with `GLTFExporter`, the value for `metallicFactor` is now `0`. The value of `roughnessFactor` has been changed to `1`.
 - The MMD modules have been deprecated. Please migrate to https://github.com/takahirox/three-mmd-loader until `r172`.
 - `WebGLRenderer.copyTextureToTexture3D()` has been deprecated. Please use `copyTextureToTexture()` instead (it supports now 3D and array textures).
+- `WebXRManager` now honors the layers settings of the scene's camera, see https://github.com/mrdoob/three.js/pull/29742.
 
 ## 168 → 169
 
