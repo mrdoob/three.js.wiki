@@ -11,6 +11,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `WebGLRenderer.copyTextureToTexture3D()` has been deprecated. Please use `copyTextureToTexture()` instead (it supports now 3D and array textures).
 - `WebXRManager` now honors the layers settings of the scene's camera, see https://github.com/mrdoob/three.js/pull/29742.
 - `CinematicCamera` has been removed.
+- The conditional line material type must not be injected into `LDrawLoader` via `setConditionalLineMaterial()` before loading assets.
 
 ## 168 → 169
 
