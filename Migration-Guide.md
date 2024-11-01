@@ -4,7 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 169 → 170
 
-- The `type` property is now a static property that can't be modified anymore by app-level code. This might effect projects which use custom materials or `onBeforeCompile()` and modify the `type` property to trigger uniforms updates.
+- The `Material.type` property is now a static property that can't be modified anymore by app-level code. This might effect projects which use custom materials or `onBeforeCompile()` and modify the `type` property to trigger uniforms updates.
 - Certain TSL modules have been moved from core to addons, see https://github.com/mrdoob/three.js/issues/29505.
 - Mipmaps are now always generated when `Texture.generateMipmaps` is set to `true` irrespective of the texture filter settings.
 - When exporting non-PBR materials with `GLTFExporter`, the value for `metallicFactor` is now `0`. The value of `roughnessFactor` has been changed to `1`.
