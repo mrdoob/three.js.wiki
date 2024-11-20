@@ -26,7 +26,7 @@
 - [Model](#bitangent)
 - [Screen](#screen)
 - [Viewport](#viewport)
-- [Blend Mode](#blend-mode)
+- [Blend Modes](#blend-modes)
 - [Reflect](#reflect)
 - [UV Utils](#uv-utils)
 - [Interpolation](#interpolation)
@@ -599,14 +599,14 @@ Screen nodes will return the values related to the current `frame buffer`, eithe
 | `viewportCoordinate` | Returns the viewport coordinate in physical pixel units. | `vec2` |
 | `viewportSize` | Returns the viewport size in physical pixel units. | `vec2` |
 
-## Blend Mode
+## Blend Modes
 
 | Variable | Description | Type |
 | -- | -- | -- |
-| `burn( a, b )` | Returns the burn blend mode. | `color` |
-| `dodge( a, b )` | Returns the dodge blend mode. | `color` |
-| `overlay( a, b )` | Returns the overlay blend mode. | `color` |
-| `screen( a, b )` | Returns the screen blend mode. | `color` |
+| `blendBurn( a, b )` | Returns the burn blend mode. | `color` |
+| `blendDodge( a, b )` | Returns the dodge blend mode. | `color` |
+| `blendOverlay( a, b )` | Returns the overlay blend mode. | `color` |
+| `blendScreen( a, b )` | Returns the screen blend mode. | `color` |
 
 ## Reflect
 
