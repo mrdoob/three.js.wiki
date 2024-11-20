@@ -607,6 +607,7 @@ Screen nodes will return the values related to the current `frame buffer`, eithe
 | `blendDodge( a, b )` | Returns the dodge blend mode. | `color` |
 | `blendOverlay( a, b )` | Returns the overlay blend mode. | `color` |
 | `blendScreen( a, b )` | Returns the screen blend mode. | `color` |
+| `blendColor( a, b )` | Returns the (normal) color blend mode. | `color` |
 
 ## Reflect
 
