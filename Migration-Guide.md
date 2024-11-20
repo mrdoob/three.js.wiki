@@ -4,7 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 170 → 170
 
-- The TSL blending functions `burn`, `dodge`, `screen` and `overlay` have been renamed to `blendBurn()`,  `blendDodge`, `blendScreen` and `blendOverlay`.
+- The TSL blending functions `burn()`, `dodge()`, `screen()` and `overlay()` have been renamed to `blendBurn()`,  `blendDodge`, `blendScreen` and `blendOverlay`.
 
 ## 169 → 170
 
