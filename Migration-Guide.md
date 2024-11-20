@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 170 → 170
+
+- The TSL blending functions `burn`, `dodge`, `screen` and `overlay` have been renamed to `blendBurn()`,  `blendDodge`, `blendScreen` and `blendOverlay`.
+
 ## 169 → 170
 
 - `Material.type` is now a static property that can't be modified anymore by app-level code. This might effect projects which use custom materials or `onBeforeCompile()` and modify the type property to trigger/force uniforms updates.
