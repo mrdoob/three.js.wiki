@@ -294,14 +294,14 @@ Example:
 
 ```js
 // tsl function
-const oscSine = Fn( ( [ timer = timerGlobal ] ) => {
+const oscSine = Fn( ( [ t = timer ] ) => {
 
-	return timer.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
+	return t.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
 
 } );
 
 // inline function
-export const oscSine = ( timer = timerGlobal ) => timer.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
+export const oscSine = ( t = timer ) => t.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
 ```
 > Both above can be called with `oscSin( value )`.
 
@@ -622,6 +622,7 @@ Screen nodes will return the values related to the current `frame buffer`, eithe
 | -- | -- | -- |
 | `matcapUV` | UV coordinates for matcap material computation. | `vec2` |
 | `rotateUV( uv, rotation, centerNode = vec2( 0.5 ) )` | Rotates UV coordinates around a center point. | `vec2` |
+| `spherizeUV( uv, strength, centerNode = vec2( 0.5 ) )` | Distorts UV coordinates with a spherical effect around a center point. | `vec2` |
 | `spritesheetUV( count, uv = uv(), frame = float( 0 ) )` | Computes UV coordinates for a sprite sheet based on the number of frames, UV coordinates, and frame index. | `vec2` |
 | `equirectUV( direction = positionWorldDirection )` | Computes UV coordinates for equirectangular mapping based on the direction vector. | `vec2` |
 
