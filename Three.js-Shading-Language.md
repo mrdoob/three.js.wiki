@@ -727,7 +727,7 @@ Check below for more details about `NodeMaterial` inputs.
 |--|--|--|
 | `.emissiveNode` | Replace the logic of `material.emissive * material.emissiveIntensity * material.emissiveMap` with `Node`. | `color` |
 | `.normalNode` | Represents the normals direction in view-space. Replace the logic of `material.normalMap * material.normalScale` and `material.bumpMap * material.bumpScale` with `Node`. | `vec3` |
-| `.lightsNode` | Defines the lights and lighting model that will be used by the material | `lights()` |
+| `.lightsNode` | Defines the lights and lighting model that will be used by the material. | `lights()` |
 | `.envNode` | Replace the logic of `material.envMap * material.envMapRotation * material.envMapIntensity` with `Node`. | `vec3` |
 
 ### Backdrop
