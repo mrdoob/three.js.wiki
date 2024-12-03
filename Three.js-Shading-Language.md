@@ -761,7 +761,7 @@ Check below for more details about `NodeMaterial` inputs.
 | `.specularIntensityNode` | Replace the logic of `material.specularIntensity * material.specularIntensityMap` with `Node`. | `float` |
 | `.specularColorNode` | Replace the logic of `material.specularColor * material.specularColorMap` with `Node`. | `color` |
 | `.iorNode` | Replace the logic of `material.ior` with `Node`. | `float` |
-| `.transmissionNode` | Replace the logic of `material.transmission * material.transmissionMap` with `Node`. | `float` |
+| `.transmissionNode` | Replace the logic of `material.transmission * material.transmissionMap` with `Node`. | `color` |
 | `.thicknessNode` | Replace the logic of `material.thickness * material.thicknessMap` with `Node`. | `float` |
 | `.attenuationDistanceNode` | Replace the logic of `material.attenuationDistance` with `Node`. | `float` |
 | `.attenuationColorNode` | Replace the logic of `material.attenuationColor` with `Node`. | `color` |
