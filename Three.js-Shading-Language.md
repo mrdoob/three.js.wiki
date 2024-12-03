@@ -734,7 +734,7 @@ Check below for more details about `NodeMaterial` inputs.
 
 | Name | Description | Type |
 |--|--|--|
-| `.backdropNode` | Render a `Node` before applying `Specular`, useful for `transmission` and `refraction` materials. | `vec3` |
+| `.backdropNode` | Render the `Node` input before applying `Specular`, useful for `transmission` and `refraction` materials. | `vec3` |
 | `.backdropAlphaNode` | Define the alpha of `backdropNode`. | `float` |
 
 #### Position
