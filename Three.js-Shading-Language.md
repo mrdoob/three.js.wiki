@@ -718,22 +718,25 @@ Check below for more details about `NodeMaterial` inputs.
 | `.colorNode` | Replace the logic of `material.color * material.map` with `Node`. | `vec4`    |
 | `.depthNode` | Customize the `depth` output. | `float` |
 | `.emissiveNode` | Replace the logic of `material.emissive * material.emissiveIntensity * material.emissiveMap` with `Node`. | `color` |
-| `.envNode` | Allows to replace the logic of `material.envMap * material.envMapRotation * material.envMapIntensity` with `Node`. | `vec3`    |
+| `.envNode` | Replace the logic of `material.envMap * material.envMapRotation * material.envMapIntensity` with `Node`. | `vec3`    |
 | `.lightsNode` | Defines the lights and lighting model that will be used by the material | `lights()` |
 | `.mrtNode` | Define a different MRT than the one defined in `pass()`. | `mrt()`   |
 | `.normalNode` | Replace the logic of `material.normalMap * material.normalScale` and `material.bumpMap * material.bumpScale` with `Node`. | `vec3`    |
 | `.opacityNode` | Replace the logic of `material.opacity * material.alphaMap` with `Node`. | `float` |
 | `.outputNode` | Defines the material's final output. | `vec4` |
-| `.positionNode` | Represents the vertex positions in 3D space. | `vec3` |
 | `.receivedShadowNode` | Handle the shadow cast on the material. | `Fn()` |
 | `.shadowPositionNode` | Allows to position how the shadow is projected in world space  | `vec3` |
+
+| Name | Description | Type |
+|--|--|--|
+| `.positionNode` | Represents the vertex positions in 3D space. Replace the logic of `material.displacementMap * material.displacementScale + material.displacementBias` with `Node`. | `vec3` |
 
 ## MeshStandardNodeMaterial
 
 | Name | Description | Type |
 |--|--|--|
-| `.alphaTestNode` | Sets a threshold to discard pixels with low opacity. | `float` |
-| `.aoNode` | Replace the logic of `material.aoMap * aoMapIntensity` with `Node`. | `float` |
+| `.metalnessNode` | Replace the logic of `material.metalness * material.metalnessMap` with `Node`. | `float` |
+| `.roughnessNode` | Replace the logic of `material.roughness * material.roughnessMap` with `Node`. | `float` |
 
 ## Transitioning common GLSL properties to TSL
 
