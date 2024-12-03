@@ -704,7 +704,7 @@ If `varying()` is added only to `.positionNode`, it will only return a simple va
 
 Check below for more details about `NodeMaterial` inputs.
 
-### Core
+#### Core
 
 | Name | Description | Type |
 |--|--|--|
@@ -712,7 +712,7 @@ Check below for more details about `NodeMaterial` inputs.
 | `.vertexNode` | Replaces the built-in material logic used in the vertex stage. | `vec4` |
 | `.geometryNode` | Allows you to execute a TSL function to deal with Geometry. | `Fn()` |
 
-### Basic
+#### Basic
 
 | Name | Description | Type |
 |--|--|--|
@@ -721,7 +721,7 @@ Check below for more details about `NodeMaterial` inputs.
 | `.opacityNode` | Replace the logic of `material.opacity * material.alphaMap` with `Node`. | `float` |
 | `.alphaTestNode` | Sets a threshold to discard pixels with low opacity. | `float` |
 
-### Lighting
+#### Lighting
 
 | Name | Description | Type |
 |--|--|--|
@@ -730,29 +730,29 @@ Check below for more details about `NodeMaterial` inputs.
 | `.lightsNode` | Defines the lights and lighting model that will be used by the material. | `lights()` |
 | `.envNode` | Replace the logic of `material.envMap * material.envMapRotation * material.envMapIntensity` with `Node`. | `vec3` |
 
-### Backdrop
+#### Backdrop
 
 | Name | Description | Type |
 |--|--|--|
 | `.backdropNode` | Render a `Node` before applying `Specular`, useful for `transmission` and `refraction` materials. | `vec3` |
 | `.backdropAlphaNode` | Define the alpha of `backdropNode`. | `float` |
 
-### Position
+#### Position
 
 | Name | Description | Type |
 |--|--|--|
 | `.positionNode` | Represents the vertex positions in local-space. Replace the logic of `material.displacementMap * material.displacementScale + material.displacementBias` with `Node`. | `vec3` |
 
-### Shadows
+#### Shadows
 
 | Name | Description | Type |
 |--|--|--|
 | `.castShadowNode` | Control the `color` and `opacity` of the shadow that will be projected by the material. | `vec4` |
 | `.receivedShadowNode` | Handle the shadow cast on the material. | `Fn()` |
-| `.shadowPositionNode` | Allows to position how the shadow is projected in world space  | `vec3` |
+| `.shadowPositionNode` | Define the shadow projection position in world-space.  | `vec3` |
 | `.aoNode` | Replace the logic of `material.aoMap * aoMapIntensity` with `Node`. | `float` |
 
-### Output
+#### Output
 
 | Name | Description | Type |
 |--|--|--|
