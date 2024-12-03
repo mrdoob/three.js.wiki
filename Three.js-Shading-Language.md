@@ -34,8 +34,8 @@
 - [Oscillator](#oscillator)
 - [Packing](#packing)
 - [Functions](#functions)
-- [Materials](#materials)
-  - [NodeMaterial](#nodematerial)
+- [NodeMaterial](#nodematerial)
+  - [MeshStandardNodeMaterial](#meshstandardnodematerial)
 - [Transitioning common GLSL properties to TSL](#transitioning-common-glsl-properties-to-tsl)
 
 ## Introduction
@@ -698,34 +698,42 @@ The first parameter of `varying` `modelNormalMatrix.mul( normalLocal )` will be 
 
 If `varying()` is added only to `.positionNode`, it will only return a simple variable and varying will not be created.
 
-## Materials
+## NodeMaterial
 
-### NodeMaterial
-
-| Name | Description | Type |
-|--|--|--|
-| `fragmentNode` | Replaces the built-in material logic used in the fragment stage. | `vec4` |
-| `vertexNode` | Replaces the built-in material logic used in the vertex stage. | `vec4` |
-| `geometryNode` | Allows you to execute a TSL function to deal with Geometry. | `Fn()` |
+Check below for more details about `NodeMaterial` inputs.
 
 | Name | Description | Type |
 |--|--|--|
-| `alphaTestNode` | Sets a threshold to discard pixels with low opacity. | `float` |
-| `aoNode` | Replace the logic of `material.aoMap * aoMapIntensity` with `Node`. | `float` |
-| `backdropNode` | Render a `Node` before applying `Specular`, useful for `transmission` and `refraction` materials. | `vec3` |
-| `backdropAlphaNode` | Define the alpha of `backdropNode`. | `float` |
-| `castShadowNode` | Control the `color` and `opacity` of the shadow that will be projected by the material. | `vec4`   |
-| `colorNode` | Replace the logic of `material.color * material.map` with `Node`. | `vec4`    |
-| `depthNode` | Customize the `depth` output. | `float`   |
-| `envNode` | Allows to replace the logic of `material.envMap * material.envMapIntensity` with `Node`. | `vec3`    |
-| `lightsNode` | Defines the lights and lighting model that will be used by the material | `lights()` |
-| `mrtNode` | Define a different MRT than the one defined in `pass()`. | `mrt()`   |
-| `normalNode` | Replace the logic of `material.normalMap * material.normalScale` with `Node` | `vec3`    |
-| `opacityNode` | Replace the logic of `material.opacity * material.alpha` with `Node` | `float` |
-| `outputNode` | Defines the material's final output. | `vec4` |
-| `positionNode` | Represents the vertex positions in 3D space. | `vec3` |
-| `receivedShadowNode` | Handle the shadow cast on the material. | `Fn()` |
-| `shadowPositionNode` | Allows to position how the shadow is projected in world space  | `vec3` |
+| `.fragmentNode` | Replaces the built-in material logic used in the fragment stage. | `vec4` |
+| `.vertexNode` | Replaces the built-in material logic used in the vertex stage. | `vec4` |
+| `.geometryNode` | Allows you to execute a TSL function to deal with Geometry. | `Fn()` |
+
+| Name | Description | Type |
+|--|--|--|
+| `.alphaTestNode` | Sets a threshold to discard pixels with low opacity. | `float` |
+| `.aoNode` | Replace the logic of `material.aoMap * aoMapIntensity` with `Node`. | `float` |
+| `.backdropNode` | Render a `Node` before applying `Specular`, useful for `transmission` and `refraction` materials. | `vec3` |
+| `.backdropAlphaNode` | Define the alpha of `backdropNode`. | `float` |
+| `.castShadowNode` | Control the `color` and `opacity` of the shadow that will be projected by the material. | `vec4`   |
+| `.colorNode` | Replace the logic of `material.color * material.map` with `Node`. | `vec4`    |
+| `.depthNode` | Customize the `depth` output. | `float` |
+| `.emissiveNode` | Replace the logic of `material.emissive * material.emissiveIntensity * material.emissiveMap` with `Node`. | `color` |
+| `.envNode` | Allows to replace the logic of `material.envMap * material.envMapRotation * material.envMapIntensity` with `Node`. | `vec3`    |
+| `.lightsNode` | Defines the lights and lighting model that will be used by the material | `lights()` |
+| `.mrtNode` | Define a different MRT than the one defined in `pass()`. | `mrt()`   |
+| `.normalNode` | Replace the logic of `material.normalMap * material.normalScale` and `material.bumpMap * material.bumpScale` with `Node`. | `vec3`    |
+| `.opacityNode` | Replace the logic of `material.opacity * material.alphaMap` with `Node`. | `float` |
+| `.outputNode` | Defines the material's final output. | `vec4` |
+| `.positionNode` | Represents the vertex positions in 3D space. | `vec3` |
+| `.receivedShadowNode` | Handle the shadow cast on the material. | `Fn()` |
+| `.shadowPositionNode` | Allows to position how the shadow is projected in world space  | `vec3` |
+
+## MeshStandardNodeMaterial
+
+| Name | Description | Type |
+|--|--|--|
+| `.alphaTestNode` | Sets a threshold to discard pixels with low opacity. | `float` |
+| `.aoNode` | Replace the logic of `material.aoMap * aoMapIntensity` with `Node`. | `float` |
 
 ## Transitioning common GLSL properties to TSL
 
@@ -742,6 +750,5 @@ If `varying()` is added only to `.positionNode`, it will only return a simple va
 | `modelMatrix` | `modelWorldMatrix` | `mat4` |
 | `modelViewMatrix` | `modelViewMatrix` | `mat4` |
 | `projectionMatrix` | `cameraProjectionMatrix` | `mat4` |
-| | |
 | `diffuseColor` | `material.colorNode` | `vec4` |
 | `gl_FragColor` | `material.fragmentNode` | `vec4` |
