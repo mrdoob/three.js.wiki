@@ -35,7 +35,9 @@
 - [Packing](#packing)
 - [Functions](#functions)
 - [NodeMaterial](#nodematerial)
+  - [MeshPhongNodeMaterial](#meshphongnodematerial)
   - [MeshStandardNodeMaterial](#meshstandardnodematerial)
+    - [MeshPhysicalNodeMaterial](#meshphysicalnodematerial)
 - [Transitioning common GLSL properties to TSL](#transitioning-common-glsl-properties-to-tsl)
 
 ## Introduction
@@ -731,12 +733,40 @@ Check below for more details about `NodeMaterial` inputs.
 |--|--|--|
 | `.positionNode` | Represents the vertex positions in 3D space. Replace the logic of `material.displacementMap * material.displacementScale + material.displacementBias` with `Node`. | `vec3` |
 
+## MeshPhongNodeMaterial
+
+| Name | Description | Type |
+|--|--|--|
+| `.shininessNode` | Replace the logic of `material.shininess` with `Node`. | `float` |
+| `.specularNode` | Replace the logic of `material.specular` with `Node`. | `color` |
+
 ## MeshStandardNodeMaterial
 
 | Name | Description | Type |
 |--|--|--|
 | `.metalnessNode` | Replace the logic of `material.metalness * material.metalnessMap` with `Node`. | `float` |
 | `.roughnessNode` | Replace the logic of `material.roughness * material.roughnessMap` with `Node`. | `float` |
+
+## MeshPhysicalNodeMaterial
+
+| Name | Description | Type |
+|--|--|--|
+| `.clearcoatNode` | Replace the logic of `material.clearcoat * material.clearcoatMap` with `Node`. | `float` |
+| `.clearcoatRoughnessNode` | Replace the logic of `material.clearcoatRoughness * material.clearcoatRoughnessMap` with `Node`. | `float` |
+| `.clearcoatNormalNode` | Replace the logic of `material.clearcoatNormalMap * material.clearcoatNormalMapScale` with `Node`. | `vec3` |
+| `.sheenNode` | Replace the logic of `material.sheenColor * material.sheenColorMap` with `Node`. | `color` |
+| `.iridescenceNode` | Replace the logic of `material.iridescence` with `Node`. | `float` |
+| `.iridescenceIORNode` | Replace the logic of `material.iridescenceIOR` with `Node`. | `float` |
+| `.iridescenceThicknessNode` | Replace the logic of `material.iridescenceThicknessRange * material.iridescenceThicknessMap` with `Node`. | `float` |
+| `.specularIntensityNode` | Replace the logic of `material.specularIntensity * material.specularIntensityMap` with `Node`. | `float` |
+| `.specularColorNode` | Replace the logic of `material.specularColor * material.specularColorMap` with `Node`. | `color` |
+| `.iorNode` | Replace the logic of `material.ior` with `Node`. | `float` |
+| `.transmissionNode` | Replace the logic of `material.transmission * material.transmissionMap` with `Node`. | `float` |
+| `.thicknessNode` | Replace the logic of `material.thickness * material.thicknessMap` with `Node`. | `float` |
+| `.attenuationDistanceNode` | Replace the logic of `material.attenuationDistance` with `Node`. | `float` |
+| `.attenuationColorNode` | Replace the logic of `material.attenuationColor` with `Node`. | `color` |
+| `.dispersionNode` | Replace the logic of `material.dispersion` with `Node`. | `float` |
+| `.anisotropyNode` | Replace the logic of `material.anisotropy * material.anisotropyMap` with `Node`. | `float` |
 
 ## Transitioning common GLSL properties to TSL
 
