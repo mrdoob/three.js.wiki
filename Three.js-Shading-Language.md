@@ -727,8 +727,6 @@ If `varying()` is added only to `.positionNode`, it will only return a simple va
 | `receivedShadowNode` | Handle the shadow cast on the material. | `Fn()` |
 | `shadowPositionNode` | Allows to position how the shadow is projected in world space  | `vec3` |
 
-
-
 ## Transitioning common GLSL properties to TSL
 
 | GLSL | TSL | Type |
