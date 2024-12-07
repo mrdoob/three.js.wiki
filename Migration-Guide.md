@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 171 → 172
+
+- `TextureNode.uv()` has been renamed to `TextureNode.sample()`.
+
 ## 170 → 171
 
 - The imports in context of `WebGPURenderer` have been updated:
