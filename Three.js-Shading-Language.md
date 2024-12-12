@@ -202,7 +202,7 @@ material.colorNode = positionWorld.toVec2(); // result positionWorld.xy
 
 ## Uniform
 
-Uniforms are useful to update values of variables like colors, lighting, or transformations without having to recreate the shader program. They are the true variables from a CPU's point of view.
+Uniforms are useful to update values of variables like colors, lighting, or transformations without having to recreate the shader program. They are the true variables from a GPU's point of view.
 
 | Name | Description |
 | -- | -- |
