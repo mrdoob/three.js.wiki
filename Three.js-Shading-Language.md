@@ -35,9 +35,11 @@
 - [Packing](#packing)
 - [Functions](#functions)
 - [NodeMaterial](#nodematerial)
+  - [LineDashedNodeMaterial](#linedashednodematerial)
   - [MeshPhongNodeMaterial](#meshphongnodematerial)
   - [MeshStandardNodeMaterial](#meshstandardnodematerial)
     - [MeshPhysicalNodeMaterial](#meshphysicalnodematerial)
+  - [SpriteNodeMaterial](#spritenodematerial)
 - [Transitioning common GLSL properties to TSL](#transitioning-common-glsl-properties-to-tsl)
 
 ## Introduction
@@ -414,8 +416,7 @@ const result = select( value.greaterThan( 1 ), 1.0, value );
 | `all( x )` | Return true if all components of x are true. |
 | `any( x )` | Return true if any component of x is true. |
 | `asin( x )` | Return the arcsine of the parameter. |
-| `atan( x )` | Return the arc-tangent of the parameters. |
-| `atan2( y, x )` | Return the arc-tangent of the quotient of its arguments. |
+| `atan( y, x )` | Return the arc-tangent of the parameters. |
 | `bitcast( x, y )` | Reinterpret the bits of a value as a different type. |
 | `cbrt( x )` | Return the cube root of the parameter. |
 | `ceil( x )` | Find the nearest integer that is greater than or equal to the parameter. |
@@ -714,21 +715,21 @@ Check below for more details about `NodeMaterial` inputs.
 
 #### Basic
 
-| Name | Description | Type |
-|--|--|--|
-| `.colorNode` | Replace the logic of `material.color * material.map` with `Node`. | `vec4` |
-| `.depthNode` | Customize the `depth` output. | `float` |
-| `.opacityNode` | Replace the logic of `material.opacity * material.alphaMap` with `Node`. | `float` |
-| `.alphaTestNode` | Sets a threshold to discard pixels with low opacity. | `float` |
+| Name | Description | Reference | Type |
+|--|--|--|--|
+| `.colorNode` | Replace the logic of `material.color * material.map`. | `materialColor` | `vec4` |
+| `.depthNode` | Customize the `depth` output. | `depth` | `float` |
+| `.opacityNode` | Replace the logic of `material.opacity * material.alphaMap`. | `materialOpacity` | `float` |
+| `.alphaTestNode` | Sets a threshold to discard pixels with low opacity. | `materialAlphaTest` | `float` |
 
 #### Lighting
 
-| Name | Description | Type |
-|--|--|--|
-| `.emissiveNode` | Replace the logic of `material.emissive * material.emissiveIntensity * material.emissiveMap` with `Node`. | `color` |
-| `.normalNode` | Represents the normals direction in view-space. Replace the logic of `material.normalMap * material.normalScale` and `material.bumpMap * material.bumpScale` with `Node`. | `vec3` |
-| `.lightsNode` | Defines the lights and lighting model that will be used by the material. | `lights()` |
-| `.envNode` | Replace the logic of `material.envMap * material.envMapRotation * material.envMapIntensity` with `Node`. | `vec3` |
+| Name | Description | Reference | Type |
+|--|--|--|--|
+| `.emissiveNode` | Replace the logic of `material.emissive * material.emissiveIntensity * material.emissiveMap`. | `materialEmissive` | `color` |
+| `.normalNode` | Represents the normals direction in view-space. Replace the logic of `material.normalMap * material.normalScale` and `material.bumpMap * material.bumpScale`. | `materialNormal` | `vec3` |
+| `.lightsNode` | Defines the lights and lighting model that will be used by the material. |  | `lights()` |
+| `.envNode` | Replace the logic of `material.envMap * material.envMapRotation * material.envMapIntensity`. |  | `color` |
 
 #### Backdrop
 
@@ -739,60 +740,77 @@ Check below for more details about `NodeMaterial` inputs.
 
 #### Position
 
-| Name | Description | Type |
-|--|--|--|
-| `.positionNode` | Represents the vertex positions in local-space. Replace the logic of `material.displacementMap * material.displacementScale + material.displacementBias` with `Node`. | `vec3` |
+| Name | Description | Reference | Type |
+|--|--|--|--|
+| `.positionNode` | Represents the vertex positions in local-space. Replace the logic of `material.displacementMap * material.displacementScale + material.displacementBias`. | `positionLocal` | `vec3` |
 
 #### Shadows
 
-| Name | Description | Type |
-|--|--|--|
-| `.castShadowNode` | Control the `color` and `opacity` of the shadow that will be projected by the material. | `vec4` |
-| `.receivedShadowNode` | Handle the shadow cast on the material. | `Fn()` |
-| `.shadowPositionNode` | Define the shadow projection position in world-space.  | `vec3` |
-| `.aoNode` | Replace the logic of `material.aoMap * aoMapIntensity` with `Node`. | `float` |
+| Name | Description | Reference | Type |
+|--|--|--|--|
+| `.castShadowNode` | Control the `color` and `opacity` of the shadow that will be projected by the material. |  | `vec4` |
+| `.receivedShadowNode` | Handle the shadow cast on the material. |  | `Fn()` |
+| `.shadowPositionNode` | Define the shadow projection position in world-space. | `shadowPositionWorld` | `vec3` |
+| `.aoNode` | Replace the logic of `material.aoMap * aoMapIntensity`. | `materialAO` | `float` |
 
 #### Output
 
-| Name | Description | Type |
-|--|--|--|
-| `.mrtNode` | Define a different MRT than the one defined in `pass()`. | `mrt()`   |
-| `.outputNode` | Defines the material's final output. | `vec4` |
+| Name | Description | Reference | Type |
+|--|--|--|--|
+| `.mrtNode` | Define a different MRT than the one defined in `pass()`. |  | `mrt()` |
+| `.outputNode` | Defines the material's final output. | `output` | `vec4` |
+
+## LineDashedNodeMaterial
+
+| Name | Description | Reference | Type |
+|--|--|--|--|
+| `.dashScaleNode` | Replace the logic of `material.scale`. | `materialLineScale` | `float` |
+| `.dashSizeNode` | Replace the logic of `material.dashSize`. | `materialLineDashSize` | `float` |
+| `.gapSizeNode` | Replace the logic of `material.gapSize`. | `materialLineGapSize` | `float` |
+| `.offsetNode` | Replace the logic of `material.dashOffset`. | `materialLineDashOffset` | `float` |
 
 ## MeshPhongNodeMaterial
 
-| Name | Description | Type |
-|--|--|--|
-| `.shininessNode` | Replace the logic of `material.shininess` with `Node`. | `float` |
-| `.specularNode` | Replace the logic of `material.specular` with `Node`. | `color` |
+| Name | Description | Reference | Type |
+|--|--|--|--|
+| `.shininessNode` | Replace the logic of `material.shininess`. | `materialShininess` | `float` |
+| `.specularNode` | Replace the logic of `material.specular`. | `materialSpecular` | `color` |
 
 ## MeshStandardNodeMaterial
 
-| Name | Description | Type |
-|--|--|--|
-| `.metalnessNode` | Replace the logic of `material.metalness * material.metalnessMap` with `Node`. | `float` |
-| `.roughnessNode` | Replace the logic of `material.roughness * material.roughnessMap` with `Node`. | `float` |
+| Name | Description | Reference | Type |
+|--|--|--|--|
+| `.metalnessNode` | Replace the logic of `material.metalness * material.metalnessMap`. | `metalnessNode` | `float` |
+| `.roughnessNode` | Replace the logic of `material.roughness * material.roughnessMap`. | `roughnessNode` | `float` |
 
 ## MeshPhysicalNodeMaterial
 
+| Name | Description | Reference | Type |
+|--|--|--|--|
+| `.clearcoatNode` | Replace the logic of `material.clearcoat * material.clearcoatMap`. | `materialClearcoat` | `float` |
+| `.clearcoatRoughnessNode` | Replace the logic of `material.clearcoatRoughness * material.clearcoatRoughnessMap`. | `materialClearcoatRoughness` | `float` |
+| `.clearcoatNormalNode` | Replace the logic of `material.clearcoatNormalMap * material.clearcoatNormalMapScale`. | `materialClearcoatNormal` | `vec3` |
+| `.sheenNode` | Replace the logic of `material.sheenColor * material.sheenColorMap`. | `materialSheen` | `color` |
+| `.iridescenceNode` | Replace the logic of `material.iridescence`. | `materialIridescence` | `float` |
+| `.iridescenceIORNode` | Replace the logic of `material.iridescenceIOR`. | `materialIridescenceIOR` | `float` |
+| `.iridescenceThicknessNode` | Replace the logic of `material.iridescenceThicknessRange * material.iridescenceThicknessMap`. | `materialIridescenceThickness` | `float` |
+| `.specularIntensityNode` | Replace the logic of `material.specularIntensity * material.specularIntensityMap`. | `materialSpecularIntensity` | `float` |
+| `.specularColorNode` | Replace the logic of `material.specularColor * material.specularColorMap`. | `materialSpecularColor` | `color` |
+| `.iorNode` | Replace the logic of `material.ior`. | `materialIOR` | `float` |
+| `.transmissionNode` | Replace the logic of `material.transmission * material.transmissionMap`. | `materialTransmission` | `color` |
+| `.thicknessNode` | Replace the logic of `material.thickness * material.thicknessMap`. | `materialTransmission` | `float` |
+| `.attenuationDistanceNode` | Replace the logic of `material.attenuationDistance`. | `materialAttenuationDistance` | `float` |
+| `.attenuationColorNode` | Replace the logic of `material.attenuationColor`. | `materialAttenuationColor` | `color` |
+| `.dispersionNode` | Replace the logic of `material.dispersion`. | `materialDispersion` | `float` |
+| `.anisotropyNode` | Replace the logic of `material.anisotropy * material.anisotropyMap`. | `materialAnisotropy` | `vec2` |
+
+## SpriteNodeMaterial
+
 | Name | Description | Type |
 |--|--|--|
-| `.clearcoatNode` | Replace the logic of `material.clearcoat * material.clearcoatMap` with `Node`. | `float` |
-| `.clearcoatRoughnessNode` | Replace the logic of `material.clearcoatRoughness * material.clearcoatRoughnessMap` with `Node`. | `float` |
-| `.clearcoatNormalNode` | Replace the logic of `material.clearcoatNormalMap * material.clearcoatNormalMapScale` with `Node`. | `vec3` |
-| `.sheenNode` | Replace the logic of `material.sheenColor * material.sheenColorMap` with `Node`. | `color` |
-| `.iridescenceNode` | Replace the logic of `material.iridescence` with `Node`. | `float` |
-| `.iridescenceIORNode` | Replace the logic of `material.iridescenceIOR` with `Node`. | `float` |
-| `.iridescenceThicknessNode` | Replace the logic of `material.iridescenceThicknessRange * material.iridescenceThicknessMap` with `Node`. | `float` |
-| `.specularIntensityNode` | Replace the logic of `material.specularIntensity * material.specularIntensityMap` with `Node`. | `float` |
-| `.specularColorNode` | Replace the logic of `material.specularColor * material.specularColorMap` with `Node`. | `color` |
-| `.iorNode` | Replace the logic of `material.ior` with `Node`. | `float` |
-| `.transmissionNode` | Replace the logic of `material.transmission * material.transmissionMap` with `Node`. | `color` |
-| `.thicknessNode` | Replace the logic of `material.thickness * material.thicknessMap` with `Node`. | `float` |
-| `.attenuationDistanceNode` | Replace the logic of `material.attenuationDistance` with `Node`. | `float` |
-| `.attenuationColorNode` | Replace the logic of `material.attenuationColor` with `Node`. | `color` |
-| `.dispersionNode` | Replace the logic of `material.dispersion` with `Node`. | `float` |
-| `.anisotropyNode` | Replace the logic of `material.anisotropy * material.anisotropyMap` with `Node`. | `float` |
+| `.positionNode` | Defines the position. | `vec3` |
+| `.rotationNode` | Defines the rotation. | `vec3` |
+| `.scaleNode` | Defines the scale. | `vec3` |
 
 ## Transitioning common GLSL properties to TSL
 
