@@ -7,6 +7,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `TextureNode.uv()` has been renamed to `TextureNode.sample()`.
 - The TSL function `rangeFog( color, near, far )` has been deprecated. Use `fog( color, rangeFogFactor( near, far ) )` instead.
 - The TSL function `densityFog( color, density )` has been deprecated. Use `fog( color, densityFogFactor( density ) )` instead.
+- The `center` property has been removed from `DotScreenNode`.
 
 ## 170 → 171
 
