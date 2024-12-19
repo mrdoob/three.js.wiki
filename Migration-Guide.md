@@ -8,6 +8,8 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - The TSL function `rangeFog( color, near, far )` has been deprecated. Use `fog( color, rangeFogFactor( near, far ) )` instead.
 - The TSL function `densityFog( color, density )` has been deprecated. Use `fog( color, densityFogFactor( density ) )` instead.
 - The `center` property has been removed from `DotScreenNode`.
+- The TSL object `materialAOMap` has been renamed to `materialAO`.
+- The TSL object `shadowWorldPosition` has been renamed to `shadowPositionWorld`.
 
 ## 170 → 171
 
