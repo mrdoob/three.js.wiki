@@ -10,6 +10,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - The `center` property has been removed from `DotScreenNode`.
 - The TSL object `materialAOMap` has been renamed to `materialAO`.
 - The TSL object `shadowWorldPosition` has been renamed to `shadowPositionWorld`.
+- `PostProcessingUtils` has been renamed to `RendererUtils`.
 
 ## 170 → 171
 
