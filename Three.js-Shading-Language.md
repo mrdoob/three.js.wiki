@@ -105,7 +105,7 @@ material.colorNode = texture( colorMap ).mul( detail );
 
 Another important feature of a graph shader is that we will no longer need to care about the sequence in which components are created, because the `Node System` will only declare and include it once.
 
-Let's say that you import `positionWorld` into your code, even if another component uses it, the calculations performed to obtain `position world` will only be performed once, as is the case with any other renderer component such as: `normalWorld`, `modelPosition`, etc.
+Let's say that you import `positionWorld` into your code, even if another component uses it, the calculations performed to obtain `position world` will only be performed once, as is the case with any other node such as: `normalWorld`, `modelPosition`, etc.
 
 ### Architecture
 
@@ -182,7 +182,7 @@ It is also possible to perform conversions using the `method chaining`:
 | `.toMat2()` | `mat2` |
 | `.toMat3()` | `mat3` |
 | `.toMat4()` | `mat4` |
-| Advanced | |
+| | |
 | `.toIVec2()` | `ivec2` |
 | `.toIVec3()` | `ivec3` |
 | `.toIVec4()` | `ivec4` |
@@ -480,11 +480,20 @@ const positiveValue = abs( value ); // output: 1
 
 Example:
 
-`oneMinus()` is a mathematical function like `abs()`, `sin()`. This example uses `.oneMinus()` as a built-in function in the class that returns a new class component and not as a classic C function like `oneMinus( texture( map ).rgb )`, it is called `method chaining`.
+`oneMinus()` is a mathematical function like `abs()`, `sin()`. This example uses `.oneMinus()` as a built-in function in the class that returns a new node instead of classic C function like `oneMinus( texture( map ).rgb )`.
 
 ```js
 // it will invert the texture color
 material.colorNode = texture( map ).rgb.oneMinus();
+```
+
+You can use mathematical operators on any node, e.g:
+
+```js
+const brightness = .5;
+const contrast = .5;
+
+material.colorNode = texture( map ).mul( contrast ).add( brightness );
 ```
 
 ## Texture
@@ -579,8 +588,8 @@ material.colorNode = texture( map ).rgb.oneMinus();
 | `modelViewPosition` | View-space position of the model. | `vec3` |
 | `modelWorldMatrixInverse` | Inverse world matrix of the model. | `mat4` |
 | | |
-| `highPrecisionModelViewMatrix` | View-space matrix of the model computed on CPU using 64-bit. | `mat4` |
-| `highPrecisionModelNormalViewMatrix` | View-space normal matrix of the model computed on CPU using 64-bit. | `mat3` |
+| `highpModelViewMatrix` | View-space matrix of the model computed on CPU using 64-bit. | `mat4` |
+| `highpModelNormalViewMatrix` | View-space normal matrix of the model computed on CPU using 64-bit. | `mat3` |
 
 ## Screen
 
