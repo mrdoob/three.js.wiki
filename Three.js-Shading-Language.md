@@ -490,8 +490,8 @@ material.colorNode = texture( map ).rgb.oneMinus();
 You can use mathematical operators on any node, e.g:
 
 ```js
-const brightness = .5;
 const contrast = .5;
+const brightness = .5;
 
 material.colorNode = texture( map ).mul( contrast ).add( brightness );
 ```
