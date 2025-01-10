@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 172 → 173
+
+- `InstancedPointsNodeMaterial` has been removed. Use `PointsNodeMaterial` instead.
+
 ## 171 → 172
 
 - `TextureNode.uv()` has been renamed to `TextureNode.sample()`.
