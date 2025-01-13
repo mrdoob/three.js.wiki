@@ -4,6 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 172 → 173
 
+- `MeshGouraudMaterial` has been deprecated. Use `MeshLambertMaterial` instead.
 - `InstancedPointsNodeMaterial` has been removed. Use `PointsNodeMaterial` instead.
 
 ## 171 → 172
