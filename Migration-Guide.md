@@ -6,6 +6,8 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 - `MeshGouraudMaterial` has been deprecated. Use `MeshLambertMaterial` instead.
 - `InstancedPointsNodeMaterial` has been removed. Use `PointsNodeMaterial` instead.
+- The TSL function `varying()` has been renamed to `toVarying()`.
+- The TSL function `vertexStage()` has been renamed to `toVertexStage()`.
 
 ## 171 → 172
 
