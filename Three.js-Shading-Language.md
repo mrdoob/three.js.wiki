@@ -416,8 +416,7 @@ const result = select( value.greaterThan( 1 ), 1.0, value );
 | `all( x )` | Return true if all components of x are true. |
 | `any( x )` | Return true if any component of x is true. |
 | `asin( x )` | Return the arcsine of the parameter. |
-| `atan( x )` | Return the arc-tangent of the parameter. |
-| `atan2( y, x )` | Return the arc-tangent of the parameters. |
+| `atan( y, x )` | Return the arc-tangent of the parameters. |
 | `bitcast( x, y )` | Reinterpret the bits of a value as a different type. |
 | `cbrt( x )` | Return the cube root of the parameter. |
 | `ceil( x )` | Find the nearest integer that is greater than or equal to the parameter. |
