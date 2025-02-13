@@ -14,6 +14,7 @@
 - [Conditional](#conditional)
   - [If-else](#if-else)
   - [Ternary](#ternary)
+- [Loop](#loop)
 - [Math](#math)
 - [Method chaining](#method-chaining)
 - [Texture](#texture)
@@ -403,6 +404,32 @@ Different from `if-else`, a ternary conditional will return a value and can be u
 const result = select( value.greaterThan( 1 ), 1.0, value );
 ```
 > Equivalent in JavaScript should be: `value > 1 ? 1.0 : value`
+
+## Loop
+
+This module offers a variety of ways to implement loops in TSL. In it's basic form it's:
+```js
+Loop( count, ( { i } ) => {
+
+} );
+```
+However, it is also possible to define a start and end ranges, data types and loop conditions:
+```js
+Loop( { start: int( 0 ), end: int( 10 ), type: 'int', condition: '<' }, ( { i } ) => {
+
+} );
+```
+Nested loops can be defined in a compacted form:
+```js
+Loop( 10, 5, ( { i, j } ) => {
+
+} );
+```
+Loops that should run backwards can be defined like so:
+```js
+Loop( { start: 10 }, () => {} );
+```
+The module also provides `Break()` and `Continue()` TSL expression for loop control.
 
 ## Math
 
