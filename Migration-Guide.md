@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 173 → 174
+
+- `Timer` does not automatically make use of the Page Visibility API anymore to avoid large time delta values in inactive tabs. To restore the previous behavior, you must call the new method `timer.connect( document );`.
+
 ## 172 → 173
 
 - `MeshGouraudMaterial` has been deprecated. Use `MeshLambertMaterial` instead.
