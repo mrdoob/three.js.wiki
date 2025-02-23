@@ -5,6 +5,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 ## 173 → 174
 
 - `Timer` does not automatically make use of the Page Visibility API anymore to avoid large time delta values in inactive tabs. To restore the previous behavior, you must call the new method `timer.connect( document );`. This has been changed to avoid side effects in the constructor.
+- `RenderTarget.clone()` now performs full structural clone without sharing texture resources.
 
 ## 172 → 173
 
