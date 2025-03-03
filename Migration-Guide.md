@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 174 → 175
+
+- `AnimationClip.parseAnimation()` has been deprecated.
+
 ## 173 → 174
 
 - `Timer` no longer uses Page Visibility API automatically to avoid large time delta values in inactive tabs. To restore the previous behavior, you must call the new method `timer.connect( document );`. This has been changed to avoid side effects in the constructor.
