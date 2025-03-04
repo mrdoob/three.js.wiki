@@ -5,6 +5,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 ## 174 → 175
 
 - `AnimationClip.parseAnimation()` has been deprecated.
+- `ParametricGeometries` has been renamed to `ParametricFunctions`. The module only holds parametric functions now so the inner classes have been removed.
 
 ## 173 → 174
 
