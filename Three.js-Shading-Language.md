@@ -845,8 +845,8 @@ Check below for more details about `NodeMaterial` inputs.
 | Name | Description | Type |
 |--|--|--|
 | `.positionNode` | Defines the position. | `vec3` |
-| `.rotationNode` | Defines the rotation. | `vec3` |
-| `.scaleNode` | Defines the scale. | `vec3` |
+| `.rotationNode` | Defines the rotation. | `float` |
+| `.scaleNode` | Defines the scale. | `vec2` |
 
 ## Transitioning common GLSL properties to TSL
 
