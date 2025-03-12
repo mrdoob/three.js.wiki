@@ -7,6 +7,8 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `AnimationClip.parseAnimation()` has been deprecated.
 - `ParametricGeometries` has been renamed to `ParametricFunctions`. The module only holds parametric functions now so the inner classes have been removed.
 - The constructor of `LUTImageLoader` has changed. It only accepts a loading manager now. The `flipVertical` parameter has been removed. If you need to vertically flip a LUT, set the `flip` property of the loader to `true`.
+- The constructor of `SMAAPass` has changed. The `width` and `height` property has been removed since they were redundant.
+- The constructor of `HalftonePass` has changed. The `width` and `height` property has been removed since they were redundant.
 
 ## 173 → 174
 
