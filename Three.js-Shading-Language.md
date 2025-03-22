@@ -12,6 +12,7 @@
 - [Operators](#operators)
 - [Function](#function)
 - [Variables](#variables)
+- [Varying](#varying)
 - [Conditional](#conditional)
   - [If-else](#if-else)
   - [Ternary](#ternary)
@@ -36,7 +37,6 @@
 - [Rotate](#rotate)
 - [Oscillator](#oscillator)
 - [Packing](#packing)
-- [Functions](#functions)
 - [NodeMaterial](#nodematerial)
   - [LineDashedNodeMaterial](#linedashednodematerial)
   - [MeshPhongNodeMaterial](#meshphongnodematerial)
@@ -342,7 +342,6 @@ Functions used to declare variables.
 | `.toVar( node, name=null )` or `Var( node, name=null )` | Converts a node into a reusable variable in the shader. |
 | `.toConst( node, name=null )` or `Const( node, name=null )` | Converts a node into an inline constant. |
 | `property( type, name=null )` | Declares an property but does not assign an initial value. |
-| `varying( node, name=null )` | Declares a varying variable to pass interpolated values from the vertex shader to the fragment shader. |
 
 The name is optional; if set to `null`, the node system will generate one automatically.  
 Creating a variable, constant, or property can help optimize the shader graph manually or assist in debugging.
@@ -354,6 +353,32 @@ material.colorNode = texture( map, uvScaled );
 ```
 
 ***
+
+## Varying
+
+Functions used to declare varying.
+
+| Name | Description |
+| -- | -- |
+| `vertexStage( node )` | Computes the node in the vertex stage. |
+| `varying( node, name=null )` | Computes the node in the vertex stage and passes interpolated values to the fragment shader. |
+| `varyingProperty( type, name=null )` | Declares an varying property but does not assign an initial value. |
+
+Let's suppose you want to optimize some calculation in the `vertex stage` but are using it in a slot like `material.colorNode`.
+
+For example:
+
+```js
+// multiplication will be executed in vertex stage
+const normalView = vertexStage( modelNormalMatrix.mul( normalLocal ) );
+
+// normalize will be computed in fragment stage while `normalView` is computed on vertex stage
+material.colorNode = normalView.normalize();
+```
+
+The first parameter of `vertexStage()` `modelNormalMatrix.mul( normalLocal )` will be computed in `vertex stage`, and the return from `vertexStage()` will be a `varying` as we are used in WGSL/GLSL, this can optimize extra calculations in the `fragment stage`. The second parameter of `varying()` allows you to add a custom name in code generation.
+
+If `varying()` is added only to `material.positionNode`, it will only return a simple variable and varying will not be created because `material.positionNode` is one of the only nodes that are computed at the vertex stage.
 
 ## Conditional
 
@@ -731,27 +756,6 @@ const matcap = texture( matcapMap, matcapUV );
 | -- | -- | -- |
 | `directionToColor( value )` | Converts direction vector to color. | `color` |
 | `colorToDirection( value )` | Converts color to direction vector. | `vec3` |
-
-## Functions
-
-### `varying( node, name = null )`
-
-Let's suppose you want to optimize some calculation in the `vertex stage` but are using it in a slot like `material.colorNode`.
-
-For example:
-
-```js
-// multiplication will be executed in vertex stage
-const normalView = varying( modelNormalMatrix.mul( normalLocal ) );
-
-// normalize will be executed in fragment stage
-// because .colorNode is fragment stage slot as default
-material.colorNode = normalView.normalize();
-```
-
-The first parameter of `varying` `modelNormalMatrix.mul( normalLocal )` will be executed in `vertex stage`, and the return from `varying()` will be a `varying` as we are used in WGSL/GLSL, this can optimize extra calculations in the `fragment stage`. The second parameter allows you to add a custom name to `varying`.
-
-If `varying()` is added only to `.positionNode`, it will only return a simple variable and varying will not be created.
 
 ## NodeMaterial
 
