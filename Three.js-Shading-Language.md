@@ -339,9 +339,9 @@ Functions used to declare variables.
 
 | Name | Description |
 | -- | -- |
-| `.toVar( node, name=null )` or `Var( node, name=null )` | Converts a node into a reusable variable in the shader. |
-| `.toConst( node, name=null )` or `Const( node, name=null )` | Converts a node into an inline constant. |
-| `property( type, name=null )` | Declares an property but does not assign an initial value. |
+| `.toVar( node, name = null )` or `Var( node, name = null )` | Converts a node into a reusable variable in the shader. |
+| `.toConst( node, name = null )` or `Const( node, name = null )` | Converts a node into an inline constant. |
+| `property( type, name = null )` | Declares an property but does not assign an initial value. |
 
 The name is optional; if set to `null`, the node system will generate one automatically.  
 Creating a variable, constant, or property can help optimize the shader graph manually or assist in debugging.
@@ -361,8 +361,8 @@ Functions used to declare varying.
 | Name | Description |
 | -- | -- |
 | `vertexStage( node )` | Computes the node in the vertex stage. |
-| `varying( node, name=null )` | Computes the node in the vertex stage and passes interpolated values to the fragment shader. |
-| `varyingProperty( type, name=null )` | Declares an varying property but does not assign an initial value. |
+| `varying( node, name = null )` | Computes the node in the vertex stage and passes interpolated values to the fragment shader. |
+| `varyingProperty( type, name = null )` | Declares an varying property but does not assign an initial value. |
 
 Let's suppose you want to optimize some calculation in the `vertex stage` but are using it in a slot like `material.colorNode`.
 
