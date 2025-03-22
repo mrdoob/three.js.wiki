@@ -11,6 +11,7 @@
 - [Swizzle](#swizzle)
 - [Operators](#operators)
 - [Function](#function)
+- [Variables](#variables)
 - [Conditional](#conditional)
   - [If-else](#if-else)
   - [Ternary](#ternary)
@@ -331,6 +332,28 @@ If you want to use an export function compatible with `tree shaking`, remember t
 ```js
 export const oscSawtooth = /*@__PURE__*/ Fn( ( [ timer = timerGlobal ] ) => timer.fract() );
 ```
+
+## Variables
+
+Functions used to declare variables.
+
+| Name | Description |
+| -- | -- |
+| `.toVar( node, name=null )` or `Var( node, name=null )` | Converts a node into a reusable variable in the shader. |
+| `.toConst( node, name=null )` or `Const( node, name=null )` | Converts a node into an inline constant. |
+| `property( type, name=null )` | Declares an property but does not assign an initial value. |
+| `varying( node, name=null )` | Declares a varying variable to pass interpolated values from the vertex shader to the fragment shader. |
+
+The name is optional; if set to `null`, the node system will generate one automatically.  
+Creating a variable, constant, or property can help optimize the shader graph manually or assist in debugging.
+
+```js
+const uvScaled = uv().mul( 10 ).toVar();
+
+material.colorNode = texture( map, uvScaled );
+```
+
+***
 
 ## Conditional
 
@@ -710,20 +733,6 @@ const matcap = texture( matcapMap, matcapUV );
 | `colorToDirection( value )` | Converts color to direction vector. | `vec3` |
 
 ## Functions
-
-### `.toVar( name = null )`
-
-To create a variable from a node use `.toVar()`.
-
-The first parameter is used to add a name to it, otherwise the node system will name it automatically, it can be useful in debugging or access using `wgslFn`.
-
-```js
-const uvScaled = uv().mul( 10 ).toVar();
-
-material.colorNode = texture( map, uvScaled );
-```
-
-***
 
 ### `varying( node, name = null )`
 
