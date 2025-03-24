@@ -267,7 +267,6 @@ It's possible use `xyzw`, `rgba` or `stpq`.
 | `.div( node \| value )` | Return the division of two or more value. |
 | `.assign( node \| value )` | Assign one or more value to a and return the same. |
 | `.mod( node \| value )` | Computes the remainder of dividing the first node by the second. |
-| `.modInt( node \| value )` | Computes the remainder of dividing the first node by the second, for integer values. |
 | `.equal( node \| value )` | Checks if two nodes are equal. |
 | `.notEqual( node \| value )` | Checks if two nodes are not equal. |
 | `.lessThan( node \| value )` | Checks if the first node is less than the second. |
