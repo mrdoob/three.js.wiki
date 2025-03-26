@@ -477,6 +477,16 @@ Loops that should run backwards can be defined like so:
 ```js
 Loop( { start: 10 }, () => {} );
 ```
+It is possible to execute with boolean values, similar to the `while` syntax.
+```js
+const value = float( 0 ).toVar();
+
+Loop( value.lessThan( 10 ), () => {
+
+	value.addAssign( 1 );
+
+} );
+```
 The module also provides `Break()` and `Continue()` TSL expression for loop control.
 
 ## Math
