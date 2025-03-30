@@ -652,7 +652,6 @@ material.colorNode = texture( map ).mul( contrast ).add( brightness );
 | -- | -- | -- |
 | `cameraNear` | Near plane distance of the camera. | `float` |
 | `cameraFar` | Far plane distance of the camera. | `float` |
-| `cameraLogDepth` | Logarithmic depth value for the camera. | `float` |
 | `cameraProjectionMatrix` | Projection matrix of the camera. | `mat4` |
 | `cameraProjectionMatrixInverse` | Inverse projection matrix of the camera. | `mat4` |
 | `cameraViewMatrix` | View matrix of the camera. | `mat4` |
