@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 175 → 176
+
+- Support detection for WebP and AVIF has been removed from `GLTFLoader`.
+
 ## 174 → 175
 
 - `AnimationClip.parseAnimation()` has been deprecated.
