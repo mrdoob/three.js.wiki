@@ -4,6 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 175 → 176
 
+- The `length` parameter of `CapsuleGeometry` has been renamed to `height`.
 - Support detection for WebP and AVIF has been removed from `GLTFLoader`.
 
 ## 174 → 175
