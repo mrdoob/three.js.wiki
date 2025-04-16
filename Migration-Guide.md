@@ -6,6 +6,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 - The `length` parameter of `CapsuleGeometry` has been renamed to `height`.
 - Support detection for WebP and AVIF has been removed from `GLTFLoader`.
+- `LottieLoader` has been deprecated. Use `lottie-web` instead and create your animated texture manually.
 
 ## 174 → 175
 
