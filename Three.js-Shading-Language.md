@@ -522,7 +522,6 @@ The module also provides `Break()` and `Continue()` TSL expression for loop cont
 | `fract( x )` | Compute the fractional part of the argument. |
 | `fwidth( x )` | Return the sum of the absolute derivatives in x and y. |
 | `inverseSqrt( x )` | Return the inverse of the square root of the parameter. |
-| `invert( x )` | Invert an alpha parameter ( 1. - x ). |
 | `length( x )` | Calculate the length of a vector. |
 | `lengthSq( x )` | Calculate the squared length of a vector. |
 | `log( x )` | Return the natural logarithm of the parameter. |
