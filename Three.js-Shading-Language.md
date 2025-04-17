@@ -459,7 +459,7 @@ Switch( 0 ).Case( 0, () => {
 
 	col.assign( color( 0, 1, 0 ) );
 
-} ).Case( 2, () => {
+} ).Case( 2, 3, () => {
 
 	col.assign( color( 0, 0, 1 ) );
 
