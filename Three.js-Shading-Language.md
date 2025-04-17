@@ -15,6 +15,7 @@
 - [Varying](#varying)
 - [Conditional](#conditional)
   - [If-else](#if-else)
+  - [Switch-case](#switch-case)
   - [Ternary](#ternary)
 - [Loop](#loop)
 - [Math](#math)
@@ -443,6 +444,35 @@ const limitPosition = Fn( ( { position } ) => {
 
 material.positionNode = limitPosition( { position: positionLocal } );
 ```
+### Switch-Case
+
+A Switch-Case statement is an alternative way to express conditional logic compared to If-Else.
+
+```js
+const col = color().toVar();
+
+Switch( 0 ).Case( 0, () => {
+
+	col.assign( color( 1, 0, 0 ) );
+
+} ).Case( 1, () => {
+
+	col.assign( color( 0, 1, 0 ) );
+
+} ).Case( 2, () => {
+
+	col.assign( color( 0, 0, 1 ) );
+
+} ).Default( () => {
+
+	col.assign( color( 1, 1, 1 ) );
+
+} );
+```
+Notice that there are some rules when using this syntax which differentiate TSL from JavaScript:
+
+- There is no fallthrough support. So each `Case()` statement has an implicit break.
+- A `Case()` statement can hold multiple values (selectors) for testing. 
 
 ### Ternary
 
