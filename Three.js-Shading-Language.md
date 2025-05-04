@@ -283,6 +283,26 @@ const mainTask = Fn( () => {
 material.colorNode = mainTask();
 ```
 
+#### Simplification
+
+Double render-pass **gaussianBlur()** node. It can be used in the material or in post-processing through a single function. 
+
+```js
+// Applies a double render-pass gaussianBlur and then a grayscale filter before the object with the material is rendered.
+
+const myTexture = texture( map );
+
+material.colorNode = grayscale( gaussianBlur( myTexture, 4 ) );
+```
+
+Accesses what has already been rendered, preserving the render-order for easy refraction effects. Leaving the back in grayscale.
+
+```js
+// Access the buffer of what has already been rendered, avoiding multiple render-pass and manual sorts for refraction purposes.
+
+material.colorNode = gaussianBlur( viewportSharedTexture( screenUV ) );
+```
+
 #### Extend the TSL
 
 You no longer need to create a Material for each desired effect, instead create Nodes. A Node can have access to the Material and can be used in many ways. Extend the TSL from Nodes and let the user use it in creative ways.
