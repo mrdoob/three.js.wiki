@@ -184,8 +184,8 @@ with prior experience.
   - Beginners users
     - You only need one line to create your first shader.
   - Advanced users
-    - Makes creating shaders simple but not limited.
-  - If you don't like fixed pipelines and low level, you'll love this.
+    - Makes creating shaders simple but not limited. Example: https://www.youtube.com/watch?v=C2gDL9Qk_vo
+    - If you don't like fixed pipelines and low level, you'll love this.
 
 ### Share everything
 
