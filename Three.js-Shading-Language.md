@@ -295,11 +295,10 @@ const myTexture = texture( map );
 material.colorNode = grayscale( gaussianBlur( myTexture, 4 ) );
 ```
 
-Accesses what has already been rendered, preserving the render-order for easy refraction effects. Leaving the back in grayscale.
+Accesses what has already been rendered, preserving the render-order for easy refraction effects, avoiding multiple render-pass and manual sorts.
 
 ```js
-// Access the buffer of what has already been rendered, avoiding multiple render-pass and manual sorts for refraction purposes.
-
+// Leaving the back in grayscale. 
 material.colorNode = grayscale( viewportSharedTexture( screenUV ) );
 ```
 
