@@ -151,7 +151,7 @@ TSL is a Node-based shader abstraction, written in JavaScript. TSL's functions a
   - Build materials by connecting nodes through: [positionWorld](#position), [normalWorld](#normal), [screenUV](#screen), [attribute()](#attributes), etc. 
 More declarative ("what") vs. imperative ("how").
 - Composition & High-Level Concepts
-  - Work with high-level concepts for Node Material like **colorNode**, **roughnessNode**, **metalnessNode**, **positionNode**, etc. This preserves the integrity of the lighting model while allowing customizations, helping to avoid mistakes from incorrect setups.
+  - Work with high-level concepts for Node Material like [colorNode](#basic), [roughnessNode](#standard), [metalnessNode](#standard), [positionNode](#basic), etc. This preserves the integrity of the lighting model while allowing customizations, helping to avoid mistakes from incorrect setups.
 - Keeping an eye on software exchange
   - Modern 3D authoring software uses Shader-Graph based material composition to exchange between other software. TSL already has its own MaterialX integration.
 - Easier Migration
@@ -1009,6 +1009,7 @@ Check below for more details about `NodeMaterial` inputs.
 | `.depthNode` | Customize the `depth` output. | `depth` | `float` |
 | `.opacityNode` | Replace the logic of `material.opacity * material.alphaMap`. | `materialOpacity` | `float` |
 | `.alphaTestNode` | Sets a threshold to discard pixels with low opacity. | `materialAlphaTest` | `float` |
+| `.positionNode` | Represents the vertex positions in local-space. Replace the logic of `material.displacementMap * material.displacementScale + material.displacementBias`. | `positionLocal` | `vec3` |
 
 #### Lighting
 
@@ -1025,12 +1026,6 @@ Check below for more details about `NodeMaterial` inputs.
 |--|--|--|
 | `.backdropNode` | Render the `Node` input before applying `Specular`, useful for `transmission` and `refraction` materials. | `vec3` |
 | `.backdropAlphaNode` | Define the alpha of `backdropNode`. | `float` |
-
-#### Position
-
-| Name | Description | Reference | Type |
-|--|--|--|--|
-| `.positionNode` | Represents the vertex positions in local-space. Replace the logic of `material.displacementMap * material.displacementScale + material.displacementBias`. | `positionLocal` | `vec3` |
 
 #### Shadows
 
