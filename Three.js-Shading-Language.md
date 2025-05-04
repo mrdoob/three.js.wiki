@@ -176,7 +176,7 @@ with prior experience.
 ### Automatic Optimization and Workarounds
 
 - Your TSL code automatically benefits from optimizations and workarounds implemented in the Three.js compiler with each new version.
-  - 'textureSample()' in the vertex shader (not natively supported in WGSL) is correctly transpiled to work.
+  - `textureSample()` in the vertex shader (not natively supported in WGSL) is correctly transpiled to work.
   - Automatic correction (polyfill) for the `pow()` function, which didn't accept negative bases on Windows/DirectX.
   - Optimization of repeated expressions: TSL can automatically create temporary variables to avoid redundant calculations.
 
