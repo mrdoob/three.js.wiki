@@ -134,6 +134,49 @@ It is also possible to serialize or deserialize a `Node` using `serialize()` and
 
 TSL is a Node-based shader abstraction, written in JavaScript. TSL's functions are inspired by GLSL, but follow a very different concept. WGSL and GLSL are focused on creating GPU programs, in TSL this is one of the features.
 
+### Seamless Integration with JavaScript/TypeScript
+
+- Unified Code
+  - Write shader logic directly in JS/TS, eliminating the need to manipulate strings.
+  - Create and manipulate render objects just like any other JavaScript logic inside a TSL function.
+  - Advanced events to control a Node before the object and after the object is rendered.
+- JS Ecosystem
+  - Use native **import/export**, **NPM**, and integrate **JS/TS** components directly into your shader logic.
+- Typing
+  - Benefit from better type checking (especially with **TypeScript** and **[@three-types](https://github.com/three-types/three-ts-types)**), increasing code robustness.
+
+### Shader-Graph Inspired Structure
+
+- Focus on Intent
+  - Build materials by connecting nodes through: **positionWorld**, **normalWorld**, **screenUV**, **attribute()**, etc. 
+More declarative ("what") vs. imperative ("how").
+- Composition & High-Level Concepts
+  - Work with high-level concepts for Node Material like **colorNode**, **roughnessNode**, **metalnessNode**, **positionNode**, etc. This preserves the integrity of the lighting model while allowing customizations, helping to avoid mistakes from incorrect setups.
+- Keeping an eye on software exchange
+  - Modern 3D authoring software uses Shader-Graph based material composition to exchange between other software. TSL already has its own MaterialX integration.
+- Easier Migration
+  - Many functions are directly inspired by GLSL to smooth the learning curve for those 
+with prior experience.
+
+### Rendering Manipulation
+
+- Control rendering steps and create new render-passes per individual TSL functions.
+  - Implement complex effects is easily with nodes using a single function call either in post-processing and in materials allowing the node itself to manage the rendering process as it needs.
+    - **gaussianBlur()**: Double render-pass gaussian blur node. It can be used in the material or in post-processing through a single function.
+  - Easy access to renderer buffers using TSL functions like: 
+    - **viewportSharedTexture()**: Accesses the beauty what has already been rendered, preserving the render-order.
+    - **viewportLinearDepth()**: Accesses the depth what has already been rendered, preserving the render-order.
+  - Integrated Compute Shaders
+    - Perform calculations on buffers using compute stage directly during an object's rendering.
+  - TSL allows dynamic manipulation of renderer functions, which makes it more customizable than intermediate languages ​​that would have to use flags in fixed pipelines for this.
+
+### Automatic Optimization and Workarounds
+
+- Your TSL code automatically benefits from optimizations and workarounds implemented in the Three.js compiler with each new version.
+  - Texture sampling in the vertex shader (not natively supported in WGSL) is correctly transpiled to work.
+  - Automatic correction (polyfill) for the **pow()** function, which didn't accept negative bases on Windows/DirectX.
+  - Optimization of repeated expressions: TSL can automatically create temporary variables to avoid redundant calculations.
+
 ### Share everything
 
 #### TSL is based on Nodes, so don’t worry about sharing your **functions** and **uniforms** across materials and post-processing.
@@ -259,47 +302,6 @@ material.colorNode = simplexNoise ( {
 } );
 
 ```
-
-### Seamless Integration with JavaScript/TypeScript
-
-- Unified Code
-  - Write shader logic directly in JS/TS, eliminating the need to manipulate strings.
-- JS Ecosystem
-  - Use native **import/export**, **NPM**, and integrate **JS/TS** components directly into your shader logic.
-- Typing
-  - Benefit from better type checking (especially with **TypeScript** and **[@three-types](https://github.com/three-types/three-ts-types)**), increasing code robustness.
-
-### Shader-Graph Inspired Structure
-
-- Focus on Intent
-  - Build materials by connecting nodes through: **positionWorld**, **normalWorld**, **screenUV**, **attribute()**, etc. 
-More declarative ("what") vs. imperative ("how").
-- Composition & High-Level Concepts
-  - Work with high-level concepts for Node Material like **colorNode**, **roughnessNode**, **metalnessNode**, **positionNode**, etc. This preserves the integrity of the lighting model while allowing customizations, helping to avoid mistakes from incorrect setups.
-- Keeping an eye on software exchange
-  - Modern 3D authoring software uses Shader-Graph based material composition to exchange between other software. TSL already has its own MaterialX integration.
-- Easier Migration
-  - Many functions are directly inspired by GLSL to smooth the learning curve for those 
-with prior experience.
-
-### Rendering Manipulation
-
-- Control rendering steps and create new render-passes per individual TSL functions.
-  - Implement complex effects is easily with nodes using a single function call either in post-processing and in materials allowing the node itself to manage the rendering process as it needs.
-    - **gaussianBlur()**: Double render-pass gaussian blur node. It can be used in the material or in post-processing through a single function.
-  - Easy access to renderer buffers using TSL functions like: 
-    - **viewportSharedTexture()**: Accesses the beauty what has already been rendered, preserving the render-order.
-    - **viewportLinearDepth()**: Accesses the depth what has already been rendered, preserving the render-order.
-  - Integrated Compute Shaders
-    - Perform calculations on buffers using compute stage directly during an object's rendering.
-  - TSL allows dynamic manipulation of renderer functions, which makes it more customizable than intermediate languages ​​that would have to use flags in fixed pipelines for this.
-
-### Automatic Optimization and Workarounds
-
-- Your TSL code automatically benefits from optimizations and workarounds implemented in the Three.js compiler with each new version.
-  - Texture sampling in the vertex shader (not natively supported in WGSL) is correctly transpiled to work.
-  - Automatic correction (polyfill) for the **pow()** function, which didn't accept negative bases on Windows/DirectX.
-  - Optimization of repeated expressions: TSL can automatically create temporary variables to avoid redundant calculations.
 
 ## Constants and explicit conversions
 
