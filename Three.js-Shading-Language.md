@@ -182,7 +182,7 @@ with prior experience.
 
 ### Target audience
   - Beginners users
-    - You only need one line to create yout first shader.
+    - You only need one line to create your first shader.
   - Advanced users
     - Makes creating shaders simple but not limited.
   - If you don't like fixed pipelines and low level, you'll love this.
