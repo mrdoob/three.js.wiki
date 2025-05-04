@@ -169,6 +169,7 @@ with prior experience.
   - Integrated Compute Shaders
     - Perform calculations on buffers using compute stage directly during an object's rendering.
   - TSL allows dynamic manipulation of renderer functions, which makes it more customizable than intermediate languages ​​that would have to use flags in fixed pipelines for this.
+  - You just need to use the events of a Node for the renderer manipulations, without needing to modify the core.
 
 ### Automatic Optimization and Workarounds
 
