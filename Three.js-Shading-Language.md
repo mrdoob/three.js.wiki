@@ -139,7 +139,7 @@ TSL is a Node-based shader abstraction, written in JavaScript. TSL's functions a
 - Unified Code
   - Write shader logic directly in JS/TS, eliminating the need to manipulate strings.
   - Create and manipulate render objects just like any other JavaScript logic inside a TSL function.
-  - Advanced events to control a Node before the object and after the object is rendered.
+  - Advanced events to control a Node before and after the object is rendered.
 - JS Ecosystem
   - Use native **import/export**, **NPM**, and integrate **JS/TS** components directly into your shader logic.
 - Typing
