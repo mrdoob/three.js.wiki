@@ -285,7 +285,7 @@ material.colorNode = mainTask();
 
 #### Simplification
 
-Double render-pass **gaussianBlur()** node. It can be used in the material or in post-processing through a single function. 
+Double render-pass `gaussianBlur()` node. It can be used in the material or in post-processing through a single function. 
 
 ```js
 // Applies a double render-pass gaussianBlur and then a grayscale filter before the object with the material is rendered.
