@@ -1,5 +1,7 @@
 ## TSL Specification
 
+A New Approach to Productive and Maintainable Shader Creation.
+
 - [Introduction](#introduction)
   - [Why TSL?](#why-tsl)
   - [Example](#example)
@@ -177,6 +179,13 @@ with prior experience.
   - Texture sampling in the vertex shader (not natively supported in WGSL) is correctly transpiled to work.
   - Automatic correction (polyfill) for the `pow()` function, which didn't accept negative bases on Windows/DirectX.
   - Optimization of repeated expressions: TSL can automatically create temporary variables to avoid redundant calculations.
+
+### Target audience
+  - Beginners users
+    - You only need one line to create yout first shader.
+  - Advanced users
+    - Makes creating shaders simple but not limited.
+  - If you don't like fixed pipelines and low level, you'll love this.
 
 ### Share everything
 
