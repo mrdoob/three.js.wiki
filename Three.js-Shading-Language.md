@@ -300,7 +300,7 @@ Accesses what has already been rendered, preserving the render-order for easy re
 ```js
 // Access the buffer of what has already been rendered, avoiding multiple render-pass and manual sorts for refraction purposes.
 
-material.colorNode = gaussianBlur( viewportSharedTexture( screenUV ) );
+material.colorNode = grayscale( viewportSharedTexture( screenUV ) );
 ```
 
 #### Extend the TSL
