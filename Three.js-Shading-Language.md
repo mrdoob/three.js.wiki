@@ -157,8 +157,7 @@ More declarative("what") vs. imperative("how").
 - Keeping an eye on software exchange
   - Modern 3D authoring software uses Shader-Graph based material composition to exchange between other software. TSL already has its own MaterialX integration.
 - Easier Migration
-  - Many functions are directly inspired by GLSL to smooth the learning curve for those 
-with prior experience.
+  - Many functions are directly inspired by GLSL to smooth the learning curve for those with prior experience.
 
 ### Rendering Manipulation
 
@@ -176,7 +175,7 @@ with prior experience.
 ### Automatic Optimization and Workarounds
 
 - Your TSL code automatically benefits from optimizations and workarounds implemented in the Three.js compiler with each new version.
-  - `textureSample()` in the vertex shader (not natively supported in WGSL) is correctly transpiled to work.
+  - `textureSample()` function in the vertex shader (not natively supported in WGSL) is correctly transpiled to work. The same thing happens with different functions in WGSL and GLSL to work the same way.
   - Automatic correction (polyfill) for the `pow()` function, which didn't accept negative bases on Windows/DirectX using WGSL.
   - Optimization of repeated expressions: TSL can automatically create temporary variables to avoid redundant calculations.
 
