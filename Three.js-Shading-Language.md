@@ -528,7 +528,7 @@ TSL allows the entry of parameters as objects, this is useful in functions that 
 Example:
 
 ```js
-const oscSine = Fn( ( { timer = timerGlobal } ) => {
+const oscSine = Fn( ( { timer = time } ) => {
 
 	return timer.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
 
@@ -540,7 +540,7 @@ const value = oscSine( { timer: value } );
 If you want to use an export function compatible with `tree shaking`, remember to use `/*@__PURE__*/`
 
 ```js
-export const oscSawtooth = /*@__PURE__*/ Fn( ( [ timer = timerGlobal ] ) => timer.fract() );
+export const oscSawtooth = /*@__PURE__*/ Fn( ( [ timer = time ] ) => timer.fract() );
 ```
 
 ## Variables
