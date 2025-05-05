@@ -512,14 +512,14 @@ Example:
 
 ```js
 // tsl function
-const oscSine = Fn( ( [ t = timer ] ) => {
+const oscSine = Fn( ( [ t = time ] ) => {
 
 	return t.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
 
 } );
 
 // inline function
-export const oscSine = ( t = timer ) => t.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
+export const oscSine = ( t = time ) => t.add( 0.75 ).mul( Math.PI * 2 ).sin().mul( 0.5 ).add( 0.5 );
 ```
 > Both above can be called with `oscSin( value )`.
 
