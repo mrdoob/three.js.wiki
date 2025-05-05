@@ -426,12 +426,9 @@ Uniforms are useful to update values of variables like colors, lighting, or tran
 Example:
 
 ```js
-const posY = uniform( mesh.position.y );
+const meshPosition = uniform( mesh.position );
 
-// it's possible use posY.value to update manualy the value
-posY.value = mesh.position.y;
-
-material.colorNode = posY;
+material.colorNode = meshPosition;
 ```
 
 ### `uniform.on*Update()`
@@ -447,7 +444,7 @@ It is also possible to create update events on `uniforms`, which can be defined 
 Example:
 
 ```js
-const posY = uniform( 0 ); // it's possible use uniform( 'number' )
+const posY = uniform( 0 ); // it's possible use uniform( 'float' )
 
 // or using event to be done automatically
 // { object } will be the current rendering object
