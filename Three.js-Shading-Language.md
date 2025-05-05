@@ -181,7 +181,7 @@ More declarative("what") vs. imperative("how").
     - e.g: Automatic correction for the `pow()` function, which didn't accept negative bases on Windows/DirectX using WGSL.
   - Optimizations
     - Repeated expressions: TSL can automatically create temporary variables to avoid redundant calculations.
-    - Automatic reuse of uniforms to save GPU memory.
+    - Automatic reuse of uniforms.
 
 ### Target audience
   - Beginners users
