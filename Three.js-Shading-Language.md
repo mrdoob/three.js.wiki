@@ -313,7 +313,8 @@ material.colorNode = grayscale( gaussianBlur( myTexture, 4 ) );
 Accesses what has already been rendered, preserving the render-order for easy refraction effects, avoiding multiple render-pass and manual sorts.
 
 ```js
-// Leaving the back in grayscale. 
+// Leaving the back in grayscale.
+
 material.colorNode = grayscale( viewportSharedTexture( screenUV ) );
 ```
 
