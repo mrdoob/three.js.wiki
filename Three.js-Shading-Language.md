@@ -175,9 +175,13 @@ More declarative("what") vs. imperative("how").
 ### Automatic Optimization and Workarounds
 
 - Your TSL code automatically benefits from optimizations and workarounds implemented in the Three.js compiler with each new version.
-  - `textureSample()` function in the vertex shader (not natively supported in WGSL) is correctly transpiled to work. The same thing happens with different functions in WGSL and GLSL to work the same way.
-  - Automatic correction (polyfill) for the `pow()` function, which didn't accept negative bases on Windows/DirectX using WGSL.
-  - Optimization of repeated expressions: TSL can automatically create temporary variables to avoid redundant calculations.
+  - Simplification of functions in different shader stages
+    - e.g: `textureSample()` function in the vertex shader (not natively supported in WGSL) is correctly transpiled to work.
+  - Polyfill
+    - e.g: Automatic correction for the `pow()` function, which didn't accept negative bases on Windows/DirectX using WGSL.
+  - Optimizations
+    - Repeated expressions: TSL can automatically create temporary variables to avoid redundant calculations.
+    - Automatic reuse of uniforms to save GPU memory.
 
 ### Target audience
   - Beginners users
