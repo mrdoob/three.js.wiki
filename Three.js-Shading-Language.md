@@ -316,6 +316,7 @@ Accesses what has already been rendered, preserving the render-order for easy re
 // Leaving the back in grayscale.
 
 material.colorNode = grayscale( viewportSharedTexture( screenUV ) );
+material.transparent = true;
 ```
 
 #### Extend the TSL
