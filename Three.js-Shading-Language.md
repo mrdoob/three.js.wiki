@@ -178,6 +178,7 @@ More declarative("what") vs. imperative("how").
   - Simplifications
     - Automatic type conversions.
     - Automatically choose interpolation method for varyings depending on type.
+    - Don't worry about collisions of global variables internally when using Nodes.
   - Polyfills
     - e.g: `textureSample()` function in the vertex shader (not natively supported in WGSL) is correctly transpiled to work.
     - e.g: Automatic correction for the `pow()` function, which didn't accept negative bases on Windows/DirectX using WGSL.
