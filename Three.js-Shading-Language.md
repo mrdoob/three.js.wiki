@@ -214,7 +214,7 @@ Access **material**, **geometry**, **object**, **camera**, **scene**, **renderer
 ```js
 // Returns a uniform of the material's custom color if it exists 
 
-const mainTask = Fn( ( { material, geometry, object } ) => {
+const customColor = Fn( ( { material, geometry, object } ) => {
 
 	if ( material.customColor !== undefined ) {
 
@@ -228,7 +228,7 @@ const mainTask = Fn( ( { material, geometry, object } ) => {
 
 //
 
-material.colorNode = mainTask();
+material.colorNode = customColor();
 
 ```
 
