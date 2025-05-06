@@ -177,6 +177,7 @@ More declarative("what") vs. imperative("how").
 - Your TSL code automatically benefits from optimizations and workarounds implemented in the Three.js compiler with each new version.
   - Simplifications
     - Automatic type conversions.
+    - Execute a block of code in vertex-stage and get it in fragment-stage just using `vertexStage( node )`.
     - Automatically choose interpolation method for varyings depending on type.
     - Don't worry about collisions of global variables internally when using Nodes.
   - Polyfills
