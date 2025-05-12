@@ -601,7 +601,7 @@ If `varying()` is added only to `material.positionNode`, it will only return a s
 
 ### If-else
 
-`If-else` conditionals can be used within `tsnFn()`. Conditionals in `TSL` are built using the `If` function:
+`If-else` conditionals can be used within `Fn()`. Conditionals in `TSL` are built using the `If` function:
 
 ```js
 If( conditional, function )
