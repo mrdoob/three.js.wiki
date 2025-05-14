@@ -430,9 +430,9 @@ Uniforms are useful to update values of variables like colors, lighting, or tran
 Example:
 
 ```js
-const meshPosition = uniform( mesh.position );
+const myColor = uniform( new THREE.Color( 0x0066FF ) );
 
-material.colorNode = meshPosition;
+material.colorNode = myColor;
 ```
 
 ### `uniform.on*Update()`
