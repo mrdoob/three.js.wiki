@@ -1,6 +1,6 @@
 ## TSL Specification
 
-An Approach to Productive and Maintainable Shader Creation.
+An API to Productive and Maintainable Shader Creation.
 
 - [Introduction](#introduction)
   - [Why TSL?](#why-tsl)
