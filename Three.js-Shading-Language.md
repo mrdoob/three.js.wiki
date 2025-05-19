@@ -848,8 +848,8 @@ material.colorNode = texture( map ).mul( contrast ).add( brightness );
 | Name | Description | Type |
 | -- | -- | -- |
 | `positionGeometry` | Position attribute of geometry. | `vec3` |
-| `positionLocal` | Local variable for position. | `vec3` |
-| `positionWorld` | World position. | `vec3` |
+| `positionLocal` | Transformed local position. | `vec3` |
+| `positionWorld` | Transformed world position. | `vec3` |
 | `positionWorldDirection` | Normalized world direction. | `vec3` |
 | `positionView` | View position. | `vec3` |
 | `positionViewDirection` | Normalized view direction. | `vec3` |
