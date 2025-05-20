@@ -1085,8 +1085,8 @@ Check below for more details about `NodeMaterial` inputs.
 
 | Name | Description | Reference | Type |
 |--|--|--|--|
-| `.metalnessNode` | Replace the logic of `material.metalness * material.metalnessMap`. | `metalnessNode` | `float` |
-| `.roughnessNode` | Replace the logic of `material.roughness * material.roughnessMap`. | `roughnessNode` | `float` |
+| `.metalnessNode` | Replace the logic of `material.metalness * material.metalnessMap`. | `materialMetalness` | `float` |
+| `.roughnessNode` | Replace the logic of `material.roughness * material.roughnessMap`. | `materialRoughness` | `float` |
 
 ## MeshPhysicalNodeMaterial
 
