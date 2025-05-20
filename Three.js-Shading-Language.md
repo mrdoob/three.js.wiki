@@ -1046,7 +1046,7 @@ Check below for more details about `NodeMaterial` inputs.
 
 | Name | Description | Type |
 |--|--|--|
-| `.backdropNode` | Set the current render color to be used before applying `Specular`, useful for `transmission` and `refraction` effects. | `vec3` |
+| `.backdropNode` | Set the current render color to be used before applying `Specular`, useful for `transmission` and `refraction` effects. | `color` |
 | `.backdropAlphaNode` | Define the alpha of `backdropNode`. | `float` |
 
 #### Shadows
