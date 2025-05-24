@@ -4,6 +4,8 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 176 → 177
 
+- `ColorManagement.fromWorkingColorSpace()` has been renamed to `workingToColorSpace()`.
+- `ColorManagement.toWorkingColorSpace()` has been renamed to `colorSpaceToWorking()`.
 - The version of the JSON Object Scene format has been increased from `4.6` to `4.7`.
 - `GLTFExporter` pushes parent node indices first to the glTF JSON. Previously, they came last.
 - `PeppersGhostEffect` has been removed.
