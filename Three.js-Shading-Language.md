@@ -845,7 +845,7 @@ material.colorNode = texture( map ).mul( contrast ).add( brightness );
 
 ## Position
 
-The transformed term reflects the modifications applied by processes such as `skinning`, `morphing`, and similar techniques including following the correct face orientation.
+The transformed term reflects the modifications applied by processes such as `skinning`, `morphing`, and similar techniques including following the correct face orientation for normals.
 
 | Name | Description | Type |
 | -- | -- | -- |
