@@ -858,7 +858,7 @@ The transformed term reflects the modifications applied by processes such as `sk
 
 ## Normal
 
-The term transformed here also includes following the correct orientation of the face.
+The term transformed here also includes following the correct orientation of the face, so that the normals are inverted inside the geometry.
 
 | Name | Description | Type |
 | -- | -- | -- |
