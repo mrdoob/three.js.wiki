@@ -845,6 +845,8 @@ material.colorNode = texture( map ).mul( contrast ).add( brightness );
 
 ## Position
 
+The transformed term reflects the modifications applied by processes such as `skinning`, `morphing`, and similar techniques including following the correct face orientation.
+
 | Name | Description | Type |
 | -- | -- | -- |
 | `positionGeometry` | Position attribute of geometry. | `vec3` |
@@ -854,21 +856,16 @@ material.colorNode = texture( map ).mul( contrast ).add( brightness );
 | `positionView` | View position. | `vec3` |
 | `positionViewDirection` | Normalized view direction. | `vec3` |
 
-> `positionLocal` represents the position after modifications made by `skinning`, `morpher`, etc.
-
 ## Normal
 
 | Name | Description | Type |
 | -- | -- | -- |
 | `normalGeometry` | Normal attribute of geometry. | `vec3` |
 | `normalLocal` | Local variable for normal. | `vec3` |
-| `normalView` | Normalized view normal. | `vec3` |
-| `normalWorld` | Normalized world normal. | `vec3` |
-| `transformedNormalView` | Transformed normal in view space. | `vec3` |
-| `transformedNormalWorld` | Normalized transformed normal in world space. | `vec3` |
-| `transformedClearcoatNormalView` | Transformed clearcoat normal in view space. | `vec3` |
-
-> `transformed*` represents the normal after modifications made by `skinning`, `morpher`, etc.
+| `normalView` | Normalized transformed view normal. | `vec3` |
+| `normalViewGeometry` | Normalized view normal. | `vec3` |
+| `normalWorld` | Normalized transformed world normal. | `vec3` |
+| `normalWorldGeometry` | Normalized world normal. | `vec3` |
 
 ## Tangent
 
@@ -876,10 +873,8 @@ material.colorNode = texture( map ).mul( contrast ).add( brightness );
 | -- | -- | -- |
 | `tangentGeometry` | Tangent attribute of geometry. | `vec4` |
 | `tangentLocal` | Local variable for tangent. | `vec3` |
-| `tangentView` | Normalized view tangent. | `vec3` |
-| `tangentWorld` | Normalized world tangent. | `vec3` |
-| `transformedTangentView` | Transformed tangent in view space. | `vec3` |
-| `transformedTangentWorld` | Normalized transformed tangent in world space. | `vec3` |
+| `tangentView` | Normalized transformed view tangent. | `vec3` |
+| `tangentWorld` | Normalized transformed world tangent. | `vec3` |
 
 ### Bitangent
 
@@ -887,10 +882,8 @@ material.colorNode = texture( map ).mul( contrast ).add( brightness );
 | -- | -- | -- |
 | `bitangentGeometry` | Normalized bitangent in geometry space. | `vec3` |
 | `bitangentLocal` | Normalized bitangent in local space. | `vec3` |
-| `bitangentView` | Normalized bitangent in view space. | `vec3` |
-| `bitangentWorld` | Normalized bitangent in world space. | `vec3` |
-| `transformedBitangentView` | Normalized transformed bitangent in view space. | `vec3` |
-| `transformedBitangentWorld` | Normalized transformed bitangent in world space. | `vec3` |
+| `bitangentView` | Normalized transformed bitangent in view space. | `vec3` |
+| `bitangentWorld` | Normalized transformed bitangent in world space. | `vec3` |
 
 ## Camera
 
