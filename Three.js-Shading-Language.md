@@ -668,23 +668,24 @@ A Switch-Case statement is an alternative way to express conditional logic compa
 ```js
 const col = color().toVar();
 
-Switch( 0 ).Case( 0, () => {
+Switch( 0 )
+	.Case( 0, () => {
 
-	col.assign( color( 1, 0, 0 ) );
+		col.assign( color( 1, 0, 0 ) );
 
-} ).Case( 1, () => {
+	} ).Case( 1, () => {
 
-	col.assign( color( 0, 1, 0 ) );
+		col.assign( color( 0, 1, 0 ) );
 
-} ).Case( 2, 3, () => {
+	} ).Case( 2, 3, () => {
 
-	col.assign( color( 0, 0, 1 ) );
+		col.assign( color( 0, 0, 1 ) );
 
-} ).Default( () => {
+	} ).Default( () => {
 
-	col.assign( color( 1, 1, 1 ) );
+		col.assign( color( 1, 1, 1 ) );
 
-} );
+	} );
 ```
 Notice that there are some rules when using this syntax which differentiate TSL from JavaScript:
 
