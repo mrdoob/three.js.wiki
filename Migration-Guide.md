@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 178 → 179
+
+- `USDZLoader` has been deprecated. Please use `USDLoader` instead.
+
 ## 177 → 178
 
 - `MultiplyBlending` and `SubtractiveBlending` now require `Material.premultipliedAlpha` set to `true`.
