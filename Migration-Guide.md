@@ -5,6 +5,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 ## 178 → 179
 
 - `USDZLoader` has been deprecated. Please use `USDLoader` instead.
+- `reverseDepthBuffer` in `WebGLRenderer` must be used with `camera.coordinateSystem = THREE.ReversedCoordinateSystem` for correct results now.
 
 ## 177 → 178
 
