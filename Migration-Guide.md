@@ -4,6 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 178 → 179
 
+- The `Timer` module has been moved into the core. There is no need to import the module as a separate add-on anymore since it is now accessible over the `THREE` namespace.
 - `USDZLoader` has been deprecated. Please use `USDLoader` instead.
 - `reverseDepthBuffer` in `WebGLRenderer` must be used with `camera.coordinateSystem = THREE.ReversedCoordinateSystem;` for correct results now.
 
