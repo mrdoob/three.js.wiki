@@ -6,6 +6,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 - The `Timer` module has been moved into the core. There is no need to import the module as a separate add-on anymore since it is now accessible over the `THREE` namespace.
 - `USDZLoader` has been deprecated. Please use `USDLoader` instead.
+- `TRAAPassNode` node is now `TRAANode` and requires a new setup. Please refer to [webgpu_postprocessing_traa](https://threejs.org/examples/webgpu_postprocessing_traa) for a complete code example.
 - `reverseDepthBuffer` in `WebGLRenderer` must be used with `camera.reversedDepth = true;` for correct results now.
 - The `reverseDepthBuffer` parameter in `WebGLRenderer` has been renamed to `reversedDepthBuffer`.
 
