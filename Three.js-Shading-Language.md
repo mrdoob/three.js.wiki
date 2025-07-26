@@ -602,6 +602,8 @@ const colors = array( [
 ] );
 
 const greenColor = colors.element( 1 );
+
+// greenColor: vec3( 0, 1, 0 )
 ```
 
 #### Fixed size
@@ -609,7 +611,7 @@ const greenColor = colors.element( 1 );
 ```js
 const a = array( 'vec3', 2 );
 
-// result: [ vec3( 0, 0, 0 ), vec3( 0, 0, 0 ) ]
+// a: [ vec3( 0, 0, 0 ), vec3( 0, 0, 0 ) ]
 ```
 
 #### Fill with a default value
@@ -617,7 +619,7 @@ const a = array( 'vec3', 2 );
 ```js
 const a = vec3( 0, 0, 1 ).toArray( 2 ); 
 
-// result: [ vec3( 0, 0, 1 ), vec3( 0, 0, 1 ) ]
+// a: [ vec3( 0, 0, 1 ), vec3( 0, 0, 1 ) ]
 ```
 
 To access the values you can use `a[ 1 ]` or `a.element( 1 )`. The difference is that `a[ 1 ]` only allows constant values, while `a.element( 1 )` allows the use of dynamic values such as `a.element( index )` where index is a node.
