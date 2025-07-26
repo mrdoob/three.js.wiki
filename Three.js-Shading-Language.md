@@ -526,7 +526,7 @@ export const oscSine = ( t = time ) => t.add( 0.75 ).mul( Math.PI * 2 ).sin().mu
 ```
 > Both above can be called with `oscSin( value )`.
 
-TSL allows the entry of parameters as objects, this is useful in functions that have many optional arguments.
+TSL allows the entry of parameters as object, this is useful in functions that have many optional arguments.
 
 Example:
 
@@ -538,6 +538,22 @@ const oscSine = Fn( ( { timer = time } ) => {
 } );
 
 const value = oscSine( { timer: value } );
+```
+
+Parameters as object also allows traditional calls as an array, enabling different types of usage.
+
+```js
+const col = Fn( ( { r, g, b } ) => {
+
+	return vec3( r, g, b );
+
+} );
+
+
+// Any of the options below will return a green color.
+
+material.colorNode = col( 0, 1, 0 ); // option 1
+material.colorNode = col( { r: 0, g: 1, b: 0 } ); // option 2
 ```
 
 If you want to use an export function compatible with `tree shaking`, remember to use `/*@__PURE__*/`
