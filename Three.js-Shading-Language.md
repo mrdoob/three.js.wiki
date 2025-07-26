@@ -16,6 +16,7 @@ An Approach to Productive and Maintainable Shader Creation.
 - [Function](#function)
 - [Variables](#variables)
 - [Array](#array)
+  - [Array Uniform](#array-uniform)
 - [Varying](#varying)
 - [Conditional](#conditional)
   - [If-else](#if-else)
@@ -621,6 +622,31 @@ const a = vec3( 0, 0, 1 ).toArray( 2 );
 
 // a: [ vec3( 0, 0, 1 ), vec3( 0, 0, 1 ) ]
 ```
+
+#### Define a type explicitly
+
+```js
+const a = array( [ 0, 1, 2 ], 'uint' );
+const value = a.element( 1 );
+
+// value: 1u
+```
+
+### Array Uniform
+
+It is possible to use the same array logic for uniforms using Three.js native components or primitive values.
+
+```js
+const tintColors = uniformArray( [
+	new Color( 1, 0, 0 ),
+	new Color( 0, 1, 0 ),
+	new Color( 0, 0, 1 )
+], 'color' );
+
+const redColor = tintColors.element( 0 );
+```
+
+#### Accessing values
 
 To access the values you can use `a[ 1 ]` or `a.element( 1 )`. The difference is that `a[ 1 ]` only allows constant values, while `a.element( 1 )` allows the use of dynamic values such as `a.element( index )` where index is a node.
 
