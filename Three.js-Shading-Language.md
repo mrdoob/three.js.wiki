@@ -16,7 +16,6 @@ An Approach to Productive and Maintainable Shader Creation.
 - [Function](#function)
 - [Variables](#variables)
 - [Array](#array)
-  - [Constant and Runtime](#array)
   - [Uniform](#array-uniform)
 - [Varying](#varying)
 - [Conditional](#conditional)
