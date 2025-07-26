@@ -596,9 +596,9 @@ The array() function in TSL allows creating constant or dynamic value arrays; th
 
 ```js
 const colors = array( [
-	vec3( 1, 0, 0 ), // red
-	vec3( 0, 1, 0 ), // green
-	vec3( 0, 0, 1 )  // blue
+	vec3( 1, 0, 0 ),
+	vec3( 0, 1, 0 ),
+	vec3( 0, 0, 1 )
 ] );
 
 const greenColor = colors.element( 1 );
