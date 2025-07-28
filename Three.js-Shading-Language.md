@@ -1130,7 +1130,7 @@ Check below for more details about `NodeMaterial` inputs.
 |--|--|--|--|
 | `.castShadowNode` | Control the `color` and `opacity` of the shadow that will be projected by the material. |  | `vec4` |
 | `.receivedShadowNode` | Handle the shadow cast on the material. |  | `Fn()` |
-| `.shadowPositionNode` | Define the shadow projection position in world-space. | `shadowPositionWorld` | `vec3` |
+| `.receivedShadowPositionNode` | Define the shadow projection position in world-space. | `shadowPositionWorld` | `vec3` |
 | `.aoNode` | Replace the logic of `material.aoMap * aoMapIntensity`. | `materialAO` | `float` |
 
 #### Output
