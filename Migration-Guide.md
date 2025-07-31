@@ -9,6 +9,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `TRAAPassNode` node is now `TRAANode` and requires a new setup. Please refer to [webgpu_postprocessing_traa](https://threejs.org/examples/webgpu_postprocessing_traa) for a complete code example.
 - The `reverseDepthBuffer` parameter in `WebGLRenderer` has been renamed to `reversedDepthBuffer`.
 - The TSL method `label()` has been renamed to `setName()`.
+- `GaussianBlurNode` has now an improved blur with a less blocky appearance. Custom `sigma` values must be doubled to restore the previous blur strength.
 
 ## 177 → 178
 
