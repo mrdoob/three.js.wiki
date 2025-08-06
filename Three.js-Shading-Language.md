@@ -1004,7 +1004,7 @@ Screen nodes will return the values related to the current `frame buffer`, eithe
 | -- | -- | -- |
 | `screenUV` | Returns the normalized frame buffer coordinate. | `vec2` |
 | `screenCoordinate` | Returns the frame buffer coordinate in physical pixel units. | `vec2` |
-| `screentSize` | Returns the frame buffer size in physical pixel units. | `vec2` |
+| `screenSize` | Returns the frame buffer size in physical pixel units. | `vec2` |
 
 ## Viewport
 
