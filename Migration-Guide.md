@@ -5,8 +5,9 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 ## 179 → 178
 
 - `DepthOfFieldNode` has a new implementation with a new API. Please refer to [webgpu_postprocessing_dof](https://threejs.org/examples/webgpu_postprocessing_dof) for a complete code example.
-- `RGBMLoader` has been removed. Please migrate to other HDR formats and use `EXRLoader`, `RGBELoader`, `HDRCubeTextureLoader` or `UltraHDRLoader` instead.
 - `RGBELoader` has been renamed to `HDRLoader`.
+- `RGBMLoader` has been removed. Please migrate to other HDR formats and use `EXRLoader`, `HDRLoader`, `HDRCubeTextureLoader` or `UltraHDRLoader` instead.
+
 
 ## 178 → 179
 
