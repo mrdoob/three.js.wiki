@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 179 → 180
+
+- The `resolution` properties of `ReflectorNode`, `AnamorphicNode` and `GaussianBlurNode` have been renamed to `resolutionScale`. Besides, they are now scalar values, not `Vector2` anymore.
+
 ## 179 → 178
 
 - `DepthOfFieldNode` has a new implementation with a new API. Please refer to [webgpu_postprocessing_dof](https://threejs.org/examples/webgpu_postprocessing_dof) for a complete code example.
