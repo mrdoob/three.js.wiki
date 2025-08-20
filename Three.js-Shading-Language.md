@@ -790,7 +790,7 @@ Loop( count, ( { i } ) => {
 ```
 However, it is also possible to define a start and end ranges, data types and loop conditions:
 ```js
-Loop( { start: int( 0 ), end: int( 10 ), type: 'int', condition: '<' }, ( { i } ) => {
+Loop( { start: int( 0 ), end: int( 10 ), type: 'int', condition: '<', name: 'i' }, ( { i } ) => {
 
 } );
 ```
