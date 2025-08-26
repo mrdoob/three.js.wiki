@@ -698,8 +698,7 @@ const limitPosition = Fn( ( { position } ) => {
 
 	const limit = 10;
 
-	// Convert to variable using `.toVar()` to be able to use assignments.
-	const result = position.toVec3().toVar();
+	const result = vec3( position );
 
 	If( result.y.greaterThan( limit ), () => {
 
@@ -721,8 +720,7 @@ const limitPosition = Fn( ( { position } ) => {
 
 	const limit = 10;
 
-	// Convert to variable using `.toVar()` to be able to use assignments.
-	const result = position.toVec3().toVar();
+	const result = vec3( position );
 
 	If( result.y.greaterThan( limit ), () => {
 
@@ -745,7 +743,7 @@ material.positionNode = limitPosition( { position: positionLocal } );
 A Switch-Case statement is an alternative way to express conditional logic compared to If-Else.
 
 ```js
-const col = color().toVar();
+const col = color();
 
 Switch( 0 )
 	.Case( 0, () => {
@@ -806,7 +804,7 @@ Loop( { start: 10 }, () => {} );
 ```
 It is possible to execute with boolean values, similar to the `while` syntax.
 ```js
-const value = float( 0 ).toVar();
+const value = float( 0 );
 
 Loop( value.lessThan( 10 ), () => {
 
