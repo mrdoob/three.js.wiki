@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 180 → 181
+
+- The TSL object `PI2` has been renamed to `TWO_PI`.
+
 ## 179 → 180
 
 - `DepthOfFieldNode` has a new implementation with a new API. Please refer to [webgpu_postprocessing_dof](https://threejs.org/examples/webgpu_postprocessing_dof) for a complete code example.
