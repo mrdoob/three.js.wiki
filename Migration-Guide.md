@@ -6,7 +6,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 - The TSL object `PI2` has been renamed to `TWO_PI`.
 - `GTAONode` uses an optimized format for its internal AO render target now. The AO is now only accessible in the `r` channel. The AO blend on application level should use this formula now: `vec4( scenePassColor.rgb.mul( aoPass.r ), scenePassColor.a );`
-- `PassNode.setResolution()` and `PassNode.getResolution()` have been renamed to `setResolutionScale()` and `getResolutionScale()`.
+- The methods `setResolution()` and `getResolution()` of `PassNode` have been renamed to `setResolutionScale()` and `getResolutionScale()`.
 
 ## 179 → 180
 
