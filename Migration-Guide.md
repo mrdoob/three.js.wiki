@@ -15,6 +15,8 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `RGBELoader` has been renamed to `HDRLoader`.
 - `RGBMLoader` has been removed. Please migrate to other HDR formats and use `EXRLoader`, `HDRLoader`, `HDRCubeTextureLoader` or `UltraHDRLoader` instead.
 - The `resolution` properties of `ReflectorNode`, `AnamorphicNode` and `GaussianBlurNode` have been renamed to `resolutionScale`. Besides, they are now scalar values, not `Vector2` anymore.
+- The `USE_REVERSEDEPTHBUF` define in `WebGLRenderer` has been renamed to `USE_REVERSED_DEPTH_BUFFER`.
+- The `USE_LOGDEPTHBUF` define in `WebGLRenderer` has been renamed to `USE_LOGARITHMIC_DEPTH_BUFFER`.
 
 
 ## 178 → 179
