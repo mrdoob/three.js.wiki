@@ -220,7 +220,7 @@ Access **material**, **geometry**, **object**, **camera**, **scene**, **renderer
 
 const customColor = Fn( ( { material, geometry, object } ) => {
 
-	if ( material.customColor !== undefined ) {
+	if ( material.userData.customColor !== undefined ) {
 
 		return uniform( material.customColor );
 
