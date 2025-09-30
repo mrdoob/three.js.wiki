@@ -222,7 +222,7 @@ const customColor = Fn( ( { material, geometry, object } ) => {
 
 	if ( material.userData.customColor !== undefined ) {
 
-		return uniform( material.customColor );
+		return uniform( material.userData.customColor );
 
 	}
 
