@@ -216,7 +216,7 @@ materialC.colorNode = sharedColor.add( .5 );
 Access **material**, **geometry**, **object**, **camera**, **scene**, **renderer** and more directly from a TSL function. Function calls are only performed at the time of building the shader allowing you to customize the function according to the object's setup.
 
 ```js
-// Returns a uniform of the material's custom color if it exists 
+// Returns an uniform of the material's custom color if it exists 
 
 const customColor = Fn( ( { material, geometry, object } ) => {
 
