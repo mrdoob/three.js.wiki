@@ -509,7 +509,7 @@ const result = a.add( b ); // output: 3
 
 ## Function
 
-### `Fn( function, layout === null )`
+### `Fn( function, layout = null )`
 
 It is possible to use classic JS functions or a `Fn()` interface. The main difference is that `Fn()` creates a controllable environment, allowing the use of `stack` where you can use `assign` and `conditional`, while the classic function only allows inline approaches.
 
