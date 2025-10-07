@@ -5,6 +5,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 ## 180 → 181
 
 - `renderAsync()` of `WebGPURenderer` as well as other async methods like `clearAsync()`, `initTextureAsync()` or `hasFeatureAsync()` have been deprecated. Before the sync versions of the methods can be called, the instance of `WebGPURenderer` must be initialized. That happens automatically inside your animation loop defined via `renderer.setAnimationLoop()` or manually if you call `await renderer.init()`. The latter call might be necessary if you use on-demand rendering or perform feature detection.
+- `waitForGPU()` has been removed from `WebGPURenderer`. Read [#32012](https://github.com/mrdoob/three.js/issues/32012) for details.
 - The TSL object `PI2` has been renamed to `TWO_PI`.
 - The internal AO render target of `GTAONode` has been optimized. The AO is now only accessible in the `r` channel. The AO blend on application level should use this formula now: `vec4( scenePassColor.rgb.mul( aoPass.r ), scenePassColor.a );`
 - The methods `setResolution()` and `getResolution()` of `PassNode` have been renamed to `setResolutionScale()` and `getResolutionScale()`.
