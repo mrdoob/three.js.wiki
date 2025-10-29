@@ -4,9 +4,9 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 180 → 181
 
-- The way indirect specular light for PBR materials is computed has been improved. This change slightly changes the overall appearance of PBR materials. More details in: https://github.com/mrdoob/three.js/pull/32054
-- PBR materials now better conserve energy, primarily rough materials (roughness > 0.5) which leads to more physically correct results. That means rough materials tend to be a bit brighter than in previous versions. More details in: https://github.com/mrdoob/three.js/pull/32072
-- PMREM reflections have been improved. More details in: https://github.com/mrdoob/three.js/pull/32102 and https://github.com/mrdoob/three.js/pull/32134.
+- The way indirect specular light for PBR materials is computed has been improved. This change slightly changes the overall appearance of PBR materials. More details in: [#32054](https://github.com/mrdoob/three.js/pull/32054)
+- PBR materials now better conserve energy, primarily rough materials (roughness > 0.5) which leads to more physically correct results. That means rough materials tend to be a bit brighter than in previous versions. More details in: [#32072](https://github.com/mrdoob/three.js/pull/32072)
+- PMREM reflections have been improved. More details in: [#32102](https://github.com/mrdoob/three.js/pull/32102) and [#32134](https://github.com/mrdoob/three.js/pull/32134).
 - `renderAsync()` and `computerAsync()` of `WebGPURenderer` as well as other async methods like `clearAsync()`, `initTextureAsync()` or `hasFeatureAsync()` have been deprecated. Before the sync versions of the methods can be called, the instance of `WebGPURenderer` must be initialized. That happens automatically inside your animation loop defined via `renderer.setAnimationLoop()` or manually if you call `await renderer.init()`. The latter call might be necessary if you use on-demand rendering or perform feature detection.
 - `waitForGPU()` has been removed from `WebGPURenderer`. Read [#32012](https://github.com/mrdoob/three.js/issues/32012) for details.
 - `KTX2Loader.detectSupportAsync()` has been deprecated. Use `detectSupport()` instead after the renderer has been initialized via `await renderer.init()`.
