@@ -2,7 +2,7 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
-## 181 182
+## 181 → 182
 
 - `VOXLoader.load()` has been changed. The result object in the `onLoad()` callback now holds a scene with parsed meshes. Please check out the VOX examples for more details: https://threejs.org/examples/?q=vox
 
