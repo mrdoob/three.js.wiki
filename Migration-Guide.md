@@ -4,6 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 181 → 182
 
+- The `colorBufferType` parameter of `WebGPURenderer` has been renamed to `outputBufferType`. `getColorBufferType()` has been renamed to `getOutputBufferType()`.
 - `VOXLoader.load()` has been changed. The result object in the `onLoad()` callback now holds a scene with parsed meshes. Please check out the VOX examples for more details: https://threejs.org/examples/?q=vox
 
 ## 180 → 181
