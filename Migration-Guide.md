@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 182 → 183
+
+- `MeshPostProcessingMaterial` has been removed.
+
 ## 181 → 182
 
 - `PCFSoftShadowMap` is now deprecated. Use `PCFShadowMap` which is now soft as well.
