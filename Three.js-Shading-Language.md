@@ -1128,6 +1128,7 @@ Check below for more details about `NodeMaterial` inputs.
 | Name | Description | Reference | Type |
 |--|--|--|--|
 | `.castShadowNode` | Control the `color` and `opacity` of the shadow that will be projected by the material. |  | `vec4` |
+| `.maskShadowNode` | Define a custom mask for the shadow. |  | `bool` |
 | `.receivedShadowNode` | Handle the shadow cast on the material. |  | `Fn()` |
 | `.receivedShadowPositionNode` | Define the shadow projection position in world-space. | `shadowPositionWorld` | `vec3` |
 | `.aoNode` | Replace the logic of `material.aoMap * aoMapIntensity`. | `materialAO` | `float` |
@@ -1136,6 +1137,7 @@ Check below for more details about `NodeMaterial` inputs.
 
 | Name | Description | Reference | Type |
 |--|--|--|--|
+| `.maskNode` | Define the material's mask. Unlike opacity, it is discarded at the beginning of rendering, optimizing the process. |  | `bool` |
 | `.mrtNode` | Define a different MRT than the one defined in `pass()`. |  | `mrt()` |
 | `.outputNode` | Defines the material's final output. | `output` | `vec4` |
 
