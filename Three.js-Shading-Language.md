@@ -1115,10 +1115,10 @@ const matcap = texture( matcapMap, matcapUV );
 
 | Variable | Description | Type |
 | -- | -- | -- |
-| `oscSine( timer = timerGlobal )` | Generates a sine wave oscillation based on a timer. | `float` |
-| `oscSquare( timer = timerGlobal )` | Generates a square wave oscillation based on a timer. | `float` |
-| `oscTriangle( timer = timerGlobal )` | Generates a triangle wave oscillation based on a timer. | `float` |
-| `oscSawtooth( timer = timerGlobal )` | Generates a sawtooth wave oscillation based on a timer. | `float` |
+| `oscSine( timer = time )` | Generates a sine wave oscillation based on a timer. | `float` |
+| `oscSquare( timer = time )` | Generates a square wave oscillation based on a timer. | `float` |
+| `oscTriangle( timer = time )` | Generates a triangle wave oscillation based on a timer. | `float` |
+| `oscSawtooth( timer = time )` | Generates a sawtooth wave oscillation based on a timer. | `float` |
 
 ## Timer
 
