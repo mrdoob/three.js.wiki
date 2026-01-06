@@ -4,7 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 182 → 183
 
-- The custom gamma correction of `Sky` and `SkyMesh` has been removed. The effect looks different compared to previous versions and it is not possible to restore the previous look with a different parameterization.
+- The custom gamma correction of `Sky` and `SkyMesh` has been removed. The effect looks different compared to previous versions and it is not possible to restore the previous look with a different parameterization. [#32677](https://github.com/mrdoob/three.js/pull/32677)
 - `MeshPostProcessingMaterial` has been removed.
 
 ## 181 → 182
