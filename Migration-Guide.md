@@ -4,6 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 182 → 183
 
+- The shadows in `WebGPURenderer` have been improved. It might be necessary to remove  or decrease shadow bias values that were previously necessary to mitigate shadow acne.
 - The scene position of `RoomEnvironment` has been updated. When using `RoomEnvironment` to generate a PMREM, the resulting lighting will look different now. More details in:  [#32646](https://github.com/mrdoob/three.js/pull/32646)
 - A legacy gamma correction of `Sky` and `SkyMesh` has been removed. The effect looks different compared to previous versions and it is not possible to restore the previous look with a different parameterization. More details in: [#32677](https://github.com/mrdoob/three.js/pull/32677)
 - `MeshPostProcessingMaterial` has been removed.
