@@ -5,6 +5,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 ## 182 → 183
 
 - `PostProcessing` has been renamed to `RenderPipeline`.
+- The blend of `SSRNode` has been changed. Instead of using `blendColor()`, use additive blending.
 - `Clock` has been deprecated. Please use `Timer` instead.
 - The shadows in `WebGPURenderer` have been improved. It might be necessary to remove  or decrease shadow bias values that were previously necessary to mitigate shadow acne.
 - The scene position of `RoomEnvironment` has been updated. When using `RoomEnvironment` to generate a PMREM, the resulting lighting will look different now. More details in:  [#32646](https://github.com/mrdoob/three.js/pull/32646)
