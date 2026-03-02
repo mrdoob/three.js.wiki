@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 183 → 184
+
+- The background and environment map rotation has been aligned to how 3D objects are rotated.
+
 ## 182 → 183
 
 - `PostProcessing` has been renamed to `RenderPipeline`.
