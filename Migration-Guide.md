@@ -4,8 +4,9 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 183 → 184
 
-- In `WebGLRenderer`, the background and environment map rotation has been aligned to how 3D objects are rotated.
+- In `WebGLRenderer`, the background and environment map rotation has been aligned to how 3D objects are rotated, see [#33077](https://github.com/mrdoob/three.js/pull/33077)
 - `FirstPersonControls` has a new interaction model and improved mobile support, see [#33124](https://github.com/mrdoob/three.js/pull/33124).
+- If you manually define pixel storage values over the raw WebGL 2 rendering context, use `renderer.state.pixelStorei()` now, see [#33227](https://github.com/mrdoob/three.js/pull/33227).
 
 ## 182 → 183
 
