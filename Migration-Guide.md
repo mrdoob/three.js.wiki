@@ -9,7 +9,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - If you manually define pixel storage values over the raw WebGL 2 rendering context, use `renderer.state.pixelStorei()` now, see [#33227](https://github.com/mrdoob/three.js/pull/33227).
 - `FBXLoader` now automatically converts +Z-up models into +Y-up. Manual rotations on app level can be removed.
 - `VTKLoader` has been deprecated, see [#33363](https://github.com/mrdoob/three.js/pull/33363).
-- `FileLoader.load()` and `ImageBitmapLoader.load()` have not return value anymore. Always use the `onLoad()` callback to retrieve the file or image bitmap, see [#33380](https://github.com/mrdoob/three.js/pull/33380).
+- `FileLoader.load()` and `ImageBitmapLoader.load()` have no return value anymore. Always use the `onLoad()` callback to retrieve the file or image bitmap, see [#33380](https://github.com/mrdoob/three.js/pull/33380).
 
 ## 182 → 183
 
