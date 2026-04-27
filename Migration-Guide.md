@@ -2,6 +2,8 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+- The `clearColor` and `clearAlpha` properties of `SSAAPassNode` have been removed, see [#33478](https://github.com/mrdoob/three.js/pull/33478). Manage clear colors over the renderer.
+
 ## 183 → 184
 
 - The background and environment map rotation has been aligned to how 3D objects are rotated, see [#33077](https://github.com/mrdoob/three.js/pull/33077) and [#33232](https://github.com/mrdoob/three.js/pull/33232).
