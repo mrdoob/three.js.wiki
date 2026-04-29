@@ -5,6 +5,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 ## 184 → 185
 
 - The `clearColor` and `clearAlpha` properties of `SSAAPassNode` have been removed, see [#33478](https://github.com/mrdoob/three.js/pull/33478). Manage clear colors over the renderer.
+- `SVGLoader.createShapes()` has been deprecated. Use `shapePaths.toShapes()` instead.
 
 ## 183 → 184
 
