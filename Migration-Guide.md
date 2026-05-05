@@ -67,6 +67,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - The `reverseDepthBuffer` parameter in `WebGLRenderer` has been renamed to `reversedDepthBuffer`.
 - The TSL method `label()` has been renamed to `setName()`.
 - `GaussianBlurNode` has now an improved blur with a less blocky appearance. Custom `sigma` values must be doubled to restore the previous blur strength.
+- `RawTexture` has been renamed to `ExternalTexture`.
 
 ## 177 → 178
 
