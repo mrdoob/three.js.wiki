@@ -7,6 +7,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `WebGPURenderer` has changed how premultiplied alpha is implemented, see [#33369](https://github.com/mrdoob/three.js/issues/33369). If you experience blending issues after the upgrade, configure an opaque background color via `Scene.background` or by using an opaque clear color via `renderer.setClearColor()`. Only use transparent background or clear colors if your application has to blend with the HTML background.
 - The `clearColor` and `clearAlpha` properties of `SSAAPassNode` have been removed, see [#33478](https://github.com/mrdoob/three.js/pull/33478). Clear colors must be set over the renderer.
 - `SVGLoader.createShapes()` has been deprecated. Use `shapePaths.toShapes()` instead, see [#33503](https://github.com/mrdoob/three.js/pull/33503).
+- `AnamorphicNode` has been removed. Use `BloomNode` like demonstrated in [#33600](https://github.com/mrdoob/three.js/pull/33600).
 
 ## 183 → 184
 
