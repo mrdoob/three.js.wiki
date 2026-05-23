@@ -8,7 +8,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - The `clearColor` and `clearAlpha` properties of `SSAAPassNode` have been removed, see [#33478](https://github.com/mrdoob/three.js/pull/33478). Clear colors must be set over the renderer.
 - `SVGLoader.createShapes()` has been deprecated. Use `shapePaths.toShapes()` instead, see [#33503](https://github.com/mrdoob/three.js/pull/33503).
 - `AnamorphicNode` has been removed. Use `BloomNode` like demonstrated in [#33600](https://github.com/mrdoob/three.js/pull/33600).
-- `DRACOLoader.setDecoderConfig()` has been deprecated. In the future, `DRACOLoader` will always using WASM.
+- `DRACOLoader.setDecoderConfig()` has been deprecated, see [#33602](https://github.com/mrdoob/three.js/pull/33602). In the future, `DRACOLoader` will always using WASM.
 - `PLYLoader` now honors the PLY data types when creating buffer attributes, see [#33622](https://github.com/mrdoob/three.js/pull/33622). If your PLY files hold `float64`/`double` data fields, the loader produces now buffer attributes with `Float64Array`. If you want to render such data, you must convert the attributes to `Float32BufferAttribute`.
 
 ## 183 → 184
