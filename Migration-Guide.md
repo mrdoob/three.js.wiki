@@ -10,7 +10,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `AnamorphicNode` has been removed. Use `BloomNode` like demonstrated in [#33600](https://github.com/mrdoob/three.js/pull/33600).
 - `DRACOLoader.setDecoderConfig()` has been deprecated, see [#33602](https://github.com/mrdoob/three.js/pull/33602). In the future, `DRACOLoader` will always using WASM.
 - `PLYLoader` now honors the PLY data types when creating buffer attributes, see [#33622](https://github.com/mrdoob/three.js/pull/33622). If your PLY files hold `float64`/`double` data fields, the loader produces now buffer attributes with `Float64Array`. If you want to render such data, you must convert the attributes to `Float32BufferAttribute`.
-- `PLYExporter` now honors the buffer attribute data type when creating a PLY file, see [#33625](https://github.com/mrdoob/three.js/pull/33625). If you experience compatibility issues with exported PLY files, please update the buffer attribute type of your geometries. This is most likely to happen with vertex colors which data type not depends on the buffer attribute. Only attributes with `Uint8Array` are going to be exported to `uchar`.
+- `PLYExporter` now honors the buffer attribute data type when creating a PLY file, see [#33625](https://github.com/mrdoob/three.js/pull/33625). If you experience compatibility issues with exported PLY files, please update the buffer attribute type of your geometries. This is most likely to happen with vertex colors. Only color attributes with `Uint8Array` are going to be exported to `uchar`.
 
 ## 183 → 184
 
