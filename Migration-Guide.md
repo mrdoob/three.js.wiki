@@ -12,6 +12,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `PLYLoader` now honors the PLY data types when creating buffer attributes, see [#33622](https://github.com/mrdoob/three.js/pull/33622). If your PLY files hold `float64`/`double` data fields, the loader produces now buffer attributes with `Float64Array`. If you want to render such data, you must convert the attributes to `Float32BufferAttribute`.
 - `PLYExporter` now honors the buffer attribute data type when creating a PLY file, see [#33625](https://github.com/mrdoob/three.js/pull/33625). If you experience compatibility issues with exported PLY files, please update the buffer attribute type of your geometries. This is most likely to happen with vertex colors. Only color attributes with `Uint8Array` are going to be exported to `uchar`.
 - `GTAONode` computes no a more physically correct ambient occlusion, see [#33654](https://github.com/mrdoob/three.js/pull/33654). However, the new AO tends to be darker and reaches wider than the previous one. Consider to lower `radius` and `scale` as a compensation.
+- `LWOLoader` has been deprecated, see [#33621](https://github.com/mrdoob/three.js/pull/33621).
 
 ## 183 → 184
 
