@@ -15,6 +15,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `LWOLoader` has been deprecated, see [#33621](https://github.com/mrdoob/three.js/pull/33621).
 - The TSL function `directionToColor()` has been renamed to `packNormalToRGB()`.
 - The TSL function `colorToDirection()` has been renamed to `unpackRGBToNormal()`.
+- In the WebGL shaders, `inverseTransformDirection()` has been deprecated. Use `transformNormalByInverseViewMatrix()` to transform a normal vector, and use `transformDirectionByInverseViewMatrix()` to transform a direction vector.
 
 
 ## 183 → 184
