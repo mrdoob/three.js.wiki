@@ -13,8 +13,8 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `PLYExporter` now honors the buffer attribute data type when creating a PLY file, see [#33625](https://github.com/mrdoob/three.js/pull/33625). If you experience compatibility issues with exported PLY files, please update the buffer attribute type of your geometries. This is most likely to happen with vertex colors. Only color attributes with `Uint8Array` are going to be exported to `uchar`.
 - `GTAONode` computes no a more physically correct ambient occlusion, see [#33654](https://github.com/mrdoob/three.js/pull/33654). However, the new AO tends to be darker and reaches wider than the previous one. Consider to lower `radius` and `scale` as a compensation.
 - `LWOLoader` has been deprecated, see [#33621](https://github.com/mrdoob/three.js/pull/33621).
-- The TSL function `directionToColor()` has been renamed to `packNormalToRGB()`.
-- The TSL function `colorToDirection()` has been renamed to `unpackRGBToNormal()`.
+- The TSL function `directionToColor()` has been renamed to `packNormalToRGB()`, see [#33715](https://github.com/mrdoob/three.js/pull/33715).
+- The TSL function `colorToDirection()` has been renamed to `unpackRGBToNormal()`, see [#33715](https://github.com/mrdoob/three.js/pull/33715).
 - In the WebGL shaders, `inverseTransformDirection()` has been deprecated. Use `transformNormalByInverseViewMatrix()` to transform a normal vector, and use `transformDirectionByInverseViewMatrix()` to transform a direction vector.
 - `Object3D.updateWorldMatrix()` now honors the `Object3D.matrixWorldNeedsUpdate` flag, see [#33746](https://github.com/mrdoob/three.js/pull/33746). Whenever you set `Object.matrixAutoUpdate` to `false` and directly update `Object3D.matrix`, you must set `Object3D.matrixWorldNeedsUpdate` to `true` to indicate a world matrix update is required.
 
