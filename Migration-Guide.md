@@ -15,7 +15,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `LWOLoader` has been deprecated, see [#33621](https://github.com/mrdoob/three.js/pull/33621).
 - The TSL function `directionToColor()` has been renamed to `packNormalToRGB()`, see [#33715](https://github.com/mrdoob/three.js/pull/33715).
 - The TSL function `colorToDirection()` has been renamed to `unpackRGBToNormal()`, see [#33715](https://github.com/mrdoob/three.js/pull/33715).
-- In the WebGL shaders, `inverseTransformDirection()` has been deprecated. Use `transformNormalByInverseViewMatrix()` to transform a normal vector, and use `transformDirectionByInverseViewMatrix()` to transform a direction vector.
+- In the WebGL shaders, `inverseTransformDirection()` has been deprecated, see [#33351](https://github.com/mrdoob/three.js/pull/33351). Use `transformNormalByInverseViewMatrix()` to transform a normal vector, and use `transformDirectionByInverseViewMatrix()` to transform a direction vector.
 - `Object3D.updateWorldMatrix()` now honors the `Object3D.matrixWorldNeedsUpdate` flag, see [#33746](https://github.com/mrdoob/three.js/pull/33746). Whenever you set `Object.matrixAutoUpdate` to `false` and directly update `Object3D.matrix`, you must set `Object3D.matrixWorldNeedsUpdate` to `true` to indicate a world matrix update is required.
 
 ## 183 → 184
