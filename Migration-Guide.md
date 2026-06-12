@@ -19,6 +19,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `Object3D.updateWorldMatrix()` now honors the `Object3D.matrixWorldNeedsUpdate` flag, see [#33746](https://github.com/mrdoob/three.js/pull/33746). Whenever you set `Object.matrixAutoUpdate` to `false` and directly update `Object3D.matrix`, you must set `Object3D.matrixWorldNeedsUpdate` to `true` to indicate a world matrix update is required.
 - `TiledLighting` has been removed, see [#33751](https://github.com/mrdoob/three.js/pull/33751). Please use `ClusteredLighting` instead.
 - `Matrix3.translate()`, `Matrix3.scale()` and `Matrix3.rotate()` have been deprecated, see [#33757](https://github.com/mrdoob/three.js/pull/33757) and [#24733](https://github.com/mrdoob/three.js/pull/24733).
+- `DRACOExporter.parse()` has been replaced with `DRACOExporter.parseAsync()`, see [#33789](https://github.com/mrdoob/three.js/pull/33789).
 
 ## 183 → 184
 
