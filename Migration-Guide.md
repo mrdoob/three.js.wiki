@@ -21,6 +21,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `TiledLighting` has been removed, see [#33751](https://github.com/mrdoob/three.js/pull/33751). Please use `ClusteredLighting` instead.
 - `Matrix3.translate()`, `Matrix3.scale()` and `Matrix3.rotate()` have been deprecated, see [#33757](https://github.com/mrdoob/three.js/pull/33757) and [#24733](https://github.com/mrdoob/three.js/pull/24733).
 - `DRACOExporter.parse()` has been replaced with `DRACOExporter.parseAsync()`, see [#33789](https://github.com/mrdoob/three.js/pull/33789).
+- The API of `SSRNode` has slightly changed and the implementation improved with a new optional denoiser, see [#33843](https://github.com/mrdoob/three.js/pull/33843).
 
 ## 183 → 184
 
