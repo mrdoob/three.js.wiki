@@ -22,6 +22,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `Matrix3.translate()`, `Matrix3.scale()` and `Matrix3.rotate()` have been deprecated, see [#33757](https://github.com/mrdoob/three.js/pull/33757) and [#24733](https://github.com/mrdoob/three.js/pull/24733).
 - `DRACOExporter.parse()` has been replaced with `DRACOExporter.parseAsync()`, see [#33789](https://github.com/mrdoob/three.js/pull/33789).
 - The API of `SSRNode` has slightly changed and the implementation improved with a new optional denoiser, see [#33843](https://github.com/mrdoob/three.js/pull/33843).
+- `SSGINode` has switched to a `RG11B10` internal render target and that affects the node setup. Check how the SSGI example were updated in the related PR [#33822](https://github.com/mrdoob/three.js/pull/33822).
 
 ## 183 → 184
 
