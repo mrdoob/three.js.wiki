@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 185 → 186
+
+- The distance model of `GTAONode` has been improved which means `distanceExponent` and `distanceFallOff` are deprecated and have not effect on the AO anymore, see [#33895](https://github.com/mrdoob/three.js/pull/33895).
+
 ## 184 → 185
 
 - `WebGPURenderer` has changed how premultiplied alpha is implemented, see [#33369](https://github.com/mrdoob/three.js/issues/33369). If you experience blending issues after the upgrade, configure an opaque background color via `Scene.background` or by using an opaque clear color via `renderer.setClearColor()`. Only use transparent background or clear colors if your application has to blend with the HTML background.
