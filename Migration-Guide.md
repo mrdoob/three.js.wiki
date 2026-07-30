@@ -4,7 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 185 → 186
 
-- `Object3D` has now a `dispose()` method, see [#34141](https://github.com/mrdoob/three.js/pull/34141). If you have custom 3D object types in your project with `dispose()` methods, make sure to call `super.dispose();` in the implementations.
+- `Object3D` has now a `dispose()` method, see [#34141](https://github.com/mrdoob/three.js/pull/34141). If you have custom 3D object types in your project with `dispose()` methods, make sure to call `super.dispose();` in their implementations.
 - The distance model of `GTAONode` has been improved which means `distanceExponent` and `distanceFallOff` are deprecated and have not effect on the AO anymore, see [#33895](https://github.com/mrdoob/three.js/pull/33895).
 - `BufferGeometryUtils.toTrianglesDrawMode()` does not clone the given geometry anymore, see [#33878](https://github.com/mrdoob/three.js/pull/33878). Instead, the geometry's index is changed "in-place". To restore the previous behavior, do a manual `clone()` before calling the function.
 - `LightProbeGrid` has been renamed to `LightProbeGridWebGL`. `LightProbeGridHelper` is now `LightProbeGridHelperWebGL`. The free names will be used for the `WeGPURenderer` version, see [#33911](https://github.com/mrdoob/three.js/pull/33911).
