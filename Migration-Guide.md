@@ -10,6 +10,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `LightProbeGrid` has been renamed to `LightProbeGridWebGL`. `LightProbeGridHelper` is now `LightProbeGridHelperWebGL`. The free names will be used for the `WeGPURenderer` version, see [#33911](https://github.com/mrdoob/three.js/pull/33911).
 - `PCFSoftShadowMap` with `WebGPURenderer` has been removed, see [#33987](https://github.com/mrdoob/three.js/pull/33987). Use `PCFShadowMap` which is now soft as well.
 - `SimplifyModifier` has a new implementation based on `meshoptimizer` which means it produces a different simplified mesh now. Besides, `SimplifyModifier.modify()` is now async, see [#34021](https://github.com/mrdoob/three.js/pull/34021).
+- `Source` has been renamed to `TextureSource`, see [#34202](https://github.com/mrdoob/three.js/pull/34202).
 
 ## 184 → 185
 
