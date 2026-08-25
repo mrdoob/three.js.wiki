@@ -11,6 +11,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `PCFSoftShadowMap` with `WebGPURenderer` has been removed, see [#33987](https://github.com/mrdoob/three.js/pull/33987). Use `PCFShadowMap` which is now soft as well.
 - `SimplifyModifier` has a new implementation based on `meshoptimizer` which means it produces a different simplified mesh now. Besides, `SimplifyModifier.modify()` is now async, see [#34021](https://github.com/mrdoob/three.js/pull/34021).
 - `Source` has been renamed to `TextureSource`, see [#34202](https://github.com/mrdoob/three.js/pull/34202).
+- The `up` uniform of `Sky` and `SkyMesh` has been removed. The component always assume +Y up now.
 
 ## 184 → 185
 
