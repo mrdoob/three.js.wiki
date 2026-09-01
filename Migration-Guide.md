@@ -12,7 +12,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `SimplifyModifier` has a new implementation based on `meshoptimizer` which means it produces a different simplified mesh now. Besides, `SimplifyModifier.modify()` is now async, see [#34021](https://github.com/mrdoob/three.js/pull/34021).
 - `Source` has been renamed to `TextureSource`, see [#34202](https://github.com/mrdoob/three.js/pull/34202).
 - The `up` uniform of `Sky` and `SkyMesh` has been removed. The component always assume +Y up now.
-- The `angle`, `amount` and `scale` parameters of `DotScreenNode` and `RGBShiftNode` can be numbers or node objects now, see [#34417](https://github.com/mrdoob/three.js/pull/34417). When passing numbers to the ctor, the implementation assumes constant values now.
+- The `angle`, `amount` and `scale` parameters of `DotScreenNode` and `RGBShiftNode` can be numbers or node objects now, see [#34417](https://github.com/mrdoob/three.js/pull/34417). When passing numbers to the ctor, the implementation converts the to node constant now.
 
 ## 184 → 185
 
