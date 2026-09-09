@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 186 → 187
+
+- `WebGLRenderer.setViewport()` and `WebGLRenderer.setScissor()` no longer scale by pixel ratio when a render target is bound.
+
 ## 185 → 186
 
 - `Object3D` has now a `dispose()` method, see [#34141](https://github.com/mrdoob/three.js/pull/34141). If you have custom 3D object types in your project with `dispose()` methods, make sure to call `super.dispose();` in their implementations.
