@@ -4,6 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 186 → 187
 
+- The XR camera's transformation and projection matrix are derived from the first sub camera (e.g. the left eye in a stereo setup).
 - `WebGLRenderer.setViewport()` and `WebGLRenderer.setScissor()` no longer scale by pixel ratio when a render target is bound.
 
 ## 185 → 186
