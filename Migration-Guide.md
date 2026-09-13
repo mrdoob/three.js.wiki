@@ -4,6 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 186 → 187
 
+- `WebGPURenderer` and `WebGLRenderer` internally make use of `WeakRef` and `FinalizationRegistry` now.
 - The XR camera's transformation and projection matrix are derived from the first sub camera (e.g. the left eye in a stereo setup), see [#34275](https://github.com/mrdoob/three.js/pull/34275).
 - `WebGLRenderer.setViewport()` and `WebGLRenderer.setScissor()` no longer scale by pixel ratio when a render target is bound, see [#34460](https://github.com/mrdoob/three.js/pull/34460).
 - The `pixelSize` parameter of the `pixelationPass()` TSL function is now just a `Number`, see [#34543](https://github.com/mrdoob/three.js/pull/34543). Node objects are not supported anymore.
