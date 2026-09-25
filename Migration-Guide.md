@@ -4,7 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 186 → 187
 
-- PMREMs are now based on cube render targets, see [#34585](https://github.com/mrdoob/three.js/pull/34585). `CubeUVReflectionMapping` has been removed. The overall quality of the PMREM has been improved as well so materials will look slightly different with the new implementation.
+- PMREMs are now based on cube render targets, see [#34585](https://github.com/mrdoob/three.js/pull/34585). `CubeUVReflectionMapping` has been removed. The overall quality of PMREMs has been improved as well so materials will look slightly different with the new implementation.
 - `WebGPURenderer` and `WebGLRenderer` internally make use of `WeakRef` and `FinalizationRegistry` now, see [#34368](https://github.com/mrdoob/three.js/pull/34368).
 - The XR camera's transformation and projection matrix are derived from the first sub camera (e.g. the left eye in a stereo setup), see [#34275](https://github.com/mrdoob/three.js/pull/34275).
 - `WebGLRenderer.setViewport()` and `WebGLRenderer.setScissor()` no longer scale by pixel ratio when a render target is bound, see [#34460](https://github.com/mrdoob/three.js/pull/34460).
