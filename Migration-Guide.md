@@ -4,6 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 186 → 187
 
+- In TSL, operands and parameters of math functions are implicitly coerced to broader common types now, see [#33695](https://github.com/mrdoob/three.js/pull/33695).
 - PMREMs are now based on cube render targets, see [#34585](https://github.com/mrdoob/three.js/pull/34585). `CubeUVReflectionMapping` has been removed. The overall quality of PMREMs has been improved as well so materials will look slightly different with the new implementation.
 - `WebGPURenderer` and `WebGLRenderer` internally make use of `WeakRef` and `FinalizationRegistry` now, see [#34368](https://github.com/mrdoob/three.js/pull/34368).
 - The XR camera's transformation and projection matrix are derived from the first sub camera (e.g. the left eye in a stereo setup), see [#34275](https://github.com/mrdoob/three.js/pull/34275).
