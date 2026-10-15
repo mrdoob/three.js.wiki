@@ -11,7 +11,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `WebGLRenderer.setViewport()` and `WebGLRenderer.setScissor()` no longer scale by pixel ratio when a render target is bound, see [#34460](https://github.com/mrdoob/three.js/pull/34460).
 - The `pixelSize` parameter of the `pixelationPass()` TSL function is now just a `Number`, see [#34543](https://github.com/mrdoob/three.js/pull/34543). Node objects are not supported anymore.
 - Registering a light in `WebGPURenderer` works now differently. Instead of using `renderer.library.addLight( CustomLightNode, CustomLight );` it is now `CustomLight.registerNode( CustomLightNode );`, see [#34622](https://github.com/mrdoob/three.js/pull/34622).
-- TSL now always treats struct storage buffers as arrays, even when they contain a single element. Replace direct member access such as `storage.get( 'member' )` with `storage.element( 0 ).get( 'member' )` if used `storage( buffer, StructType )`.
+- TSL now always treats struct storage buffers as arrays, even when they contain a single element. Replace direct member access such as `storage.get( 'member' )` with `storage.element( 0 ).get( 'member' )` if used `storage( buffer, StructType )`, see [#34807].
 
 ## 185 → 186
 
