@@ -12,6 +12,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - The `pixelSize` parameter of the `pixelationPass()` TSL function is now just a `Number`, see [#34543](https://github.com/mrdoob/three.js/pull/34543). Node objects are not supported anymore.
 - Registering a light in `WebGPURenderer` works now differently. Instead of using `renderer.library.addLight( CustomLightNode, CustomLight );` it is now `CustomLight.registerNode( CustomLightNode );`, see [#34622](https://github.com/mrdoob/three.js/pull/34622).
 - TSL now always treats struct storage buffers as arrays, even when they contain a single element. Replace direct member access such as `storage.get( 'member' )` with `storage.element( 0 ).get( 'member' )` if used `storage( buffer, StructType )`, see [#34807](https://github.com/mrdoob/three.js/pull/34807).
+- `MeshPhysicalMaterial.iridescenceThicknessRange` has been deprecated. It's now `iridescenceThicknessMinimum` and `iridescenceThicknessMaximum`, see [#35039](https://github.com/mrdoob/three.js/pull/35039).
 
 ## 185 → 186
 
