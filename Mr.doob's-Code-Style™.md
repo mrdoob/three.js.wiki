@@ -318,7 +318,7 @@ Always use spaces around the colon and question mark.
 
 ### Unary
 
-All unary operators are written together with the following operands:
+All unary operators are separated from their operands by a space:
 
 var  foo  =  ! bar;
 
