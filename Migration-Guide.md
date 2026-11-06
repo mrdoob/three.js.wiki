@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 187 → 188
+
+- `TemporalReprojectNode` and `RecurrentDenoiseNode` have been removed. Please use `DenoiseInstead` which has a new API and a new SVGF-based implementation, see [#35318](https://github.com/mrdoob/three.js/pull/35318).
+
 ## 186 → 187
 
 - In TSL, operands and parameters of math functions are implicitly coerced to broader common types now, see [#33695](https://github.com/mrdoob/three.js/pull/33695).
