@@ -4,7 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 187 → 188
 
-- `TemporalReprojectNode` and `RecurrentDenoiseNode` have been removed. Please use `DenoiseInstead` which has a new API and a new SVGF-based implementation, see [#35318](https://github.com/mrdoob/three.js/pull/35318).
+- `Float16BufferAttribute` now relies on `Float16Array`, see [#35507](https://github.com/mrdoob/three.js/pull/35507).
 
 ## 186 → 187
 
