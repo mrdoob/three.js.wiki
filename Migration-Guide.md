@@ -5,6 +5,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 ## 187 → 188
 
 - `Float16BufferAttribute` now relies on `Float16Array`, see [#35507](https://github.com/mrdoob/three.js/pull/35507).
+- `iblIrradiance` has been removed, see [#35570](https://github.com/mrdoob/three.js/pull/35570). The environment irradiance is now added to `irradiance`, and `RE_IndirectSpecular()` lost its `irradiance` parameter. Rough materials lit by an environment map may look slightly different.
 
 ## 186 → 187
 
