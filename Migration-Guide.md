@@ -11,7 +11,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `LightProbe` has been deprecated and no longer contributes to lighting, see [#35615](https://github.com/mrdoob/three.js/pull/35615). Use `Scene.environment`, or a `LightProbeGrid` (`LightProbeGridWebGL` with `WebGLRenderer`) for baked local irradiance. A `1x1x1` grid matches the old `LightProbe` but only lights surfaces inside its bounds, so size it to cover the area it should light. `LightProbeGenerator` and `LightProbeHelper` have been deprecated as well: the generator returns an empty `LightProbe` and the helper renders nothing.
 - `XREstimatedLight.lightProbe` is now a `1x1x1` `LightProbeGridWebGL` instead of a `LightProbe`, see [#35619](https://github.com/mrdoob/three.js/pull/35619). It no longer has an `sh` property: the estimated spherical harmonics are packed into the grid's `texture`.
 - `USDLoader` uses now the correct OpenUSD roughness fallback value, see [#35739](https://github.com/mrdoob/three.js/pull/35739).
-- `buildinGIContext()` has been removed, see [#35768](https://github.com/mrdoob/three.js/pull/35768). Use a combination of the new `builtinIndirectDiffuseContext()` and the existing `builtinAOContext()`.
+- `builtinGIContext()` has been removed, see [#35768](https://github.com/mrdoob/three.js/pull/35768). Use a combination of the new `builtinIndirectDiffuseContext()` and the existing `builtinAOContext()`.
 
 ## 186 → 187
 
