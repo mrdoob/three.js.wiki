@@ -12,7 +12,6 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `XREstimatedLight.lightProbe` is now a `1x1x1` `LightProbeGridWebGL` instead of a `LightProbe`, see [#35619](https://github.com/mrdoob/three.js/pull/35619). It no longer has an `sh` property: the estimated spherical harmonics are packed into the grid's `texture`.
 - `USDLoader` uses now the correct OpenUSD roughness fallback value, see [#35739](https://github.com/mrdoob/three.js/pull/35739).
 - `builtinGIContext()` has been removed, see [#35768](https://github.com/mrdoob/three.js/pull/35768). Use a combination of the new `builtinIndirectDiffuseContext()` and the existing `builtinAOContext()`.
-- Written for: three.js users upgrading to r188 (migration guide).
 - `GaussianSplat` has new `antialiased` and `filterSize` constructor options that must match how your splats were trained. `SPZLoader` sets `antialiased` from the file header. For other formats, it defaults to `true`.
 
 ## 186 → 187
