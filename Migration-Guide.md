@@ -13,6 +13,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `USDLoader` uses now the correct OpenUSD roughness fallback value, see [#35739](https://github.com/mrdoob/three.js/pull/35739).
 - `builtinGIContext()` has been removed, see [#35768](https://github.com/mrdoob/three.js/pull/35768). Use a combination of the new `builtinIndirectDiffuseContext()` and the existing `builtinAOContext()`.
 - `GaussianSplat` has new `antialiased` and `filterSize` constructor options that must match how your splats were trained. `SPZLoader` sets `antialiased` from the file header. For other formats, it defaults to `true`.
+- `Object3D.DEFAULT_MATRIX_AUTO_UPDATE` and `Object3D.DEFAULT_MATRIX_WORLD_AUTO_UPDATE` have been deprecated, see [#35938](https://github.com/mrdoob/three.js/pull/35938). Set the `matrixAutoUpdate` and `matrixWorldAutoUpdate` properties to `false` when required.
 
 ## 186 → 187
 
