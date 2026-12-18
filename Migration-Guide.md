@@ -16,6 +16,10 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `GaussianSplat` has new `antialiased` and `filterSize` constructor options that must match how your splats were trained. `SPZLoader` sets `antialiased` from the file header. For other formats, it defaults to `true`.
 - `Object3D.DEFAULT_MATRIX_AUTO_UPDATE` and `Object3D.DEFAULT_MATRIX_WORLD_AUTO_UPDATE` have been deprecated, see [#35938](https://github.com/mrdoob/three.js/pull/35938). Set the `matrixAutoUpdate` and `matrixWorldAutoUpdate` properties to `false` when required.
 - `SSRPass` has been removed, see [#36044](https://github.com/mrdoob/three.js/pull/36044).
+- `SubsurfaceScatteringShader` has been removed, see [#36046](https://github.com/mrdoob/three.js/pull/36046).
+- `Refractor`, `WaterRefractionShader` and `Water2` have been removed, see [#36047](https://github.com/mrdoob/three.js/pull/36047).
+- `ACESFilmicToneMappingShader`, `BasicShader`, `BlendShader`, `BrightnessContrastShader`, `DOFMipMapShader`, `ExposureShader`, `FreiChenShader`, `HorizontalTiltShiftShader`, `VerticalTiltShiftShader`, `HueSaturationShader`, `KaleidoShader`, `MirrorShader`, `NormalMapShader`, `TechnicolorShader`, `UnpackDepthRGBAShader` and `SavePass` have been removed, see [#36048](https://github.com/mrdoob/three.js/pull/36048).
+- `TAARenderPass` has been removed, see [#36049](https://github.com/mrdoob/three.js/pull/36049). Use `SSAARenderPass` instead.
 
 ## 186 → 187
 
