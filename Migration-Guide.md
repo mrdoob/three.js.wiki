@@ -20,6 +20,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `Refractor`, `WaterRefractionShader` and `Water2` have been removed, see [#36047](https://github.com/mrdoob/three.js/pull/36047).
 - `ACESFilmicToneMappingShader`, `BasicShader`, `BlendShader`, `BrightnessContrastShader`, `DOFMipMapShader`, `ExposureShader`, `FreiChenShader`, `HorizontalTiltShiftShader`, `VerticalTiltShiftShader`, `HueSaturationShader`, `KaleidoShader`, `MirrorShader`, `NormalMapShader`, `TechnicolorShader`, `UnpackDepthRGBAShader` and `SavePass` have been removed, see [#36048](https://github.com/mrdoob/three.js/pull/36048).
 - `TAARenderPass` has been removed, see [#36049](https://github.com/mrdoob/three.js/pull/36049). Use `SSAARenderPass` instead.
+- `TriangleBlurShader` has been removed, see [#36050](https://github.com/mrdoob/three.js/pull/36050).
 
 ## 186 → 187
 
