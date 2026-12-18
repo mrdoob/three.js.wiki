@@ -21,6 +21,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `ACESFilmicToneMappingShader`, `BasicShader`, `BlendShader`, `DOFMipMapShader`, `ExposureShader`, `FreiChenShader`, `NormalMapShader`, `UnpackDepthRGBAShader` and `SavePass` have been removed, see [#36048](https://github.com/mrdoob/three.js/pull/36048).
 - `TAARenderPass` has been removed, see [#36049](https://github.com/mrdoob/three.js/pull/36049). Use `SSAARenderPass` instead.
 - `GammaCorrectionShader` has been removed, see [#36055](https://github.com/mrdoob/three.js/pull/36055). Use `OutputPass` or `WebGLRenderer.setEffects()` instead.
+- `ProgressiveLightMap` (`ProgressiveLightMap.js`) has been removed, see [#36061](https://github.com/mrdoob/three.js/pull/36061). Use `ProgressiveLightMapGPU.js` with `WebGPURenderer` instead.
 
 ## 186 → 187
 
