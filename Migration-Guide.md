@@ -15,6 +15,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `SSRNode` has been refactored and needs a different integration into the `RenderPipeline`, see [#35767](https://github.com/mrdoob/three.js/pull/35767). Use `builtinIndirectSpecularContext()`.
 - `GaussianSplat` has new `antialiased` and `filterSize` constructor options that must match how your splats were trained. `SPZLoader` sets `antialiased` from the file header. For other formats, it defaults to `true`.
 - `Object3D.DEFAULT_MATRIX_AUTO_UPDATE` and `Object3D.DEFAULT_MATRIX_WORLD_AUTO_UPDATE` have been deprecated, see [#35938](https://github.com/mrdoob/three.js/pull/35938). Set the `matrixAutoUpdate` and `matrixWorldAutoUpdate` properties to `false` when required.
+- `SSRPass` has been removed, see [#36044](https://github.com/mrdoob/three.js/pull/36044).
 
 ## 186 → 187
 
