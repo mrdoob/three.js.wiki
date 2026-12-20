@@ -22,6 +22,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 - `TAARenderPass` has been removed, see [#36049](https://github.com/mrdoob/three.js/pull/36049). Use `SSAARenderPass` instead.
 - `GammaCorrectionShader` has been removed, see [#36055](https://github.com/mrdoob/three.js/pull/36055). Use `OutputPass` or `WebGLRenderer.setEffects()` instead.
 - `ProgressiveLightMap` (`ProgressiveLightMap.js`) has been removed, see [#36061](https://github.com/mrdoob/three.js/pull/36061). Use `ProgressiveLightMapGPU.js` with `WebGPURenderer` instead.
+- `GTAOPass`, `SAOPass`, `SSAOPass`, `GTAOShader`, `SAOShader`, `SSAOShader`, `DepthLimitedBlurShader` and `PoissonDenoiseShader` have been removed, see [#36077](https://github.com/mrdoob/three.js/pull/36077). Use `GTAONode` or `SSAONode` with `WebGPURenderer` instead.
 
 ## 186 → 187
 
