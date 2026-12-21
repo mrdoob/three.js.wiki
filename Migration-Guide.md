@@ -2,6 +2,10 @@
 <p align=center>⚠️ <strong>When updating old projects, it's recommended to update the library in increments of 10 ⚠️</strong><br/>
 Updating in steps helps manage API changes, as deprecation warnings last for 10 releases</p>
 
+## 188 → 189
+
+- The `onProgress` for the pre-compilation methods in `WebGPURenderer` now lives in a new `options` parameter.
+
 ## 187 → 188
 
 - `Float16BufferAttribute` now relies on `Float16Array`, see [#35507](https://github.com/mrdoob/three.js/pull/35507).
