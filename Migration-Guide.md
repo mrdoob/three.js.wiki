@@ -4,7 +4,7 @@ Updating in steps helps manage API changes, as deprecation warnings last for 10 
 
 ## 188 → 189
 
-- The `onProgress` for the pre-compilation methods in `WebGPURenderer` now lives in a new `options` parameter.
+- The `onProgress` callback of the pre-compilation methods in `WebGPURenderer` now lives in a new `options` parameter.
 
 ## 187 → 188
 
